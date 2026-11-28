@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-28T18:35:34.636Z",
+  "generatedAt": "2026-11-28T22:10:28.295Z",
   "run": {
     "mode": "full",
-    "durationMs": 2419883,
+    "durationMs": 2379697,
     "scrapersAttempted": 17,
     "scrapersTotal": 17
   },
   "totals": {
     "previousEvents": 694,
-    "currentEvents": 694,
-    "change": 0,
+    "currentEvents": 691,
+    "change": -3,
     "newEvents": 0
   },
   "summary": {
@@ -36,9 +36,9 @@
       "currentCount": 12,
       "change": 0,
       "lastSuccess": "2026-11-27T23:09:04.001Z",
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "attempts": 3,
-      "durationMs": 22811,
+      "durationMs": 22314,
       "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
     },
     {
@@ -51,9 +51,9 @@
       "currentCount": 2,
       "change": 0,
       "lastSuccess": "2026-11-28T02:26:47.975Z",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "attempts": 1,
-      "durationMs": 45703,
+      "durationMs": 45774,
       "error": null
     },
     {
@@ -66,9 +66,9 @@
       "currentCount": 65,
       "change": 0,
       "lastSuccess": "2026-11-27T23:09:04.001Z",
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "attempts": 1,
-      "durationMs": 23620,
+      "durationMs": 23556,
       "error": null
     },
     {
@@ -80,10 +80,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2988,
+      "durationMs": 3058,
       "error": null
     },
     {
@@ -95,10 +95,10 @@
       "previousCount": 21,
       "currentCount": 21,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2296,
+      "durationMs": 2244,
       "error": null
     },
     {
@@ -110,10 +110,10 @@
       "previousCount": 91,
       "currentCount": 91,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1616,
+      "durationMs": 1075,
       "error": null
     },
     {
@@ -125,10 +125,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 20932,
+      "durationMs": 20971,
       "error": null
     },
     {
@@ -140,10 +140,10 @@
       "previousCount": 119,
       "currentCount": 119,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 649465,
+      "durationMs": 647693,
       "error": null
     },
     {
@@ -155,10 +155,10 @@
       "previousCount": 6,
       "currentCount": 6,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1021,
+      "durationMs": 1180,
       "error": null
     },
     {
@@ -170,10 +170,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4078,
+      "durationMs": 4691,
       "error": null
     },
     {
@@ -185,10 +185,10 @@
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 370576,
+      "durationMs": 374532,
       "error": null
     },
     {
@@ -200,10 +200,10 @@
       "previousCount": 13,
       "currentCount": 13,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3680,
+      "durationMs": 2745,
       "error": null
     },
     {
@@ -215,10 +215,10 @@
       "previousCount": 21,
       "currentCount": 21,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 686,
+      "durationMs": 653,
       "error": null
     },
     {
@@ -230,10 +230,10 @@
       "previousCount": 79,
       "currentCount": 79,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 6980,
+      "durationMs": 4861,
       "error": null
     },
     {
@@ -245,10 +245,10 @@
       "previousCount": 49,
       "currentCount": 49,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 8980,
+      "durationMs": 2108,
       "error": null
     },
     {
@@ -260,10 +260,10 @@
       "previousCount": 75,
       "currentCount": 75,
       "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 34022,
+      "durationMs": 5850,
       "error": null
     },
     {
@@ -271,14 +271,14 @@
       "venue": "Wales Millennium Centre",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 93,
+      "eventsReturned": 90,
       "previousCount": 93,
-      "currentCount": 93,
-      "change": 0,
-      "lastSuccess": "2026-11-28T18:35:34.636Z",
+      "currentCount": 90,
+      "change": -3,
+      "lastSuccess": "2026-11-28T22:10:28.295Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2975,
+      "durationMs": 6224,
       "error": null
     }
   ]

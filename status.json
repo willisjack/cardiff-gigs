@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-01T09:33:07.864Z",
+  "generatedAt": "2026-12-01T23:04:17.757Z",
   "run": {
     "mode": "full",
-    "durationMs": 2462153,
+    "durationMs": 2463906,
     "scrapersAttempted": 17,
     "scrapersTotal": 17
   },
   "totals": {
-    "previousEvents": 685,
-    "currentEvents": 686,
-    "change": 1,
-    "newEvents": 1
+    "previousEvents": 686,
+    "currentEvents": 695,
+    "change": 9,
+    "newEvents": 9
   },
   "summary": {
     "ok": 15,
@@ -35,9 +35,9 @@
       "currentCount": 2,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "attempts": 1,
-      "durationMs": 45817,
+      "durationMs": 45835,
       "error": null
     },
     {
@@ -50,9 +50,9 @@
       "currentCount": 6,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "attempts": 1,
-      "durationMs": 665,
+      "durationMs": 1374,
       "error": null
     },
     {
@@ -64,10 +64,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2946,
+      "durationMs": 3910,
       "error": null
     },
     {
@@ -79,10 +79,10 @@
       "previousCount": 19,
       "currentCount": 19,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2159,
+      "durationMs": 2081,
       "error": null
     },
     {
@@ -90,14 +90,14 @@
       "venue": "Clwb Ifor Bach",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 86,
+      "eventsReturned": 87,
       "previousCount": 85,
-      "currentCount": 85,
-      "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "currentCount": 86,
+      "change": 1,
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 969,
+      "durationMs": 1524,
       "error": null
     },
     {
@@ -109,10 +109,10 @@
       "previousCount": 64,
       "currentCount": 64,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 13317,
+      "durationMs": 13594,
       "error": null
     },
     {
@@ -124,10 +124,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 6448,
+      "durationMs": 7959,
       "error": null
     },
     {
@@ -135,14 +135,14 @@
       "venue": "Llandaff Cathedral",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 14,
+      "eventsReturned": 16,
       "previousCount": 14,
-      "currentCount": 14,
-      "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "currentCount": 16,
+      "change": 2,
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 27696,
+      "durationMs": 30649,
       "error": null
     },
     {
@@ -150,14 +150,14 @@
       "venue": "New Theatre Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 119,
+      "eventsReturned": 122,
       "previousCount": 119,
-      "currentCount": 119,
-      "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "currentCount": 122,
+      "change": 3,
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 683121,
+      "durationMs": 691789,
       "error": null
     },
     {
@@ -169,10 +169,10 @@
       "previousCount": 10,
       "currentCount": 10,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 4370,
+      "durationMs": 6615,
       "error": null
     },
     {
@@ -184,10 +184,10 @@
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 373020,
+      "durationMs": 368579,
       "error": null
     },
     {
@@ -199,10 +199,10 @@
       "previousCount": 11,
       "currentCount": 11,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3327,
+      "durationMs": 3326,
       "error": null
     },
     {
@@ -214,10 +214,10 @@
       "previousCount": 21,
       "currentCount": 21,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1485,
+      "durationMs": 864,
       "error": null
     },
     {
@@ -225,14 +225,14 @@
       "venue": "The Globe Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 164,
+      "eventsReturned": 166,
       "previousCount": 79,
-      "currentCount": 79,
-      "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "currentCount": 80,
+      "change": 1,
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 6830,
+      "durationMs": 7069,
       "error": null
     },
     {
@@ -240,14 +240,14 @@
       "venue": "Tramshed Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 56,
-      "previousCount": 49,
-      "currentCount": 50,
+      "eventsReturned": 57,
+      "previousCount": 50,
+      "currentCount": 51,
       "change": 1,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7685,
+      "durationMs": 6024,
       "error": null
     },
     {
@@ -259,10 +259,10 @@
       "previousCount": 74,
       "currentCount": 74,
       "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 33641,
+      "durationMs": 4915,
       "error": null
     },
     {
@@ -270,14 +270,14 @@
       "venue": "Wales Millennium Centre",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 92,
+      "eventsReturned": 93,
       "previousCount": 92,
-      "currentCount": 92,
-      "change": 0,
-      "lastSuccess": "2026-12-01T09:33:07.864Z",
+      "currentCount": 93,
+      "change": 1,
+      "lastSuccess": "2026-12-01T23:04:17.757Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3415,
+      "durationMs": 5808,
       "error": null
     }
   ]

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T09:51:02.536Z",
+  "generatedAt": "2026-12-07T09:52:37.573Z",
   "run": {
     "mode": "partial",
-    "durationMs": 13958,
+    "durationMs": 15543,
     "scrapersAttempted": 1,
     "scrapersTotal": 19
   },
   "totals": {
     "previousEvents": 703,
-    "currentEvents": 703,
-    "change": 0,
-    "newEvents": 12
+    "currentEvents": 704,
+    "change": 1,
+    "newEvents": 1
   },
   "summary": {
     "ok": 1,
@@ -98,15 +98,15 @@
       "error": null
     },
     {
-      "scraper": "Jacobs Basement",
-      "venue": "Jacobs Basement",
+      "scraper": "Fuel",
+      "venue": "Fuel Rock Club",
       "status": "not-run",
-      "dataFrom": "none",
+      "dataFrom": "preserved-from-earlier-run",
       "eventsReturned": 0,
-      "previousCount": 0,
-      "currentCount": 0,
+      "previousCount": 12,
+      "currentCount": 12,
       "change": 0,
-      "lastSuccess": null,
+      "lastSuccess": "2026-12-07T09:51:02.536Z",
       "consecutiveFailures": 0,
       "attempts": 0,
       "durationMs": 0,
@@ -293,18 +293,18 @@
       "error": null
     },
     {
-      "scraper": "Fuel",
-      "venue": "Fuel Rock Club",
+      "scraper": "Jacobs Basement",
+      "venue": "Jacobs Basement",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 12,
-      "previousCount": 12,
-      "currentCount": 12,
-      "change": 0,
-      "lastSuccess": "2026-12-07T09:51:02.536Z",
+      "eventsReturned": 1,
+      "previousCount": 0,
+      "currentCount": 1,
+      "change": 1,
+      "lastSuccess": "2026-12-07T09:52:37.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 6819,
+      "durationMs": 14085,
       "error": null
     }
   ]

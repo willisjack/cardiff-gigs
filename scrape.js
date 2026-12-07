@@ -3045,151 +3045,144 @@ async function scrapeTheGate(context) {
   return events;
 }
 
+const FUEL_EVENTS_URL = 'https://www.fuelrockclub.co.uk/events/';
+// Site pages that live at /<slug>/ like event pages but aren't events.
+const FUEL_NON_EVENT_SLUGS = new Set([
+  'about', 'contact', 'news', 'events', 'store', 'shop', 'home', 'gallery',
+  'privacy-policy', 'cookie-policy', 'terms', 'terms-and-conditions', 'accessibility',
+]);
+
+/**
+ * Parse the upcoming events off fuelrockclub.co.uk/events/.
+ *
+ * The page is built in Elementor: upcoming events are widget blocks (date as
+ * DD/MM/YYYY, a heading, a blurb and an "EVENT DETAILS & TICKETS" button, all
+ * linking to /<slug>/), followed by a posts grid of
+ * <article class="... category-past-events ..."> for events that have
+ * already happened. Neither has stable class names to hang selectors on, so
+ * work from the links: each upcoming event is the largest block around its
+ * link that holds no other event's link.
+ */
+function parseFuelEvents(html, { baseUrl = FUEL_EVENTS_URL, today = new Date() } = {}) {
+  const $ = cheerio.load(html);
+  const host = new URL(baseUrl).host;
+  const pad = (n) => String(n).padStart(2, '0');
+  const todayYmd = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+  const clean = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+
+  function eventHref(raw) {
+    if (!raw) return null;
+    let u;
+    try { u = new URL(raw, baseUrl); } catch { return null; }
+    if (u.host !== host) return null;
+    const segs = u.pathname.split('/').filter(Boolean);
+    if (segs.length !== 1 || FUEL_NON_EVENT_SLUGS.has(segs[0].toLowerCase())) return null;
+    return `${u.origin}/${segs[0]}/`;
+  }
+
+  const anchorsByHref = new Map();
+  $('a[href]').each((_, a) => {
+    const href = eventHref($(a).attr('href'));
+    if (!href) return;
+    if (!anchorsByHref.has(href)) anchorsByHref.set(href, []);
+    anchorsByHref.get(href).push(a);
+  });
+
+  const holdsOtherEvent = (el, href) =>
+    $(el).find('a[href]').toArray().some((a) => {
+      const h = eventHref($(a).attr('href'));
+      return h && h !== href;
+    });
+
+  const events = [];
+  for (const [href, anchors] of anchorsByHref) {
+    if (anchors.some((a) => $(a).closest('[class*="past-event"]').length)) continue;
+
+    const cardFor = (a) => {
+      let card = a;
+      for (let p = a.parent; p && p.type === 'tag' && p.name !== 'body'; p = p.parent) {
+        if (holdsOtherEvent(p, href)) break;
+        card = p;
+      }
+      return card;
+    };
+    // Usually one wrapper holds the whole event. If the widgets are flat
+    // siblings instead, the date can sit in a block of its own just before
+    // the link blocks, so fall back to those (back to the previous event).
+    const linkBlocks = [...new Set(anchors.map(cardFor))];
+    const $card = $(linkBlocks);
+    const dateRe = /(?<!\d)(\d{1,2})\/(\d{1,2})\/(\d{4})(?!\d)/;
+    const textOf = (els) => clean(els.map((el) => $(el).text()).join(' '));
+    let m = textOf(linkBlocks).match(dateRe);
+    for (let s = $(linkBlocks[0]).prev(); !m && s.length; s = s.prev()) {
+      if (eventHref(s.attr('href')) || holdsOtherEvent(s[0], href)) break;
+      m = textOf([s[0]]).match(dateRe);
+    }
+    if (!m) continue; // nav/footer links end up here: no date in their block
+    const ymd = `${m[3]}-${pad(m[2])}-${pad(m[1])}`;
+    if (ymd < todayYmd) continue;
+
+    const isButton = (t) => !t || /^(event details|tickets|more info|read more|book|buy)/i.test(t) || /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(t);
+    // Prefer a heading that links to the event, then any heading in its block.
+    const headings = $card.find('h1, h2, h3, h4, h5, h6').toArray();
+    const linksHere = (h) => $(h).find('a[href]').toArray().some((a) => eventHref($(a).attr('href')) === href);
+    let title = [...headings.filter(linksHere), ...headings]
+      .map((h) => clean($(h).text())).find((t) => !isButton(t)) || '';
+    if (!title) {
+      title = anchors.map((a) => clean($(a).text())).filter((t) => !isButton(t))
+        .sort((a, b) => b.length - a.length)[0] || '';
+    }
+    if (!title) continue;
+
+    let imageUrl = '';
+    for (const img of $card.find('img').toArray()) {
+      const $img = $(img);
+      const raw = $img.attr('data-src') || $img.attr('data-lazy-src') || $img.attr('src')
+        || ($img.attr('srcset') || '').split(/\s+/)[0] || '';
+      if (raw && !raw.startsWith('data:')) {
+        try { imageUrl = new URL(raw, baseUrl).href; } catch { imageUrl = raw; }
+        break;
+      }
+    }
+
+    events.push({
+      title,
+      date: `${pad(m[1])}/${pad(m[2])}/${m[3]}`,
+      eventStartDate: ymd, // detail-page enrichment replaces this with the full start time
+      url: href,
+      imageUrl,
+      venue: 'Fuel Rock Club',
+    });
+  }
+  return events;
+}
+
 async function scrapeFuel(context) {
   console.log('Scraping Fuel Rock Club...');
   const page = await context.newPage();
-  await gotoAndSettle(page, 'https://www.fuelrockclub.co.uk/events/', null);
-
-  // Wait for iframes or direct event containers to appear
-  await new Promise(r => setTimeout(r, 5_000));
-
-  const iframeAudit = await page.evaluate(() =>
-    Array.from(document.querySelectorAll('iframe')).map(f => ({
-      src: f.getAttribute('src') || '(no src)',
-      id: f.id || '',
-      className: f.className || '',
-    }))
-  );
-  console.log('  Fuel: iframes found:', iframeAudit.length ? iframeAudit : ['none']);
-
-  // --- Path A: SociableKit or Facebook iframe ---
-  const iframeSelectors = [
-    'iframe[src*="sociablekit"]',
-    'iframe[src*="sociable"]',
-    'iframe[src*="facebook.com/plugins/page"]',
-    'iframe[src*="facebook.com/events"]',
-    'iframe[id*="sociable"]',
-    'iframe[class*="sociable"]',
-  ];
-
-  let iframeElement = null;
-  for (const sel of iframeSelectors) {
-    iframeElement = await page.$(sel);
-    if (iframeElement) {
-      console.log(`  Fuel: matched iframe selector: ${sel}`);
-      break;
-    }
-  }
-
-  if (iframeElement) {
-    const frame = await iframeElement.contentFrame();
-    if (frame) {
-      await frame.waitForSelector('.sk-event-item', { timeout: 15_000 }).catch(() => {});
-      await new Promise(r => setTimeout(r, 2_000));
-      const events = await frame.evaluate(() => {
-        function cleanText(t) { return t?.replace(/\s+/g, ' ').trim() || ''; }
-        return Array.from(document.querySelectorAll('.sk-event-item')).map(item => {
-          const title = cleanText(item.querySelector('.sk-event-item-title')?.innerText);
-          const url =
-            item.querySelector('.sk-event-item-fb-link')?.href ||
-            item.querySelector('.sk-event-item-gettickets')?.href || '';
-          const rawImage = item.querySelector('img')?.getAttribute('src') || '';
-          const timeEl = item.querySelector('.sk-event-item-date time');
-          return {
-            title, date: cleanText(timeEl?.innerText), eventStartDate: timeEl?.getAttribute('datetime') || '',
-            url, imageUrl: rawImage && !rawImage.startsWith('data:') ? rawImage : '',
-            venue: 'Fuel Rock Club', scrapedAt: new Date().toISOString(),
-          };
-        }).filter(e => e.title && e.url);
-      });
-      await page.close();
-      console.log(`  Fuel: ${events.length} events (via iframe)`);
-      return events;
-    }
-    console.log('  Fuel: iframe found but content not accessible (cross-origin)');
-  }
-
-  // --- Path B: Direct on-page event listing (tribe / WP / custom) ---
-  const selectorAudit = await page.evaluate(() => {
-    const checks = [
-      'article.type-tribe_events',
-      '.tribe-events-pro-grid__event',
-      '.tribe-common-l-container article',
-      'article[class*="event"]',
-      '.event-item',
-      '.events-list__item',
-      'a[href*="/event"]',
-      'a[href*="eventbrite"]',
-      'a[href*="seetickets"]',
-      'a[href*="dice.fm"]',
-      'a[href*="ticketweb"]',
-      'a[href*="wegottickets"]',
-    ];
-    return checks.map(sel => ({ sel, count: document.querySelectorAll(sel).length }));
-  });
-  console.log('  Fuel selector audit:', JSON.stringify(selectorAudit));
-
-  // Full page structure dump
-  const pageDump = await page.evaluate(() => {
-    const bodyText = (document.body?.innerText || '').slice(0, 1000).replace(/\s+/g, ' ');
-    const allLinks = Array.from(document.querySelectorAll('a[href]'))
-      .map(a => a.getAttribute('href') || '')
-      .filter(h => h && !h.startsWith('#') && !h.startsWith('javascript'))
-      .slice(0, 50);
-    const tagClasses = {};
-    for (const tag of ['article', 'li', 'div', 'section']) {
-      const els = document.querySelectorAll(tag + '[class]');
-      const cls = new Set();
-      for (const el of els) for (const c of el.classList) cls.add(c);
-      if (cls.size) tagClasses[tag] = [...cls].slice(0, 30).join(' ');
-    }
-    return { bodyText, allLinks, tagClasses };
-  });
-  console.log('  Fuel body snippet:', pageDump.bodyText);
-  console.log('  Fuel all links (sample):', pageDump.allLinks);
-  console.log('  Fuel element classes:', JSON.stringify(pageDump.tagClasses));
-
-  const events = await page.evaluate(() => {
-    function extractItem(item) {
-      let imageUrl = '';
-      const img = item.querySelector('img[src], img[data-src], img[data-lazy-src]');
-      if (img) {
-        const raw = img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
-        if (raw && !raw.startsWith('data:')) {
-          try { imageUrl = new URL(raw, location.href).href; } catch { imageUrl = raw.trim(); }
-        }
+  try {
+    await gotoAndSettle(page, FUEL_EVENTS_URL, 'a[href*="fuelrockclub.co.uk/"]');
+    // Elementor lazy-loads widgets as they scroll into view.
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.body.scrollHeight; y += 800) {
+        window.scrollTo(0, y);
+        await new Promise((r) => setTimeout(r, 150));
       }
-      const title = item.querySelector('h2 a, h3 a, h2, h3, .tribe-event-url, .event-title')?.innerText?.trim() || '';
-      const dateEl = item.querySelector(
-        '.tribe-event-date-start, time, .event-date, .date, span[class*="date"], p[class*="date"]'
-      );
-      const url = item.querySelector('a.url, a[href*="/event"]')?.href || item.querySelector('a[href]')?.href || '';
-      return {
-        title, date: dateEl?.innerText?.trim() || dateEl?.getAttribute('datetime') || '',
-        eventStartDate: dateEl?.getAttribute('datetime') || '',
-        url, imageUrl, venue: 'Fuel Rock Club', scrapedAt: new Date().toISOString(),
-      };
+    }).catch(() => {});
+    await page.waitForTimeout(1_000);
+
+    const scrapedAt = new Date().toISOString();
+    const events = parseFuelEvents(await page.content()).map((e) => ({ ...e, scrapedAt }));
+
+    if (!events.length) {
+      const snippet = await page.evaluate(() => (document.body?.innerText || '').slice(0, 800).replace(/\s+/g, ' '));
+      console.log('  Fuel: no upcoming events parsed. Body snippet:', snippet);
     }
-
-    const strategies = [
-      'article.type-tribe_events',
-      '.tribe-events-pro-grid__event',
-      '.tribe-common-l-container article',
-      'article[class*="event"]',
-      '.event-item',
-      '.events-list__item',
-    ];
-
-    for (const sel of strategies) {
-      const items = Array.from(document.querySelectorAll(sel));
-      if (items.length > 0) return items.map(extractItem).filter(e => e.title);
-    }
-    return [];
-  });
-
-  await page.close();
-  console.log(`  Fuel: ${events.length} events (direct)`);
-  return events;
+    console.log(`  Fuel: ${events.length} upcoming events`);
+    return events;
+  } finally {
+    await page.close();
+  }
 }
  
 
@@ -5070,4 +5063,4 @@ if (require.main === module && process.argv.includes('--dates-only')) {
   scrapeAll(resolveScrapers(process.argv.slice(2))).catch(console.error);
 }
 
-module.exports = { parseParadiseGardenMonth, paradiseGardenMonthSlugs };
+module.exports = { parseParadiseGardenMonth, paradiseGardenMonthSlugs, parseFuelEvents };

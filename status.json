@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T09:52:37.573Z",
+  "generatedAt": "2026-12-07T09:54:54.883Z",
   "run": {
     "mode": "partial",
-    "durationMs": 15543,
+    "durationMs": 19091,
     "scrapersAttempted": 1,
     "scrapersTotal": 19
   },
   "totals": {
-    "previousEvents": 703,
-    "currentEvents": 704,
-    "change": 1,
-    "newEvents": 1
+    "previousEvents": 704,
+    "currentEvents": 726,
+    "change": 22,
+    "newEvents": 22
   },
   "summary": {
     "ok": 1,
@@ -113,6 +113,21 @@
       "error": null
     },
     {
+      "scraper": "Jacobs Basement",
+      "venue": "Jacobs Basement",
+      "status": "not-run",
+      "dataFrom": "preserved-from-earlier-run",
+      "eventsReturned": 0,
+      "previousCount": 1,
+      "currentCount": 1,
+      "change": 0,
+      "lastSuccess": "2026-12-07T09:52:37.573Z",
+      "consecutiveFailures": 0,
+      "attempts": 0,
+      "durationMs": 0,
+      "error": null
+    },
+    {
       "scraper": "Llandaff Cathedral",
       "venue": "Llandaff Cathedral",
       "status": "not-run",
@@ -153,21 +168,6 @@
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
       "consecutiveFailures": 27,
-      "attempts": 0,
-      "durationMs": 0,
-      "error": null
-    },
-    {
-      "scraper": "Porters",
-      "venue": "Porters Cardiff",
-      "status": "not-run",
-      "dataFrom": "none",
-      "eventsReturned": 0,
-      "previousCount": 0,
-      "currentCount": 0,
-      "change": 0,
-      "lastSuccess": null,
-      "consecutiveFailures": 0,
       "attempts": 0,
       "durationMs": 0,
       "error": null
@@ -293,18 +293,18 @@
       "error": null
     },
     {
-      "scraper": "Jacobs Basement",
-      "venue": "Jacobs Basement",
+      "scraper": "Porters",
+      "venue": "Porters Cardiff",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 1,
+      "eventsReturned": 23,
       "previousCount": 0,
-      "currentCount": 1,
-      "change": 1,
-      "lastSuccess": "2026-12-07T09:52:37.573Z",
+      "currentCount": 22,
+      "change": 22,
+      "lastSuccess": "2026-12-07T09:54:54.883Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 14085,
+      "durationMs": 2085,
       "error": null
     }
   ]

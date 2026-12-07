@@ -12,7 +12,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { parseFuelEvents } = require('../scrape.js');
+const { parseFuelEvents, parseFuelEventPage } = require('../scrape.js');
 
 const html = fs.readFileSync(path.join(__dirname, 'fixtures/fuel-events.html'), 'utf8');
 const BASE = 'https://www.fuelrockclub.co.uk';
@@ -89,4 +89,39 @@ test('does not take a page heading just before the first event as its title', ()
   const [ev] = parseFuelEvents(page, { today: new Date(2026, 11, 7) });
   assert.equal(ev.title, 'THE DARKNESS');
   assert.equal(ev.date, '20/12/2026');
+});
+
+// fixtures/fuel-events-page.json: the real rendered events page (scripts and
+// styles stripped), captured 7 Dec 2026.
+test('parses the real events page captured on 7 Dec 2026', () => {
+  const { html } = require('./fixtures/fuel-events-page.json');
+  const events = parseFuelEvents(html, { today: new Date(2026, 11, 7) });
+  assert.equal(events.length, 12);
+  assert.deepEqual(events[0], {
+    title: 'Limescale', date: '08/12/2026', eventStartDate: '2026-12-08',
+    url: `${BASE}/limescale/`, imageUrl: events[0].imageUrl, venue: 'Fuel Rock Club',
+  });
+  assert.match(events[0].imageUrl, /^https:\/\/www\.fuelrockclub\.co\.uk\/wp-content\//);
+  assert.equal(events[11].title, 'Burial, Iselder, Foul Body Autopsy and Their Last Stop');
+  // None of the past-events grid (Sunshine & Roses, Slackrr, ...) leaks in.
+  assert.ok(events.every((e) => e.eventStartDate >= '2026-12-07'));
+  assert.ok(!events.some((e) => /sunshine-roses|slackrr/.test(e.url)));
+});
+
+test('reads doors, ages, price and ticket link from an event page', () => {
+  const page = `<html><body><header><a href="/events/">EVENTS</a></header><main>
+    <h1>Limescale</h1><p>2026-12-08</p><p>Limescale is an up-and-coming alternative band.</p>
+    <p><strong>DOORS:</strong>19:30</p><p><strong>AGES:</strong> All ages -18+ from 10pm</p>
+    <p><strong>TICKETS</strong> £4.40+booking</p>
+    <a href="https://www.universe.com/events/limescale-tickets-B359GX">TICKETS</a>
+    <a href="https://www.facebook.com/fuelrockclub">Facebook</a></main></body></html>`;
+  assert.deepEqual(parseFuelEventPage(page), {
+    doors: '19:30',
+    ages: 'All ages -18+ from 10pm',
+    ticketPriceFrom: 4.4,
+    ticketPriceLabel: '£4.40 + booking fee',
+    ticketUrl: 'https://www.universe.com/events/limescale-tickets-B359GX',
+  });
+  assert.deepEqual(parseFuelEventPage('<body><p>Tickets: Sold Out</p></body>'), { soldOut: true });
+  assert.deepEqual(parseFuelEventPage('<body><p>Their first show quickly sold out.</p></body>'), {});
 });

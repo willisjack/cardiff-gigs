@@ -405,7 +405,7 @@ function inferPrimaryCategory(ev) {
   const venue = String(ev.venue || '').toLowerCase();
 
   // Music-first venues — default to Music
-  if (/globe\s*cardiff|tramshed|clwb\s*ifor|depot\s*cardiff|cardiff\s*su|utilita|fuel|gate/.test(venue)) return 'Music';
+  if (/globe\s*cardiff|tramshed|clwb\s*ifor|depot\s*cardiff|cardiff\s*su|utilita|fuel|gate|jacobs\s*basement/.test(venue)) return 'Music';
 
   // Arts/theatre venues — default to Theatre only if no music signals
   if (/new\s*theatre|millennium\s*centre|wmc|the\s*gate/.test(venue)) return 'Theatre';
@@ -3045,151 +3045,201 @@ async function scrapeTheGate(context) {
   return events;
 }
 
+const FUEL_EVENTS_URL = 'https://www.fuelrockclub.co.uk/events/';
+// Site pages that live at /<slug>/ like event pages but aren't events.
+const FUEL_NON_EVENT_SLUGS = new Set([
+  'about', 'contact', 'news', 'events', 'store', 'shop', 'home', 'gallery',
+  'privacy-policy', 'cookie-policy', 'terms', 'terms-and-conditions', 'accessibility',
+]);
+
+/**
+ * Parse the upcoming events off fuelrockclub.co.uk/events/.
+ *
+ * The page is built in Elementor: upcoming events are widget blocks (date as
+ * DD/MM/YYYY, a heading, a blurb and an "EVENT DETAILS & TICKETS" button, all
+ * linking to /<slug>/), followed by a posts grid of
+ * <article class="... category-past-events ..."> for events that have
+ * already happened. Neither has stable class names to hang selectors on, so
+ * work from the links: each upcoming event is the largest block around its
+ * link that holds no other event's link.
+ */
+function parseFuelEvents(html, { baseUrl = FUEL_EVENTS_URL, today = new Date() } = {}) {
+  const $ = cheerio.load(html);
+  const host = new URL(baseUrl).host;
+  const pad = (n) => String(n).padStart(2, '0');
+  const todayYmd = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+  const clean = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+
+  function eventHref(raw) {
+    if (!raw) return null;
+    let u;
+    try { u = new URL(raw, baseUrl); } catch { return null; }
+    if (u.host !== host) return null;
+    const segs = u.pathname.split('/').filter(Boolean);
+    if (segs.length !== 1 || FUEL_NON_EVENT_SLUGS.has(segs[0].toLowerCase())) return null;
+    return `${u.origin}/${segs[0]}/`;
+  }
+
+  const anchorsByHref = new Map();
+  $('a[href]').each((_, a) => {
+    const href = eventHref($(a).attr('href'));
+    if (!href) return;
+    if (!anchorsByHref.has(href)) anchorsByHref.set(href, []);
+    anchorsByHref.get(href).push(a);
+  });
+
+  const holdsOtherEvent = (el, href) =>
+    $(el).find('a[href]').toArray().some((a) => {
+      const h = eventHref($(a).attr('href'));
+      return h && h !== href;
+    });
+
+  const events = [];
+  for (const [href, anchors] of anchorsByHref) {
+    if (anchors.some((a) => $(a).closest('[class*="past-event"]').length)) continue;
+
+    const cardFor = (a) => {
+      let card = a;
+      for (let p = a.parent; p && p.type === 'tag' && p.name !== 'body'; p = p.parent) {
+        if (holdsOtherEvent(p, href)) break;
+        card = p;
+      }
+      return card;
+    };
+    // Usually one wrapper holds the whole event. If the widgets are flat
+    // siblings instead, the date can sit in a block of its own just before
+    // the link blocks, so fall back to those (back to the previous event).
+    const linkBlocks = [...new Set(anchors.map(cardFor))];
+    const $card = $(linkBlocks);
+    const dateRe = /(?<!\d)(\d{1,2})\/(\d{1,2})\/(\d{4})(?!\d)/;
+    const textOf = (els) => clean(els.map((el) => $(el).text()).join(' '));
+    let m = textOf(linkBlocks).match(dateRe);
+    for (let s = $(linkBlocks[0]).prev(); !m && s.length; s = s.prev()) {
+      if (eventHref(s.attr('href')) || holdsOtherEvent(s[0], href)) break;
+      m = textOf([s[0]]).match(dateRe);
+    }
+    if (!m) continue; // nav/footer links end up here: no date in their block
+    const ymd = `${m[3]}-${pad(m[2])}-${pad(m[1])}`;
+    if (ymd < todayYmd) continue;
+
+    const isButton = (t) => !t || /^(event details|tickets|more info|read more|book|buy)/i.test(t) || /^\d{1,2}\/\d{1,2}\/\d{4}$/.test(t);
+    // Prefer a heading that links to the event, then any heading in its block.
+    const headings = $card.find('h1, h2, h3, h4, h5, h6').toArray();
+    const linksHere = (h) => $(h).find('a[href]').toArray().some((a) => eventHref($(a).attr('href')) === href);
+    let title = [...headings.filter(linksHere), ...headings]
+      .map((h) => clean($(h).text())).find((t) => !isButton(t)) || '';
+    if (!title) {
+      title = anchors.map((a) => clean($(a).text())).filter((t) => !isButton(t))
+        .sort((a, b) => b.length - a.length)[0] || '';
+    }
+    if (!title) continue;
+
+    let imageUrl = '';
+    for (const img of $card.find('img').toArray()) {
+      const $img = $(img);
+      const raw = $img.attr('data-src') || $img.attr('data-lazy-src') || $img.attr('src')
+        || ($img.attr('srcset') || '').split(/\s+/)[0] || '';
+      if (raw && !raw.startsWith('data:')) {
+        try { imageUrl = new URL(raw, baseUrl).href; } catch { imageUrl = raw; }
+        break;
+      }
+    }
+
+    events.push({
+      title,
+      date: `${pad(m[1])}/${pad(m[2])}/${m[3]}`,
+      eventStartDate: ymd, // detail-page enrichment replaces this with the full start time
+      url: href,
+      imageUrl,
+      venue: 'Fuel Rock Club',
+    });
+  }
+  return events;
+}
+
+/**
+ * Pull doors time, ages, price and ticket link from a Fuel event page. The
+ * pages carry no event schema, just text like
+ * "DOORS:19:30 AGES: All ages -18+ from 10pm TICKETS £4.40+booking".
+ */
+function parseFuelEventPage(html) {
+  const $ = cheerio.load(html);
+  $('script, style, noscript, header, footer, nav').remove();
+  // Keep block boundaries as spaces so "19:30</p><p>AGES" doesn't glue together.
+  $('p, div, li, br, h1, h2, h3, h4, h5, h6, td, section, article').each((_, el) => { $(el).after(' '); });
+  const text = $('body').text().replace(/\s+/g, ' ');
+  const out = {};
+  const doors = text.match(/\bdoors\s*:?\s*(\d{1,2})[:.](\d{2})\s*([ap]\.?m)?/i);
+  if (doors) {
+    let h = Number(doors[1]);
+    if (doors[3] && /p/i.test(doors[3]) && h < 12) h += 12;
+    out.doors = `${String(h).padStart(2, '0')}:${doors[2]}`;
+  }
+  const ages = text.match(/\bages?\s*:\s*(.+?)(?=\s+(?:tickets?|doors|price|entry)\b|$)/i);
+  if (ages) out.ages = ages[1].trim().slice(0, 80);
+  const price = text.match(/\btickets?\s*:?\s*£\s*(\d+(?:\.\d{1,2})?)\s*(\+\s*booking(?:\s*fee)?)?/i);
+  if (price) {
+    out.ticketPriceFrom = Number(price[1]);
+    out.ticketPriceLabel = `£${price[1]}${price[2] ? ' + booking fee' : ''}`;
+  } else if (/\b(free entry|free admission|entry:?\s*free)\b/i.test(text)) {
+    out.ticketPriceFrom = 0;
+    out.ticketPriceLabel = 'Free';
+  }
+  // Only the ticket line counts: bios say things like "their first show sold out".
+  if (/\btickets?\s*:?\s*sold\s*out\b/i.test(text)) out.soldOut = true;
+  const ticket = $('a[href]').toArray().map((a) => $(a).attr('href'))
+    .find((h) => /^https?:\/\//i.test(h) && !/fuelrockclub\.co\.uk|bigcartel|facebook|instagram|twitter|x\.com|tiktok|google/i.test(h)
+      && /ticket|universe\.com|skiddle|eventbrite|dice\.fm|seetickets|fatsoma|wegottickets|ticketweb|gigantic|ticketsource/i.test(h));
+  if (ticket) out.ticketUrl = ticket;
+  return out;
+}
+
 async function scrapeFuel(context) {
   console.log('Scraping Fuel Rock Club...');
   const page = await context.newPage();
-  await gotoAndSettle(page, 'https://www.fuelrockclub.co.uk/events/', null);
-
-  // Wait for iframes or direct event containers to appear
-  await new Promise(r => setTimeout(r, 5_000));
-
-  const iframeAudit = await page.evaluate(() =>
-    Array.from(document.querySelectorAll('iframe')).map(f => ({
-      src: f.getAttribute('src') || '(no src)',
-      id: f.id || '',
-      className: f.className || '',
-    }))
-  );
-  console.log('  Fuel: iframes found:', iframeAudit.length ? iframeAudit : ['none']);
-
-  // --- Path A: SociableKit or Facebook iframe ---
-  const iframeSelectors = [
-    'iframe[src*="sociablekit"]',
-    'iframe[src*="sociable"]',
-    'iframe[src*="facebook.com/plugins/page"]',
-    'iframe[src*="facebook.com/events"]',
-    'iframe[id*="sociable"]',
-    'iframe[class*="sociable"]',
-  ];
-
-  let iframeElement = null;
-  for (const sel of iframeSelectors) {
-    iframeElement = await page.$(sel);
-    if (iframeElement) {
-      console.log(`  Fuel: matched iframe selector: ${sel}`);
-      break;
-    }
-  }
-
-  if (iframeElement) {
-    const frame = await iframeElement.contentFrame();
-    if (frame) {
-      await frame.waitForSelector('.sk-event-item', { timeout: 15_000 }).catch(() => {});
-      await new Promise(r => setTimeout(r, 2_000));
-      const events = await frame.evaluate(() => {
-        function cleanText(t) { return t?.replace(/\s+/g, ' ').trim() || ''; }
-        return Array.from(document.querySelectorAll('.sk-event-item')).map(item => {
-          const title = cleanText(item.querySelector('.sk-event-item-title')?.innerText);
-          const url =
-            item.querySelector('.sk-event-item-fb-link')?.href ||
-            item.querySelector('.sk-event-item-gettickets')?.href || '';
-          const rawImage = item.querySelector('img')?.getAttribute('src') || '';
-          const timeEl = item.querySelector('.sk-event-item-date time');
-          return {
-            title, date: cleanText(timeEl?.innerText), eventStartDate: timeEl?.getAttribute('datetime') || '',
-            url, imageUrl: rawImage && !rawImage.startsWith('data:') ? rawImage : '',
-            venue: 'Fuel Rock Club', scrapedAt: new Date().toISOString(),
-          };
-        }).filter(e => e.title && e.url);
-      });
-      await page.close();
-      console.log(`  Fuel: ${events.length} events (via iframe)`);
-      return events;
-    }
-    console.log('  Fuel: iframe found but content not accessible (cross-origin)');
-  }
-
-  // --- Path B: Direct on-page event listing (tribe / WP / custom) ---
-  const selectorAudit = await page.evaluate(() => {
-    const checks = [
-      'article.type-tribe_events',
-      '.tribe-events-pro-grid__event',
-      '.tribe-common-l-container article',
-      'article[class*="event"]',
-      '.event-item',
-      '.events-list__item',
-      'a[href*="/event"]',
-      'a[href*="eventbrite"]',
-      'a[href*="seetickets"]',
-      'a[href*="dice.fm"]',
-      'a[href*="ticketweb"]',
-      'a[href*="wegottickets"]',
-    ];
-    return checks.map(sel => ({ sel, count: document.querySelectorAll(sel).length }));
-  });
-  console.log('  Fuel selector audit:', JSON.stringify(selectorAudit));
-
-  // Full page structure dump
-  const pageDump = await page.evaluate(() => {
-    const bodyText = (document.body?.innerText || '').slice(0, 1000).replace(/\s+/g, ' ');
-    const allLinks = Array.from(document.querySelectorAll('a[href]'))
-      .map(a => a.getAttribute('href') || '')
-      .filter(h => h && !h.startsWith('#') && !h.startsWith('javascript'))
-      .slice(0, 50);
-    const tagClasses = {};
-    for (const tag of ['article', 'li', 'div', 'section']) {
-      const els = document.querySelectorAll(tag + '[class]');
-      const cls = new Set();
-      for (const el of els) for (const c of el.classList) cls.add(c);
-      if (cls.size) tagClasses[tag] = [...cls].slice(0, 30).join(' ');
-    }
-    return { bodyText, allLinks, tagClasses };
-  });
-  console.log('  Fuel body snippet:', pageDump.bodyText);
-  console.log('  Fuel all links (sample):', pageDump.allLinks);
-  console.log('  Fuel element classes:', JSON.stringify(pageDump.tagClasses));
-
-  const events = await page.evaluate(() => {
-    function extractItem(item) {
-      let imageUrl = '';
-      const img = item.querySelector('img[src], img[data-src], img[data-lazy-src]');
-      if (img) {
-        const raw = img.getAttribute('src') || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || '';
-        if (raw && !raw.startsWith('data:')) {
-          try { imageUrl = new URL(raw, location.href).href; } catch { imageUrl = raw.trim(); }
-        }
+  try {
+    await gotoAndSettle(page, FUEL_EVENTS_URL, 'a[href*="fuelrockclub.co.uk/"]');
+    // Elementor lazy-loads widgets as they scroll into view.
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.body.scrollHeight; y += 800) {
+        window.scrollTo(0, y);
+        await new Promise((r) => setTimeout(r, 150));
       }
-      const title = item.querySelector('h2 a, h3 a, h2, h3, .tribe-event-url, .event-title')?.innerText?.trim() || '';
-      const dateEl = item.querySelector(
-        '.tribe-event-date-start, time, .event-date, .date, span[class*="date"], p[class*="date"]'
-      );
-      const url = item.querySelector('a.url, a[href*="/event"]')?.href || item.querySelector('a[href]')?.href || '';
-      return {
-        title, date: dateEl?.innerText?.trim() || dateEl?.getAttribute('datetime') || '',
-        eventStartDate: dateEl?.getAttribute('datetime') || '',
-        url, imageUrl, venue: 'Fuel Rock Club', scrapedAt: new Date().toISOString(),
-      };
+    }).catch(() => {});
+    await page.waitForTimeout(1_000);
+
+    const scrapedAt = new Date().toISOString();
+    const events = parseFuelEvents(await page.content()).map((e) => ({ ...e, scrapedAt }));
+
+    // Doors time, price and ages only appear on each event's own page.
+    for (const ev of events) {
+      try {
+        const res = await context.request.get(ev.url, { timeout: 30_000 });
+        if (!res.ok()) continue;
+        const info = parseFuelEventPage(await res.text());
+        if (info.doors) ev.eventStartDate = `${ev.eventStartDate} ${info.doors}:00`;
+        if (info.ticketPriceFrom != null) {
+          ev.ticketPriceFrom = info.ticketPriceFrom;
+          ev.ticketCurrency = 'GBP';
+          ev.ticketPriceLabel = info.ticketPriceLabel;
+        }
+        const details = [info.doors && `Doors ${info.doors}`, info.ages && `Ages: ${info.ages}`, info.soldOut && 'Sold out'].filter(Boolean).join(' · ');
+        if (details) ev.details = details;
+        if (info.ticketUrl) ev.ticketUrl = info.ticketUrl;
+      } catch (err) {
+        console.log(`  Fuel: couldn't read ${ev.url}: ${err.message}`);
+      }
     }
 
-    const strategies = [
-      'article.type-tribe_events',
-      '.tribe-events-pro-grid__event',
-      '.tribe-common-l-container article',
-      'article[class*="event"]',
-      '.event-item',
-      '.events-list__item',
-    ];
-
-    for (const sel of strategies) {
-      const items = Array.from(document.querySelectorAll(sel));
-      if (items.length > 0) return items.map(extractItem).filter(e => e.title);
+    if (!events.length) {
+      const snippet = await page.evaluate(() => (document.body?.innerText || '').slice(0, 800).replace(/\s+/g, ' '));
+      console.log('  Fuel: no upcoming events parsed. Body snippet:', snippet);
     }
-    return [];
-  });
-
-  await page.close();
-  console.log(`  Fuel: ${events.length} events (direct)`);
-  return events;
+    console.log(`  Fuel: ${events.length} upcoming events`);
+    return events;
+  } finally {
+    await page.close();
+  }
 }
  
 
@@ -4842,6 +4892,236 @@ function writeStatusReport({
 // `venue` is the label the scraper stamps on its events. It lets status.json
 // name the venue behind a scraper that failed and so returned nothing to read
 // a label from — without it, a silent venue has no entry to show.
+// ---------------------------------------------------------------------------
+// Jacobs Basement (Skiddle listing widget on jacobsroofgarden.co.uk/book)
+// ---------------------------------------------------------------------------
+
+// The Jacobs /book page (a Google Site) embeds Skiddle's listing widget for
+// promoter 169976. It mixes Jacobs Roof Garden, Jacobs Antiques Market and
+// Jacobs Basement events; only the Basement ones are wanted here.
+const JACOBS_SKIDDLE_WIDGET_URL =
+  'https://www.skiddle.com/infofeed/listing-widget/listing-widget.php?pid=169976&fetchLimit=8&appendLimit=8&orderBy=date';
+const JACOBS_BASEMENT_RE = /jacobs\s+basement/i;
+
+const MONTHS_SHORT = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const pad2 = (n) => String(n).padStart(2, '0');
+
+/** "5:30 pm" / "8:00 PM" / "7pm" → "17:30" (or null). */
+function to24h(t) {
+  const m = String(t || '').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i);
+  if (!m) return null;
+  let h = Number(m[1]) % 12;
+  if (/p/i.test(m[3])) h += 12;
+  return `${pad2(h)}:${m[2] || '00'}`;
+}
+
+/**
+ * Parse Skiddle widget cards (outerHTML captured while hovered, so the hover
+ * overlay with age, times and blurb is present) into Jacobs Basement events.
+ * Roof Garden / Antiques Market and cancelled events are dropped.
+ */
+function parseJacobsBasementCards(cardHtmls, { now = new Date() } = {}) {
+  const clean = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+  const events = [];
+  const seen = new Set();
+  for (const html of cardHtmls) {
+    const $ = cheerio.load(html);
+    const paras = $('p').toArray().map((p) => clean($(p).text())).filter(Boolean);
+    const location = paras.find((t) => /,\s*cardiff$/i.test(t) || /^jacobs\b/i.test(t)) || '';
+    if (!JACOBS_BASEMENT_RE.test(location)) continue;
+    // Cancelled events carry a "cancelled" badge and button label.
+    if ($('div, span, p').toArray().some((el) => /^cancell?ed$/i.test(clean($(el).text())))) continue;
+
+    const url = ($('h3 a[href]').attr('href') || $('a[href*="skiddle.com/whats-on"]').attr('href') || '').trim();
+    const title = clean($('h3').text()) || clean($('a[title]').last().attr('title'));
+    if (!title || !url || seen.has(url)) continue;
+    seen.add(url);
+
+    // "Fri 26th Feb" — no year, so take the next occurrence.
+    const dm = paras.map((t) => t.match(/^(?:[a-z]{3}\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3})/i)).find(Boolean);
+    let ymd = '';
+    if (dm) {
+      const mo = MONTHS_SHORT.indexOf(dm[2].toLowerCase());
+      if (mo >= 0) ymd = `${inferYearForMonthDay(now.toISOString(), mo, Number(dm[1]))}-${pad2(mo + 1)}-${pad2(dm[1])}`;
+    }
+
+    // Hover overlay extras.
+    const minAge = paras.map((t) => t.match(/minimum age:?\s*(\d+)/i)).find(Boolean);
+    const times = paras.map((t) => t.match(/^(\d{1,2}(?::\d{2})?\s*[ap]m)\s*(?:til|till|until|to|-|–)\s*(\d{1,2}(?::\d{2})?\s*[ap]m)$/i)).find(Boolean);
+    const blurb = $('div[style*="max-height: 100px"] p').toArray().map((p) => clean($(p).text())).join(' ')
+      || paras.filter((t) => t.length > 40 && t !== title).pop() || '';
+
+    const start = times && to24h(times[1]);
+    const end = times && to24h(times[2]);
+    const img = $('img[src]').attr('src') || '';
+    const ev = {
+      title,
+      date: ymd ? formatUkLongDate(localNoon(...ymd.split('-').map((n, i) => Number(n) - (i === 1 ? 1 : 0)))) : (dm ? dm[0] : ''),
+      url,
+      imageUrl: img.replace(/\?.*$/, ''),
+      venue: 'Jacobs Basement',
+    };
+    if (ymd) ev.eventStartDate = start ? `${ymd} ${start}:00` : ymd;
+    if (ymd && end) {
+      // "til 2:00 am" runs into the next day.
+      let endYmd = ymd;
+      if (start && end < start) {
+        const d = localNoon(...ymd.split('-').map((n, i) => Number(n) - (i === 1 ? 1 : 0)));
+        d.setDate(d.getDate() + 1);
+        endYmd = `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+      }
+      ev.eventEndDate = `${endYmd} ${end}:00`;
+    }
+    if (blurb) ev.shortDescription = blurb;
+    const details = [minAge && `Minimum age: ${minAge[1]}`, times && `${times[1]} – ${times[2]}`].filter(Boolean).join(' · ');
+    if (details) ev.details = details;
+    events.push(ev);
+  }
+  return events;
+}
+
+async function scrapeJacobsBasement(context) {
+  console.log('Scraping Jacobs Basement...');
+  const page = await context.newPage();
+  try {
+    await page.setViewportSize({ width: 1280, height: 1000 });
+    // Skeleton cards render first; wait for real ones with event links.
+    await gotoAndSettle(page, JACOBS_SKIDDLE_WIDGET_URL, '.sklw-MuiCard-root h3 a[href*="/whats-on/"]');
+    await page.waitForLoadState('networkidle', { timeout: 15_000 }).catch(() => {});
+
+    // "Show more" appends the next batch; click until it's gone.
+    for (let i = 0; i < 25; i++) {
+      const more = page.locator('button:has-text("Show more")');
+      if (!(await more.count())) break;
+      const n = await page.locator('.sklw-MuiCard-root').count();
+      await more.first().click();
+      await page.waitForFunction((prev) => document.querySelectorAll('.sklw-MuiCard-root').length > prev, n, { timeout: 10_000 }).catch(() => {});
+    }
+
+    // The age / times / blurb overlay only exists while a card is hovered,
+    // so hover each Basement card before capturing it.
+    const cards = page.locator('.sklw-MuiCard-root');
+    const total = await cards.count();
+    const htmls = [];
+    for (let i = 0; i < total; i++) {
+      const card = cards.nth(i);
+      if (!JACOBS_BASEMENT_RE.test(await card.innerText())) continue;
+      await card.scrollIntoViewIfNeeded().catch(() => {});
+      await card.hover().catch(() => {});
+      await page.waitForTimeout(600);
+      htmls.push(await card.evaluate((el) => el.outerHTML));
+    }
+
+    const scrapedAt = new Date().toISOString();
+    const events = parseJacobsBasementCards(htmls).map((e) => ({ ...e, scrapedAt }));
+    console.log(`  Jacobs Basement: ${events.length} events (${htmls.length} Basement cards of ${total})`);
+    return events;
+  } finally {
+    await page.close();
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Porters (SociableKit Facebook-events widget on porterscardiff.org)
+// ---------------------------------------------------------------------------
+
+const PORTERS_EVENTS_URL = 'https://www.porterscardiff.org/events-1';
+
+/**
+ * Parse SociableKit event cards (<article class="sk-event-item">) from the
+ * Porters events page. Each card carries the full Facebook description; the
+ * "Read More" modal adds only a map and the Facebook link, which is built
+ * from the card's data-id instead.
+ */
+function parsePortersCards(cardHtmls, { now = new Date() } = {}) {
+  const clean = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+  const todayYmd = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
+  const events = [];
+  const seen = new Set();
+  for (const html of cardHtmls) {
+    const $ = cheerio.load(html);
+    const $card = $('.sk-event-item').first();
+    const title = clean($card.find('.sk-event-item-title').first().text());
+    if (!title) continue;
+
+    // "Dec 10, 2026 · 8:00 PM" — use the displayed (local) time; the
+    // datetime attribute is the same wall-clock time mislabelled as UTC.
+    const $time = $card.find('.sk-event-item-info time').first();
+    const shown = clean($time.text());
+    const dm = shown.match(/([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})/);
+    let ymd = '';
+    if (dm && MONTHS_SHORT.includes(dm[1].toLowerCase())) {
+      ymd = `${dm[3]}-${pad2(MONTHS_SHORT.indexOf(dm[1].toLowerCase()) + 1)}-${pad2(dm[2])}`;
+    } else {
+      ymd = String($time.attr('datetime') || '').slice(0, 10);
+    }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd) || ymd < todayYmd) continue;
+    const start = to24h(shown);
+
+    const id = String($card.attr('data-id') || '').split('-')[0];
+    const url = /^\d+$/.test(id) ? `https://www.facebook.com/events/${id}/` : PORTERS_EVENTS_URL;
+    const key = `${url}|${ymd}|${title}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const $desc = $card.find('.sk-event-item-desc').first();
+    $desc.find('br').replaceWith('\n');
+    const blocks = $desc.find('div').toArray()
+      .filter((d) => !$(d).find('div').length)
+      .map((d) => $(d).text().split('\n').map(clean).filter(Boolean).join('\n'))
+      .filter((t) => t && !/^(see less|read more)$/i.test(t));
+    const description = blocks.join('\n\n') || clean($desc.text());
+
+    const img = $card.find('img.sk-event-card__image, .sk-event-item-thumbnail img').attr('src') || '';
+    const ev = {
+      title,
+      date: formatUkLongDate(localNoon(Number(ymd.slice(0, 4)), Number(ymd.slice(5, 7)) - 1, Number(ymd.slice(8, 10)))),
+      eventStartDate: start ? `${ymd} ${start}:00` : ymd,
+      url,
+      imageUrl: img,
+      venue: 'Porters Cardiff',
+    };
+    if (description) ev.description = description;
+    events.push(ev);
+  }
+  return events;
+}
+
+async function scrapePorters(context) {
+  console.log('Scraping Porters...');
+  const page = await context.newPage();
+  try {
+    await page.setViewportSize({ width: 1280, height: 1000 });
+    await gotoAndSettle(page, PORTERS_EVENTS_URL, 'iframe[src*="sociablekit"]');
+    const iframe = await page.waitForSelector('iframe[src*="sociablekit"]', { timeout: 30_000 });
+    await iframe.scrollIntoViewIfNeeded().catch(() => {});
+    const frame = await iframe.contentFrame();
+    if (!frame) throw new Error('SociableKit iframe not accessible');
+
+    // The widget renders inside an open shadow root; Playwright locators
+    // pierce it, plain querySelector does not.
+    await frame.locator('.sk-event-item').first().waitFor({ timeout: 30_000 });
+    for (let i = 0; i < 25; i++) {
+      const more = frame.locator('.sk-events-loadmore');
+      if (!(await more.count()) || !(await more.first().isVisible().catch(() => false))) break;
+      const n = await frame.locator('.sk-event-item').count();
+      await more.first().click();
+      for (let t = 0; t < 20 && (await frame.locator('.sk-event-item').count()) <= n; t++) {
+        await page.waitForTimeout(500);
+      }
+      if ((await frame.locator('.sk-event-item').count()) <= n) break;
+    }
+
+    const htmls = await frame.locator('.sk-event-item').evaluateAll((els) => els.map((el) => el.outerHTML));
+    const scrapedAt = new Date().toISOString();
+    const events = parsePortersCards(htmls).map((e) => ({ ...e, scrapedAt }));
+    console.log(`  Porters: ${events.length} upcoming events (${htmls.length} cards)`);
+    return events;
+  } finally {
+    await page.close();
+  }
+}
+
 const SCRAPERS = [
   { name: 'Globe',              fn: scrapeGlobe,             venue: 'The Globe Cardiff'        },
   { name: 'WMC',                fn: scrapeWMC,               venue: 'Wales Millennium Centre'  },
@@ -4860,6 +5140,8 @@ const SCRAPERS = [
   { name: 'Llandaff Cathedral', fn: scrapeLlandaffCathedral, venue: 'Llandaff Cathedral'       },
   { name: 'Paradise Garden',    fn: scrapeParadiseGarden,    venue: 'Paradise Garden'          },
   { name: 'Stage & Stem',       fn: scrapeStageAndStem,      venue: 'Stage & Stem'             },
+  { name: 'Jacobs Basement',    fn: scrapeJacobsBasement,    venue: 'Jacobs Basement'          },
+  { name: 'Porters',            fn: scrapePorters,           venue: 'Porters Cardiff'          },
   // { name: 'Acapela',         fn: scrapeAcapela,           venue: 'Acapela Studio'           },
   // { name: 'Chapter Arts',    fn: scrapeChapterArts,       venue: 'Chapter Arts Centre'      },
 ];
@@ -5070,4 +5352,4 @@ if (require.main === module && process.argv.includes('--dates-only')) {
   scrapeAll(resolveScrapers(process.argv.slice(2))).catch(console.error);
 }
 
-module.exports = { parseParadiseGardenMonth, paradiseGardenMonthSlugs };
+module.exports = { parseParadiseGardenMonth, paradiseGardenMonthSlugs, parseFuelEvents, parseFuelEventPage, parseJacobsBasementCards, parsePortersCards };

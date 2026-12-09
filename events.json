@@ -1289,28 +1289,6 @@
     "date": "Thursday, 28 January 2027"
   },
   {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
-  },
-  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1327,20 +1305,14 @@
       "avgOccupancyPct": 29,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 47,
+      "performancesWithData": 46,
       "tierCounts": {
-        "GOOD AVAILABILITY": 30,
+        "GOOD AVAILABILITY": 29,
         "MODERATE AVAILABILITY": 13,
         "LIMITED AVAILABILITY": 4
       }
     },
     "performances": [
-      {
-        "date": "Wed 9 Dec 2026, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
-      },
       {
         "date": "Thu 10 Dec 2026, 2:30pm",
         "availability": "GOOD AVAILABILITY",
@@ -1631,6 +1603,28 @@
     "primaryCategory": "Musical Theatre"
   },
   {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "For Wales, See Wales - Christmas Live Show!",
     "date": "Sunday, 13 December 2026",
     "url": "https://www.wmc.org.uk/events/for-wales-see-wales-christmas-live-show",
@@ -1710,11 +1704,25 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 1,
+      "performancesWithData": 2,
       "tierCounts": {
-        "SOLD OUT": 1
+        "SOLD OUT": 2
       }
     },
+    "performances": [
+      {
+        "date": "Fri 18 Dec 2026, 3:00pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Fri 18 Dec 2026, 7:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      }
+    ],
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "imageUrls": [
@@ -2918,14 +2926,14 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 27,
+      "avgOccupancyPct": 28,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
       "performancesWithData": 16,
       "tierCounts": {
         "GOOD AVAILABILITY": 11,
-        "MODERATE AVAILABILITY": 4,
-        "LIMITED AVAILABILITY": 1
+        "MODERATE AVAILABILITY": 3,
+        "LIMITED AVAILABILITY": 2
       }
     },
     "performances": [
@@ -2967,9 +2975,9 @@
       },
       {
         "date": "Sat 6 Mar 2027, 2:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "LIMITED AVAILABILITY",
+        "availabilityRange": "61-90%",
+        "availabilityEstimate": 76
       },
       {
         "date": "Sat 6 Mar 2027, 7:30pm",
@@ -6421,9 +6429,9 @@
       "avgOccupancyPct": 15,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 15,
-      "performancesWithData": 5,
+      "performancesWithData": 7,
       "tierCounts": {
-        "GOOD AVAILABILITY": 5
+        "GOOD AVAILABILITY": 7
       }
     },
     "performances": [
@@ -6453,6 +6461,18 @@
       },
       {
         "date": "Thu 27 Jan 2028, 7:30pm",
+        "availability": "GOOD AVAILABILITY",
+        "availabilityRange": "0-30%",
+        "availabilityEstimate": 15
+      },
+      {
+        "date": "Fri 28 Jan 2028, 7:30pm",
+        "availability": "GOOD AVAILABILITY",
+        "availabilityRange": "0-30%",
+        "availabilityEstimate": 15
+      },
+      {
+        "date": "Sat 29 Jan 2028, 2:30pm",
         "availability": "GOOD AVAILABILITY",
         "availabilityRange": "0-30%",
         "availabilityEstimate": 15
@@ -6499,8 +6519,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 72,
-      "totalAvailable": 844,
-      "totalOccupied": 5652,
+      "totalAvailable": 840,
+      "totalOccupied": 5656,
       "performancesWithData": 6
     },
     "popularityScore": 80,
@@ -6716,8 +6736,8 @@
       "avgOccupancyPct": 90,
       "maxOccupancyPct": 90,
       "minOccupancyPct": 90,
-      "totalAvailable": 110,
-      "totalOccupied": 972,
+      "totalAvailable": 106,
+      "totalOccupied": 976,
       "performancesWithData": 1
     },
     "popularityScore": 66,
@@ -6757,8 +6777,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 71,
-      "totalAvailable": 299,
-      "totalOccupied": 738,
+      "totalAvailable": 296,
+      "totalOccupied": 741,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -6932,9 +6952,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 85,
-      "minOccupancyPct": 74,
-      "totalAvailable": 645,
-      "totalOccupied": 2601,
+      "minOccupancyPct": 75,
+      "totalAvailable": 639,
+      "totalOccupied": 2607,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -6974,8 +6994,8 @@
       "avgOccupancyPct": 100,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 100,
-      "totalAvailable": 2,
-      "totalOccupied": 1080,
+      "totalAvailable": 1,
+      "totalOccupied": 1081,
       "performancesWithData": 1
     },
     "popularityScore": 80,
@@ -7139,8 +7159,8 @@
       "avgOccupancyPct": 62,
       "maxOccupancyPct": 62,
       "minOccupancyPct": 62,
-      "totalAvailable": 397,
-      "totalOccupied": 643,
+      "totalAvailable": 393,
+      "totalOccupied": 647,
       "performancesWithData": 1
     },
     "popularityScore": 32,
@@ -7338,8 +7358,8 @@
       "avgOccupancyPct": 83,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 76,
-      "totalAvailable": 729,
-      "totalOccupied": 3584,
+      "totalAvailable": 727,
+      "totalOccupied": 3586,
       "performancesWithData": 4
     },
     "popularityScore": 66,
@@ -7423,8 +7443,8 @@
       "avgOccupancyPct": 95,
       "maxOccupancyPct": 95,
       "minOccupancyPct": 95,
-      "totalAvailable": 51,
-      "totalOccupied": 917,
+      "totalAvailable": 46,
+      "totalOccupied": 922,
       "performancesWithData": 1
     },
     "popularityScore": 72,
@@ -7508,7 +7528,7 @@
       "totalOccupied": 686,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Classic Rock Show 2027  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Featuring The Beatles, Pink Floyd, Led Zeppelin, Queen, The Rolling Stones, AC/DC, The Eagles, Dire Straits, Meat Loaf, Van Halen, The Who, Lynyrd Skynyrd, ZZ Top, Fleetwood Mac and more An amazing opportunity for rock fans, young and old, to celebrate three decades of the world’s greatest classic rock music with a stunning multi-million dollar sound and light show to match. Note-for-note, anthem after anthem and riff after riff - culminating in a show-stopping guitar duel, that is definitely not to be missed. 'Utterly Brilliant In Every Way’ Chicago Tribune 'A Gem Of A Rock Show’ YouTube",
@@ -7620,13 +7640,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 82,
+    "availabilityEstimate": 83,
     "seatingAggregate": {
-      "avgOccupancyPct": 82,
-      "maxOccupancyPct": 82,
-      "minOccupancyPct": 82,
-      "totalAvailable": 185,
-      "totalOccupied": 855,
+      "avgOccupancyPct": 83,
+      "maxOccupancyPct": 83,
+      "minOccupancyPct": 83,
+      "totalAvailable": 181,
+      "totalOccupied": 859,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -7669,8 +7689,8 @@
       "avgOccupancyPct": 97,
       "maxOccupancyPct": 97,
       "minOccupancyPct": 97,
-      "totalAvailable": 29,
-      "totalOccupied": 1005,
+      "totalAvailable": 28,
+      "totalOccupied": 1006,
       "performancesWithData": 1
     },
     "popularityScore": 52,
@@ -7713,8 +7733,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 77,
-      "totalAvailable": 641,
-      "totalOccupied": 2605,
+      "totalAvailable": 639,
+      "totalOccupied": 2607,
       "performancesWithData": 3
     },
     "popularityScore": 64,
@@ -7782,13 +7802,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 85,
+    "availabilityEstimate": 86,
     "seatingAggregate": {
-      "avgOccupancyPct": 85,
+      "avgOccupancyPct": 86,
       "maxOccupancyPct": 93,
-      "minOccupancyPct": 77,
-      "totalAvailable": 984,
-      "totalOccupied": 5670,
+      "minOccupancyPct": 78,
+      "totalAvailable": 976,
+      "totalOccupied": 5678,
       "performancesWithData": 6
     },
     "popularityScore": 72,
@@ -7908,16 +7928,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 70,
+    "availabilityEstimate": 71,
     "seatingAggregate": {
-      "avgOccupancyPct": 70,
-      "maxOccupancyPct": 70,
-      "minOccupancyPct": 70,
-      "totalAvailable": 307,
-      "totalOccupied": 727,
+      "avgOccupancyPct": 71,
+      "maxOccupancyPct": 71,
+      "minOccupancyPct": 71,
+      "totalAvailable": 305,
+      "totalOccupied": 729,
       "performancesWithData": 1
     },
-    "popularityScore": 50,
+    "popularityScore": 51,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Francis Rossi at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Francis Rossi’s ‘Songbook: Quo – Past, Present, Future’ has been extended into 2027. The Francis Rossi ‘Songbook: Quo – Past, Present, Future’ shows will include, of course, a hand-picked host of Francis’ many evergreen Status Quo classics, some deep cuts; and he is also working up a new medley.  This tour is the only place to hear Francis’ own selections and interpretations from his incredible catalogue, plus the added bonus of some commentary and insight from the man himself. Francis Rossi said, “I am delighted to extend this run on from the thirty dates already announced for later this year. The pressure is on once more, as I have put together a really packed new show. I have really enjoyed taking the current show into Europe but can’t wait to get back out on the road in the UK again with this one. I’ll be keeping a whole lot of the hits in the set, of course, but also mixing it up with a couple of curveballs. These theatre shows are a great way to really connect with the audience, and try something a little bit different.”  Francis Rossi will once again be joined on this whole tour by guitarist Andy Brook, who co-produced the critically acclaimed 2026 album ‘The Accidental’ with Francis, and appeared on the sold out 2025 ‘Songbook’ tour. The Francis Rossi ‘Songbook: Quo – Past, Present, Future’ Tour 2026-2027 is a great opportunity for fans to hear many all-time favourites from one of rock’s greatest songwriters, as well as some unexpected gems, it’s a journey through the incredible career of a true one-off artist. The VIP Soundcheck Experience ticket will include: Exclusive access to soundcheck which will include a performance of 2 songs not featured in the show  Stage / tech rundown with Francis’ sound engineer One of the best seats in the house for the main show A limited-edition signed 7” single available only with the VIP ticket on tour An exclusive VIP tour lanyard",
@@ -8056,8 +8076,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 78,
-      "totalAvailable": 1064,
-      "totalOccupied": 4346,
+      "totalAvailable": 1062,
+      "totalOccupied": 4348,
       "performancesWithData": 5
     },
     "popularityScore": 70,
@@ -8130,11 +8150,11 @@
       "avgOccupancyPct": 53,
       "maxOccupancyPct": 53,
       "minOccupancyPct": 53,
-      "totalAvailable": 487,
-      "totalOccupied": 547,
+      "totalAvailable": 483,
+      "totalOccupied": 551,
       "performancesWithData": 1
     },
-    "popularityScore": 43,
+    "popularityScore": 42,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Lulu - Let The Girl Sing Out - All The Hits Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The UK’s greatest female rock ’n’ roll legend, Lulu, returns to the stage with Let The Girl Sing Out – All The Hits, a spectacular celebration of her extraordinary career.  From Eurovision winner and Bond theme singer to releasing the biggest-selling record in the US in 1967 with To Sir With Love, receiving an OBE, reaching number one with the biggest boyband since The Beatles and becoming a best-selling author, Lulu has captivated audiences for over six decades.  Now, with the release of her brand-new album, Let The Girl Sing Out, Lulu brings together her greatest hits, unforgettable stories and exciting new music for a show not to be missed.",
@@ -8284,8 +8304,8 @@
       "avgOccupancyPct": 17,
       "maxOccupancyPct": 19,
       "minOccupancyPct": 14,
-      "totalAvailable": 1726,
-      "totalOccupied": 342,
+      "totalAvailable": 1724,
+      "totalOccupied": 344,
       "performancesWithData": 2
     },
     "popularityScore": 11,
@@ -8366,8 +8386,8 @@
       "avgOccupancyPct": 34,
       "maxOccupancyPct": 34,
       "minOccupancyPct": 34,
-      "totalAvailable": 685,
-      "totalOccupied": 349,
+      "totalAvailable": 687,
+      "totalOccupied": 347,
       "performancesWithData": 1
     },
     "popularityScore": 27,
@@ -8448,8 +8468,8 @@
       "avgOccupancyPct": 100,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 100,
-      "totalAvailable": 3,
-      "totalOccupied": 1031,
+      "totalAvailable": 1,
+      "totalOccupied": 1033,
       "performancesWithData": 1
     },
     "popularityScore": 80,
@@ -8566,8 +8586,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 432,
-      "totalOccupied": 602,
+      "totalAvailable": 430,
+      "totalOccupied": 604,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -8607,8 +8627,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 437,
-      "totalOccupied": 597,
+      "totalAvailable": 433,
+      "totalOccupied": 601,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -8923,16 +8943,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 276,
-      "totalOccupied": 758,
+      "avgOccupancyPct": 74,
+      "maxOccupancyPct": 74,
+      "minOccupancyPct": 74,
+      "totalAvailable": 274,
+      "totalOccupied": 760,
       "performancesWithData": 1
     },
-    "popularityScore": 45,
+    "popularityScore": 46,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Dylan Moran: Looking For Trouble at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Showtime. What are you going to do?\n\nAre you going to go to work? Or stay in bed, chasing oblivion. Guess what?\n\nWe're fresh out of oblivion.\n\nThe economy will do fine without you - but how long will you survive without the usual giant horn of frozen caramel latte and the five thousand other pieces of bullshit you have smushed together so you can point at it and croak ‘That’s my ..life?’\n\nNow, now, all this drama and we’re not even out the door yet.\n\nFind out how it could all have been different. Find out how to reclaim your life by becoming a lethal kickboxing, chess champion. Pioneer new trends in global lovemaking, join tan elite band trillionaire poet/pastry chef/mountineers. Just go Looking For Trouble.\n\nA brand new show from BAFTA and Perrier awarding winning comedian & star of Black Books, Dylan Moran.\n\nAge restriction: 16+",
@@ -9010,8 +9030,8 @@
       "avgOccupancyPct": 67,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 62,
-      "totalAvailable": 1803,
-      "totalOccupied": 3607,
+      "totalAvailable": 1799,
+      "totalOccupied": 3611,
       "performancesWithData": 5
     },
     "popularityScore": 58,
@@ -9177,8 +9197,8 @@
       "avgOccupancyPct": 93,
       "maxOccupancyPct": 93,
       "minOccupancyPct": 93,
-      "totalAvailable": 77,
-      "totalOccupied": 957,
+      "totalAvailable": 75,
+      "totalOccupied": 959,
       "performancesWithData": 1
     },
     "popularityScore": 74,
@@ -9685,13 +9705,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 61,
+    "availabilityEstimate": 62,
     "seatingAggregate": {
-      "avgOccupancyPct": 61,
+      "avgOccupancyPct": 62,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 54,
-      "totalAvailable": 1203,
-      "totalOccupied": 1903,
+      "totalAvailable": 1188,
+      "totalOccupied": 1918,
       "performancesWithData": 3
     },
     "popularityScore": 45,
@@ -9731,8 +9751,8 @@
       "avgOccupancyPct": 26,
       "maxOccupancyPct": 26,
       "minOccupancyPct": 26,
-      "totalAvailable": 764,
-      "totalOccupied": 270,
+      "totalAvailable": 763,
+      "totalOccupied": 271,
       "performancesWithData": 1
     },
     "popularityScore": 21,
@@ -9860,8 +9880,8 @@
       "avgOccupancyPct": 32,
       "maxOccupancyPct": 32,
       "minOccupancyPct": 32,
-      "totalAvailable": 704,
-      "totalOccupied": 330,
+      "totalAvailable": 702,
+      "totalOccupied": 332,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -10074,8 +10094,8 @@
       "avgOccupancyPct": 14,
       "maxOccupancyPct": 14,
       "minOccupancyPct": 14,
-      "totalAvailable": 893,
-      "totalOccupied": 140,
+      "totalAvailable": 891,
+      "totalOccupied": 142,
       "performancesWithData": 1
     },
     "popularityScore": 12,
@@ -10239,8 +10259,8 @@
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 73,
-      "totalAvailable": 283,
-      "totalOccupied": 751,
+      "totalAvailable": 281,
+      "totalOccupied": 753,
       "performancesWithData": 1
     },
     "popularityScore": 61,
@@ -10489,8 +10509,8 @@
       "avgOccupancyPct": 53,
       "maxOccupancyPct": 53,
       "minOccupancyPct": 53,
-      "totalAvailable": 491,
-      "totalOccupied": 543,
+      "totalAvailable": 485,
+      "totalOccupied": 549,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -10605,18 +10625,18 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/musical/singin-in-the-rain-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/7BJ7iKaPcmq405Kkn6YChY/2ab1153cd10fcd30bbad58a75809e7a8/SITR011_AllVenues_WebAssets_OnSale-Bromley_600_x_600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "GOOD - SELLING FAST",
+    "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "70-80%",
     "availabilityEstimate": 73,
     "seatingAggregate": {
       "avgOccupancyPct": 73,
-      "maxOccupancyPct": 84,
+      "maxOccupancyPct": 85,
       "minOccupancyPct": 62,
-      "totalAvailable": 1784,
-      "totalOccupied": 4708,
+      "totalAvailable": 1775,
+      "totalOccupied": 4717,
       "performancesWithData": 6
     },
-    "popularityScore": 77,
+    "popularityScore": 78,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Singin' In The Rain at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Jonathan Church Theatre Productions presents The Chichester Festival Theatre, Stage Entertainment and Sheffield Theatres production of Singin’ in the Rain, based on the classic Metro-Goldwyn-Mayer film. Screenplay by Betty Comden and Adolph Green. Songs by Nacio Herb Brown and Arthur Freed. Performed by arrangement with Music Theatre International.  A smash-hit in the West End and across the world, this irresistibly charming show comes to New Theatre Cardiff to make a splash in August 2027!  Starring Natalie Anderson (Emmerdale, The Royal) as Lina Lamont, Grant Almirall as Don Lockwood, Nicole-Lily Baisden as Kathy Selden and Matthew Maddison as Cosmo Brown, journey back to the glamour and romance of Hollywood in the roaring 20’s with high-energy choreography and sumptuous set designs (including over 14,000 litres of water on stage).  Beautiful, charismatic, and very much in love (if you believe what you read in the press), Hollywood’s golden couple, Don Lockwood and Lina Lamont have the world at their feet. But when “talkies” start to replace silent movies, and an aspiring actress is drafted in to save the day, life as they know it is turned upside down.  Combining all the romance and wit of one of the world’s best- loved films, Singin’ in the Rain features the glorious MGM score including Good Morning, Make ‘em Laugh and the legendary Singin’ in the Rain.  Don’t save it for a rainy day, book your tickets now!",
@@ -10769,13 +10789,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "40-50%",
-    "availabilityEstimate": 41,
+    "availabilityEstimate": 42,
     "seatingAggregate": {
-      "avgOccupancyPct": 41,
+      "avgOccupancyPct": 42,
       "maxOccupancyPct": 46,
-      "minOccupancyPct": 34,
-      "totalAvailable": 2536,
-      "totalOccupied": 1792,
+      "minOccupancyPct": 35,
+      "totalAvailable": 2534,
+      "totalOccupied": 1794,
       "performancesWithData": 4
     },
     "popularityScore": 43,
@@ -11219,8 +11239,8 @@
       "avgOccupancyPct": 57,
       "maxOccupancyPct": 57,
       "minOccupancyPct": 57,
-      "totalAvailable": 449,
-      "totalOccupied": 585,
+      "totalAvailable": 445,
+      "totalOccupied": 589,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -11455,8 +11475,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 53,
-      "totalAvailable": 2012,
-      "totalOccupied": 4480,
+      "totalAvailable": 2008,
+      "totalOccupied": 4484,
       "performancesWithData": 6
     },
     "popularityScore": 56,
@@ -18093,6 +18113,88 @@
     "genre": "Comedy"
   },
   {
+    "title": "Alistair McGowan: Like Never Before",
+    "date": "Friday, 21 May 2027",
+    "description": "In two charming hours, Alistair gives us a host of (non-political) impersonations, delivers his own affecting and deceptively simple poems and plays a dozen short and beautiful piano pieces (by Satie, Debussy, Tiersen, Piazzolla and others) - all seamlessly interwoven to reveal the heart and mind of the man behind the voices Like Never Before.",
+    "category": "Theatre",
+    "url": "https://www.shermantheatre.co.uk/event/alistair-mcgowan-like-never-before/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/AM-HERO-V04-landscape-crop.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "details": "21 May 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/AM-HERO-V04-landscape-crop.jpg"
+    ],
+    "subcategory": "Alistair McGowan: Like Never Before",
+    "ticketPriceFrom": 25,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£25",
+    "primaryCategory": "Theatre",
+    "genre": "Theatre"
+  },
+  {
+    "title": "Gwenllïan",
+    "date": "Monday, 20 September 2027 – Friday, 24 September 2027",
+    "description": "Gwenllïan lives a quiet life as a nun, knowing nothing of the world beyond the priory walls or of her true identity as the heir to the Welsh crown. But every night, she is plagued by hellish nightmares and haunted by voices speaking a strange and unfamiliar tongue – voices she believes belong to the devil himself…",
+    "category": "Drama",
+    "url": "https://www.shermantheatre.co.uk/event/gwenllian/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "details": "20-24 Sept 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg"
+    ],
+    "subcategory": "Gwenllïan",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 30,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£30",
+    "primaryCategory": "Theatre",
+    "genre": "Drama"
+  },
+  {
+    "title": "The Three Billy Goats Gruff",
+    "date": "Monday, 22 November 2027 – Friday, 31 December 2027",
+    "description": "Hanna Jarman’s new telling of the much-loved tale of The Three Billy Goats Gruff is a celebration of kindness, togetherness and looking out for one another.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/billy-goats-gruff/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "details": "22 Nov - 31 Dec 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "The Three Billy Goats Gruff",
+    "ticketPriceFrom": 12,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£12",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
+    "title": "Treasure Island(ish)",
+    "date": "Friday, 26 November 2027 – Friday, 31 December 2027",
+    "description": "Set sail on the adventure of a lifetime as you join Ianto on his swashbuckling voyage of discovery. Batten down the hatches for an adventure crammed with double-crossing pirates, parrots, sword fights, mermaids, rum and a dash of danger.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/treasure-islandish/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "details": "26 Nov - 31 Dec 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "Treasure Island(ish)",
+    "ticketPriceFrom": 18,
+    "ticketPriceTo": 38,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£18–£38",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
     "title": "LIAM C",
     "date": "Sunday, 29 November 2026 – Tuesday, 29 December 2026",
     "description": "After a sell out tour in spring Liam C & The Boys are back by popular demand for their final shows of 2026.",
@@ -18571,8 +18673,8 @@
   {
     "title": "🎄 Christmas Party! The Story Of Naughty And Nice",
     "date": "Friday, 18 December 2026",
-    "eventStartDate": "2026-12-18",
-    "description": "🎄 YOUR CHRISTMAS NIGHT OUT… ALL WRAPPED UP AND VERY NAUGHTY! 🍸\n\nI KNOW WHAT YOU DID LAST CHRISTMAS\n\nThe Story of Naughty & Nice\n\nShowing December 18th & 19th at Stage & Stem, this festive night brings together cabaret, burlesque and Musical Theatre performers—with a cocktail on arrival to get you in the spirit! ✨\n\n🥂 SPECIAL GROUP BOOKING DEALS AVAILABLE!\n\nOrganising the work Christmas do, a festive catch-up with friends or a big group celebration? Get your gang together and contact us about our group offers.\n\nIndividual deals available too—everyone deserves a little naughty this Christmas.\n\nStage & Stem — Cardiff’s naughtiest night out this festive season. 💋",
+    "eventStartDate": "2026-12-18T22:00:00+00:00",
+    "description": "🎄 YOUR CHRISTMAS NIGHT OUT… ALL WRAPPED UP AND\nVERY NAUGHTY! 🍸\n\nI KNOW WHAT YOU DID LAST\nCHRISTMAS\nThe Story of Naughty &\nNice\nShowing December 18th & 19th at Stage & Stem,\nthis festive night brings together cabaret, burlesque and Musical\nTheatre performers—with a cocktail on arrival to get you in the\nspirit! ✨\n🥂 SPECIAL GROUP BOOKING DEALS\nAVAILABLE!\nOrganising the work Christmas do, a festive\ncatch-up with friends or a big group celebration? Get your gang\ntogether and contact us about our group offers.\nIndividual deals available too—everyone\ndeserves a little naughty this Christmas.\n\n£52 per head\nStage & Stem —\nCardiff’s naughtiest night out this festive\nseason.&nbsp;💋",
     "venue": "Stage & Stem",
     "url": "https://www.designmynight.com/cardiff/bars/cathays/stage-stem/christmas-party-the-story-of-naughty-and-nice",
     "scrapedAt": "2026-10-24T21:56:49.119Z",
@@ -18581,22 +18683,36 @@
     "ticketPriceFrom": 52,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £52 per head",
+    "shortDescription": "Buy tickets for Christmas party! The story of Naughty and Nice at Stage & Stem Cardiff. Tickets and information for Christmas party! The story of Naughty and Nice Friday 18th and Saturday 19th December 2026 in Cardiff.",
+    "imageUrl": "https://static.designmynight.com/uploads/2026/10/F04FB8D6-B1DF-480B-90CD-3C269653B269-optimised.png",
+    "imageUrls": [
+      "https://static.designmynight.com/uploads/2026/10/F04FB8D6-B1DF-480B-90CD-3C269653B269-optimised.png"
+    ],
+    "eventEndDate": "2026-12-18T22:00:00+00:00",
+    "ticketPriceTo": 52,
     "primaryCategory": "Musical Theatre"
   },
   {
     "title": "🎭 New Year's Eve Masquerade Ball",
     "date": "Thursday, 31 December 2026",
-    "eventStartDate": "2026-12-31",
-    "description": "Dress to impress, don your mask and join us for a night of glamour, mystery and celebration as we welcome 2027! 🎻 Live string quartet, live band and music into the night. 🎟️ Entry from £12 (before 8pm) to £18.50 (before 11pm), including a glass of bubbles for the midnight toast. ✨ Start early with bottomless brunch from 6.30–8pm, £50 per person. 🍾 Table packages for up to 8 from £200, with a bottle of spirits, mixers and a meat and cheese platter to share. 🎭 Dress code: full glamour with a masquerade mask. Think black tie, sparkle and a little mystery…",
+    "eventStartDate": "2026-12-31T03:00:00+00:00",
+    "description": "🎭✨ NEW YEAR’S EVE MASQUERADE BALL ✨🎭\n\nStage & Stem | 31 December 2026\n\nDress to impress, don your mask and join us for a night of\nglamour, mystery and celebration as we welcome 2027! 🥂\n\n🎻 Enjoy a live string quartet, a live band, and\nmusic into the night to keep you dancing as we celebrate the\nNew Year!\n\n🎟️ First-release ball tickets\n\n• Entry before 8pm — £12\n\n• Entry before 9pm — £14\n\n• Entry before 10pm — £16\n\n• Entry before 11pm — £18.50\n\n🥂 Includes a glass of bubbles for the midnight toast!\n\n✨ Start the celebrations early\n\nBottomless brunch from 6.30–8pm — £50 per person.\n\n🍾 Table packages — for up to 8 people\n\n• Basic package — £200\n\n• Premium package — £220\n\n• Additional guests — £25 per person\n\nEach table package includes a bottle from your chosen spirits\nrange, two jugs of your choice of mixer, plus a meat\nplatter, cheese board and crackers to share.\n\nBasic spirits\n\nFinlandia Vodka • Beefeater Gin • Duppy House Rum (white or spiced)\n• Jack Daniel’s\n\nPremium spirits\n\nGrey Goose Vodka • Hensol Gin • Cazcabel Tequila • Woodford Reserve\n- Diplomatico Rum.\n\n🥃 Additional individual bottles\n\nBasic £80 | Premium £100, each served with two jugs\nof your choice of mixer.\n\nIndividual bottles are available only for pre-booked tables\nand must be ordered when booking your table.\n\n🎭 Dress code: full glamour, with a masquerade mask. Think\nblack tie, sparkle and a little mystery…\n\nGather your favourite people and let’s make the last night of\n2026 one to remember! ✨\n\nBookings and enquiries: www.stageandstem.com\n\n#StageAndStem #CardiffNYE #MasqueradeBall #NewYearsEve\n#CardiffEvents",
     "venue": "Stage & Stem",
     "url": "https://www.designmynight.com/cardiff/bars/cathays/stage-stem/new-years-eve-masquerade-ball?t=tickets",
     "scrapedAt": "2026-11-16T17:35:32.734Z",
     "subcategory": "New Year's Eve · Special",
     "eventKeywords": "Special, Themed Nights, Live Music",
     "category": "Music",
-    "ticketPriceFrom": 13.2,
+    "ticketPriceFrom": 12,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £13.20",
+    "shortDescription": "Buy tickets for NEW YEARS EVE - Masquerade Ball at Stage & Stem Cardiff. Tickets and information for NEW YEARS EVE - Masquerade Ball Thu, 31st Dec 2026 @ multiple start times (see ticket info) in Cardiff.",
+    "imageUrl": "https://static.designmynight.com/uploads/2026/11/Emerald-and-gold-masquerade-poster-optimised.png",
+    "imageUrls": [
+      "https://static.designmynight.com/uploads/2026/11/Emerald-and-gold-masquerade-poster-optimised.png"
+    ],
+    "eventEndDate": "2026-12-31T03:00:00+00:00",
+    "ticketPriceTo": 12,
     "primaryCategory": "Music"
   },
   {
@@ -18671,7 +18787,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Thursday, December 10 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=30210437405223172",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/30210437405223172.webp?v=1796757434744"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/30210437405223172.webp?v=1796842954937"
     ],
     "primaryCategory": "Other"
   },
@@ -18687,7 +18803,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Thursday, December 10 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2406880323388880",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2406880323388880.webp?v=1796757434745"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2406880323388880.webp?v=1796842954939"
     ],
     "primaryCategory": "Other"
   },
@@ -18703,7 +18819,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Friday, December 11 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2233077980581197",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2233077980581197.webp?v=1796757434746"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2233077980581197.webp?v=1796842954938"
     ],
     "primaryCategory": "Other"
   },
@@ -18719,7 +18835,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, December 12 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1805441207042952",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1805441207042952.webp?v=1796757434746"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1805441207042952.webp?v=1796842954950"
     ],
     "primaryCategory": "Other"
   },
@@ -18735,7 +18851,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, December 12 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3823029037872129",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3823029037872129.webp?v=1796757434747"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3823029037872129.webp?v=1796842954951"
     ],
     "primaryCategory": "Other"
   },
@@ -18751,7 +18867,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, December 12 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1663698645453179",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1663698645453179.webp?v=1796757434747"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1663698645453179.webp?v=1796842954954"
     ],
     "primaryCategory": "Other"
   },
@@ -18767,7 +18883,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, December 13 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3184688741918584",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3184688741918584.webp?v=1796757434743"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3184688741918584.webp?v=1796842954949"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18816,7 +18932,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Monday, December 14 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1479338214117644",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1479338214117644.webp?v=1796757434748"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1479338214117644.webp?v=1796842954952"
     ],
     "primaryCategory": "Other"
   },
@@ -18832,7 +18948,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Monday, December 14 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=5181146938779432",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/5181146938779432.webp?v=1796757434749"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/5181146938779432.webp?v=1796842954955"
     ],
     "primaryCategory": "Other"
   },
@@ -18848,7 +18964,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, December 15 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1762739821740530",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1762739821740530.webp?v=1796757434750"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1762739821740530.webp?v=1796842954955"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18864,7 +18980,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Wednesday, December 16 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1594212076081489",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1594212076081489.webp?v=1796757434751"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1594212076081489.webp?v=1796842954956"
     ],
     "primaryCategory": "Other"
   },
@@ -18880,7 +18996,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Wednesday, December 16 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2261028397846039",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2261028397846039.webp?v=1796757434750"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2261028397846039.webp?v=1796842954957"
     ],
     "primaryCategory": "Other"
   },
@@ -18896,7 +19012,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Wednesday, December 16 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1852925809359145",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1852925809359145.webp?v=1796671652258"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1852925809359145.webp?v=1796842954957"
     ],
     "primaryCategory": "Other"
   },
@@ -18912,7 +19028,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Thursday, December 17 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2511923125957839",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2511923125957839.webp?v=1796757434751"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2511923125957839.webp?v=1796842954958"
     ],
     "primaryCategory": "Other"
   },
@@ -18928,7 +19044,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Thursday, December 17 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1867822920912653",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1867822920912653.webp?v=1796757434756"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1867822920912653.webp?v=1796842954959"
     ],
     "primaryCategory": "Other"
   },
@@ -18944,7 +19060,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Thursday, December 17 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1834965061184168",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1834965061184168.webp?v=1796757434752"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1834965061184168.webp?v=1796842954959"
     ],
     "primaryCategory": "Other"
   },
@@ -18960,7 +19076,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Friday, December 18 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1689918225882440",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1689918225882440.webp?v=1796757434753"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1689918225882440.webp?v=1796842954960"
     ],
     "primaryCategory": "Other"
   },
@@ -18976,7 +19092,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, December 18 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3399817956872700",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3399817956872700.webp?v=1796757434753"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3399817956872700.webp?v=1796842954961"
     ],
     "primaryCategory": "Other"
   },
@@ -18992,7 +19108,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, December 19 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=30453361024263793",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/30453361024263793.webp?v=1796757434754"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/30453361024263793.webp?v=1796842954962"
     ],
     "primaryCategory": "Musical Theatre"
   },
@@ -19008,7 +19124,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, December 20 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1965487277748984",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1965487277748984.webp?v=1796671652285"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1965487277748984.webp?v=1796842954963"
     ],
     "primaryCategory": "Other"
   },
@@ -19024,9 +19140,25 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, December 22 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1894297702005423",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1894297702005423.webp?v=1796757434755"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1894297702005423.webp?v=1796842954962"
     ],
     "primaryCategory": "Other"
+  },
+  {
+    "title": "Open Mic Night",
+    "date": "Tuesday, 5 January 2027",
+    "eventStartDate": "2027-01-05 19:00:00",
+    "url": "https://www.facebook.com/events/1901970621158037/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
+    "venue": "Porters Cardiff",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 5 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037.webp?v=1796842954964"
+    ],
+    "primaryCategory": "Comedy"
   },
   {
     "title": "Jane's Calamity: A Porter's Musical Sing-a-long",
@@ -19056,9 +19188,44 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, January 9 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469.webp?v=1796757434756"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469.webp?v=1796842954965"
     ],
     "primaryCategory": "Other"
+  },
+  {
+    "title": "Sunday Quiz",
+    "date": "Sunday, 10 January 2027",
+    "eventStartDate": "2027-01-10 19:15:00",
+    "url": "https://www.facebook.com/events/2141932190021549/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
+    "venue": "Porters Cardiff",
+    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 10 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549.webp?v=1796842954965"
+    ],
+    "ticketPriceFrom": 1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£1",
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Open Mic Night",
+    "date": "Tuesday, 12 January 2027",
+    "eventStartDate": "2027-01-12 19:00:00",
+    "url": "https://www.facebook.com/events/2235822237358753/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
+    "venue": "Porters Cardiff",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 12 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753.webp?v=1796842954966"
+    ],
+    "primaryCategory": "Comedy"
   },
   {
     "title": "The Sun Kings @ Porter's",
@@ -19074,6 +19241,111 @@
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4645519179037092",
       "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092.webp?v=1796757434756"
     ],
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Sunday Quiz",
+    "date": "Sunday, 17 January 2027",
+    "eventStartDate": "2027-01-17 19:15:00",
+    "url": "https://www.facebook.com/events/4935874096636117/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
+    "venue": "Porters Cardiff",
+    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 17 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117.webp?v=1796842954967"
+    ],
+    "ticketPriceFrom": 1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£1",
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Open Mic Night",
+    "date": "Tuesday, 19 January 2027",
+    "eventStartDate": "2027-01-19 19:00:00",
+    "url": "https://www.facebook.com/events/1650443740158284/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
+    "venue": "Porters Cardiff",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 19 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284.webp?v=1796842954967"
+    ],
+    "primaryCategory": "Comedy"
+  },
+  {
+    "title": "Bandaoke",
+    "date": "Friday, 22 January 2027",
+    "eventStartDate": "2027-01-22 20:00:00",
+    "url": "https://www.facebook.com/events/1478339251120540/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
+    "venue": "Porters Cardiff",
+    "description": "Do you have the urge to release your inner rockstar?... Bandaoke is hitting the stage, so warm up your vocal cords, pick your favourite song and get ready to shine under the spotlight!\n\nFor those who are new to Bandaoke, it's similar to karaoke, imagine belting out your favourite tunes with the exhilarating energy of a live band backing you up! Trust us, it's an experience you won't forget soon.\n\nDon't forget, Maddie likes to buy a cheeky bottle of wine for her fave performer of the night\n\nNot to be missed!\n\nFollow The Bandeoke Show latest updates and details https://www.facebook.com/thebandaokeshow",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 22 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540.webp?v=1796842954968"
+    ],
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Sunday Quiz",
+    "date": "Sunday, 24 January 2027",
+    "eventStartDate": "2027-01-24 19:15:00",
+    "url": "https://www.facebook.com/events/1897678781411467/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
+    "venue": "Porters Cardiff",
+    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 24 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467.webp?v=1796842954971"
+    ],
+    "ticketPriceFrom": 1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£1",
+    "primaryCategory": "Other"
+  },
+  {
+    "title": "Open Mic Night",
+    "date": "Tuesday, 26 January 2027",
+    "eventStartDate": "2027-01-26 19:00:00",
+    "url": "https://www.facebook.com/events/1181542917650437/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
+    "venue": "Porters Cardiff",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 26 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437.webp?v=1796842954968"
+    ],
+    "primaryCategory": "Comedy"
+  },
+  {
+    "title": "Sunday Quiz",
+    "date": "Sunday, 31 January 2027",
+    "eventStartDate": "2027-01-31 19:15:00",
+    "url": "https://www.facebook.com/events/3338382909688701/",
+    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
+    "venue": "Porters Cardiff",
+    "description": "We open at 4pm. It starts at 7.30pm. It finishes around 9pm. 6 to a team. £1 entry per team member. Quiz pot for the winners. It is a quiz. We deal in facts.",
+    "scrapedAt": "2026-12-09T22:52:24.342Z",
+    "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 31 2027",
+    "imageUrls": [
+      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701.webp?v=1796842954972"
+    ],
+    "ticketPriceFrom": 1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£1",
     "primaryCategory": "Other"
   }
 ]

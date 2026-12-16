@@ -235,6 +235,23 @@
     "date": "Saturday, 9 January 2027"
   },
   {
+    "title": "SANT",
+    "details": "SUNDAY 10TH JANUARY\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
+    "url": "https://bit.ly/Sant2027",
+    "venue": "The Globe Cardiff",
+    "scrapedAt": "2026-12-16T15:51:16.766Z",
+    "imageUrl": "https://dapulse-res.cloudinary.com/image/upload/monday-form-social-preview-assets/og_image.png",
+    "shortDescription": "<p>Whether you're a singer-songwriter, a 5 piece experimental jazz band, a drag performer extraordinaire, the heaviest of heavy metal or the best DJ, tell us about yourself!</p>",
+    "description": "<p>Whether you're a singer-songwriter, a 5 piece experimental jazz band, a drag performer extraordinaire, the heaviest of heavy metal or the best DJ, tell us about yourself!</p>",
+    "imageUrls": [
+      "https://dapulse-res.cloudinary.com/image/upload/monday-form-social-preview-assets/og_image.png",
+      "https://dapulse-res.cloudinary.com/image/upload/monday-form-social-preview-assets/twitter_image.png",
+      "https://www.globecardiff.co.uk/wp-content/uploads/2026/12/Sant_INDIVIDUAL_284x168_2.jpg"
+    ],
+    "primaryCategory": "Music",
+    "date": "Sunday, 10 January 2027"
+  },
+  {
     "title": "EXPERIENCE THE BEATLES",
     "details": "FRIDAY 15TH JANUARY\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
     "url": "https://www.tixr.com/groups/theglobe/events/experience-the-beatles-211595",
@@ -1242,6 +1259,28 @@
     "date": "Thursday, 28 January 2027"
   },
   {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1255,23 +1294,17 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 30,
+      "avgOccupancyPct": 31,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 39,
+      "performancesWithData": 38,
       "tierCounts": {
-        "GOOD AVAILABILITY": 25,
-        "MODERATE AVAILABILITY": 9,
-        "LIMITED AVAILABILITY": 5
+        "GOOD AVAILABILITY": 24,
+        "LIMITED AVAILABILITY": 6,
+        "MODERATE AVAILABILITY": 8
       }
     },
     "performances": [
-      {
-        "date": "Wed 16 Dec 2026, 2:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
-      },
       {
         "date": "Wed 16 Dec 2026, 7:30pm",
         "availability": "GOOD AVAILABILITY",
@@ -1298,9 +1331,9 @@
       },
       {
         "date": "Sat 19 Dec 2026, 2:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "LIMITED AVAILABILITY",
+        "availabilityRange": "61-90%",
+        "availabilityEstimate": 76
       },
       {
         "date": "Sat 19 Dec 2026, 7:30pm",
@@ -1512,28 +1545,6 @@
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£10",
     "primaryCategory": "Musical Theatre"
-  },
-  {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
   },
   {
     "title": "BARRYLESQUE (OH! It's A Parody!)",
@@ -1774,16 +1785,17 @@
     "eventStartDate": "2027-01-19T19:30:00.000Z",
     "eventEndDate": "2027-01-23T19:30:00.000Z",
     "description": "The sell-out West End & International phenomenon, direct from London with brand-new special effects.\n\nJames and Lou move from Chicago to London to escape their past, but they soon discover that places aren’t haunted, people are...\n\nInspired by the iconic, terrifying film series, Paranormal Activity is a new story live on stage.\n\nThe spine-chilling production stars James Bye (2:22: A Ghost Story, EastEnders) as James, Hannah Sinclair Robinson (The Play That Goes Wrong, The Curious Incident of the Dog in the Night-Time) as Lou, Jo Castleton (War Horse) as Etheline Cotgrave and Caroline Faber (Network, The Heiress) as Carolanne.\n\nNow embarking on its first ever UK and Ireland tour after a sell-out, extended run in London, this thrilling production promises to keep you on the edge of your seat from start to finish.\n\nHold your nerve...",
-    "availability": "GOOD AVAILABILITY",
-    "availabilityRange": "0-30%",
-    "availabilityEstimate": 15,
+    "availability": "MODERATE AVAILABILITY",
+    "availabilityRange": "31-60%",
+    "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 15,
+      "avgOccupancyPct": 19,
       "minOccupancyPct": 15,
-      "maxOccupancyPct": 15,
+      "maxOccupancyPct": 46,
       "performancesWithData": 7,
       "tierCounts": {
-        "GOOD AVAILABILITY": 7
+        "GOOD AVAILABILITY": 6,
+        "MODERATE AVAILABILITY": 1
       }
     },
     "performances": [
@@ -1807,9 +1819,9 @@
       },
       {
         "date": "Thu 21 Jan 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Fri 22 Jan 2027, 7:30pm",
@@ -1830,8 +1842,8 @@
         "availabilityEstimate": 15
       }
     ],
-    "popularityScore": 11,
-    "popularityLabel": "Very low demand",
+    "popularityScore": 23,
+    "popularityLabel": "Low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1794393378736/MM_PA_UK_2026028_Wales_Digital_Assets1280x960.jpg",
       "https://images.baskercdn.com/wmc/media/v/1794393378736/MM_PA_UK_2026028_Wales_Digital_Assets1280x960.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
@@ -6176,9 +6188,9 @@
       "avgOccupancyPct": 15,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 15,
-      "performancesWithData": 38,
+      "performancesWithData": 39,
       "tierCounts": {
-        "GOOD AVAILABILITY": 38
+        "GOOD AVAILABILITY": 39
       }
     },
     "performances": [
@@ -6409,6 +6421,12 @@
         "availability": "GOOD AVAILABILITY",
         "availabilityRange": "0-30%",
         "availabilityEstimate": 15
+      },
+      {
+        "date": "Sun 2 Jan 2028, 2:30pm",
+        "availability": "GOOD AVAILABILITY",
+        "availabilityRange": "0-30%",
+        "availabilityEstimate": 15
       }
     ],
     "popularityScore": 15,
@@ -6450,13 +6468,13 @@
     "availabilityEstimate": 87,
     "seatingAggregate": {
       "avgOccupancyPct": 87,
-      "maxOccupancyPct": 97,
+      "maxOccupancyPct": 96,
       "minOccupancyPct": 77,
-      "totalAvailable": 716,
-      "totalOccupied": 4694,
+      "totalAvailable": 707,
+      "totalOccupied": 4703,
       "performancesWithData": 5
     },
-    "popularityScore": 68,
+    "popularityScore": 67,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast.  Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast.  When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story?  Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX.  Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within!  Relaxed Performance:\nTue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
@@ -6532,16 +6550,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 52,
+    "availabilityEstimate": 53,
     "seatingAggregate": {
-      "avgOccupancyPct": 52,
-      "maxOccupancyPct": 52,
-      "minOccupancyPct": 52,
-      "totalAvailable": 493,
-      "totalOccupied": 541,
+      "avgOccupancyPct": 53,
+      "maxOccupancyPct": 53,
+      "minOccupancyPct": 53,
+      "totalAvailable": 487,
+      "totalOccupied": 547,
       "performancesWithData": 1
     },
-    "popularityScore": 28,
+    "popularityScore": 29,
     "popularityLabel": "Low demand",
     "description": "The outlaw legend. The show you can't miss.",
     "shortDescription": "Prepare for a night that hits like a freight train and lifts the roof off the theatre — Johnny Cash Roadshow is back, bigger, better and more electrifying than ever. \n\nFronting this explosive production is award‑winning Clive John, universally hailed as an extraordinary Johnny Cash. His voice, presence, and raw authenticity don’t just imitate Cash — they ignite him. Every note. Every story. Every iconic move. It’s powerful, spine‑tingling, and utterly unforgettable. \n\nBy his side, the sensational ‘June Carter’ brings unstoppable charm, lighting up the stage with show‑stopping duets such as Jackson, times a wastin’ and help me make it through the night. Together, they’re backed by a powerhouse lineup of world‑class musicians delivering the unmistakable boom‑chicka‑boom like a runaway train. \n\nThis isn’t just a tribute — it’s a high‑octane celebration of Cash, bringing his outlaw spirit, with all his hits including Folsom Prison and Cocaine Blues and this year the roaring legacy of the American Supergroup The Highwaymen with hits such as Highwayman and Silver Stallion and mamas don't let your babies grow up to be cowboys. Expect a sensational rendition of Hurt,  warm soulful nostalgic songs such as Walk the Line and Daddy Sang Bass, incorporating all the hits and finishing with the unforgettable classic Ring of Fire.\n\nEvery performance erupts in standing ovations — every night, every venue, every crowd swept to their feet by the power, passion, and unstoppable energy of this phenomenal show. \n\n**This is the Man in Black as you’ve never experienced him. \n\nThis is the outlaw revival of the decade. \nThis is the Johnny Cash Roadshow — keeping the legend alive, louder and stronger than ever.** \n\nGrab your tickets. Hold on tight. \nAnd get ready for the ride of your life.",
@@ -6581,8 +6599,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 75,
-      "totalAvailable": 257,
-      "totalOccupied": 779,
+      "totalAvailable": 255,
+      "totalOccupied": 781,
       "performancesWithData": 1
     },
     "popularityScore": 38,
@@ -6669,8 +6687,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 83,
-      "totalOccupied": 999,
+      "totalAvailable": 84,
+      "totalOccupied": 998,
       "performancesWithData": 1
     },
     "popularityScore": 66,
@@ -6710,8 +6728,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 249,
-      "totalOccupied": 788,
+      "totalAvailable": 245,
+      "totalOccupied": 792,
       "performancesWithData": 1
     },
     "popularityScore": 52,
@@ -6754,8 +6772,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 89,
-      "totalAvailable": 112,
-      "totalOccupied": 924,
+      "totalAvailable": 110,
+      "totalOccupied": 926,
       "performancesWithData": 1
     },
     "popularityScore": 58,
@@ -6798,8 +6816,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 64,
       "minOccupancyPct": 64,
-      "totalAvailable": 378,
-      "totalOccupied": 659,
+      "totalAvailable": 377,
+      "totalOccupied": 660,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -6837,13 +6855,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 62,
+    "availabilityEstimate": 63,
     "seatingAggregate": {
-      "avgOccupancyPct": 62,
-      "maxOccupancyPct": 62,
-      "minOccupancyPct": 62,
-      "totalAvailable": 388,
-      "totalOccupied": 646,
+      "avgOccupancyPct": 63,
+      "maxOccupancyPct": 63,
+      "minOccupancyPct": 63,
+      "totalAvailable": 385,
+      "totalOccupied": 649,
       "performancesWithData": 1
     },
     "popularityScore": 32,
@@ -6885,9 +6903,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 85,
-      "minOccupancyPct": 77,
-      "totalAvailable": 632,
-      "totalOccupied": 2614,
+      "minOccupancyPct": 78,
+      "totalAvailable": 625,
+      "totalOccupied": 2621,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7078,14 +7096,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/5VzenCYhTmeyHjbEBJ3ENf/f61018436e1ea01be3086be8c43ec2dc/TYFTM_600x600.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "60-70%",
-    "availabilityEstimate": 69,
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 70,
     "seatingAggregate": {
-      "avgOccupancyPct": 69,
-      "maxOccupancyPct": 69,
-      "minOccupancyPct": 69,
-      "totalAvailable": 320,
-      "totalOccupied": 720,
+      "avgOccupancyPct": 70,
+      "maxOccupancyPct": 70,
+      "minOccupancyPct": 70,
+      "totalAvailable": 316,
+      "totalOccupied": 724,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -7127,8 +7145,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 71,
-      "totalAvailable": 297,
-      "totalOccupied": 737,
+      "totalAvailable": 295,
+      "totalOccupied": 739,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -7242,8 +7260,8 @@
       "avgOccupancyPct": 99,
       "maxOccupancyPct": 99,
       "minOccupancyPct": 99,
-      "totalAvailable": 9,
-      "totalOccupied": 1026,
+      "totalAvailable": 7,
+      "totalOccupied": 1028,
       "performancesWithData": 1
     },
     "popularityScore": 51,
@@ -7283,8 +7301,8 @@
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 75,
-      "totalAvailable": 789,
-      "totalOccupied": 3524,
+      "totalAvailable": 785,
+      "totalOccupied": 3528,
       "performancesWithData": 4
     },
     "popularityScore": 65,
@@ -7436,16 +7454,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 68,
+    "availabilityEstimate": 66,
     "seatingAggregate": {
-      "avgOccupancyPct": 68,
-      "maxOccupancyPct": 68,
-      "minOccupancyPct": 68,
-      "totalAvailable": 327,
-      "totalOccupied": 707,
+      "avgOccupancyPct": 66,
+      "maxOccupancyPct": 66,
+      "minOccupancyPct": 66,
+      "totalAvailable": 352,
+      "totalOccupied": 682,
       "performancesWithData": 1
     },
-    "popularityScore": 49,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Classic Rock Show 2027  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Featuring The Beatles, Pink Floyd, Led Zeppelin, Queen, The Rolling Stones, AC/DC, The Eagles, Dire Straits, Meat Loaf, Van Halen, The Who, Lynyrd Skynyrd, ZZ Top, Fleetwood Mac and more An amazing opportunity for rock fans, young and old, to celebrate three decades of the world’s greatest classic rock music with a stunning multi-million dollar sound and light show to match. Note-for-note, anthem after anthem and riff after riff - culminating in a show-stopping guitar duel, that is definitely not to be missed. 'Utterly Brilliant In Every Way’ Chicago Tribune 'A Gem Of A Rock Show’ YouTube",
@@ -7555,18 +7573,18 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/music/gareth-gates-boyband-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/561zSor40FFZHNOUShqPo1/16791567b2c46964bb49ef80d7b2805f/Gareth_Gates_Boyband_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "GOOD - SELLING FAST",
+    "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 84,
+    "availabilityEstimate": 85,
     "seatingAggregate": {
-      "avgOccupancyPct": 84,
-      "maxOccupancyPct": 84,
-      "minOccupancyPct": 84,
-      "totalAvailable": 164,
-      "totalOccupied": 876,
+      "avgOccupancyPct": 85,
+      "maxOccupancyPct": 85,
+      "minOccupancyPct": 85,
+      "totalAvailable": 160,
+      "totalOccupied": 880,
       "performancesWithData": 1
     },
-    "popularityScore": 44,
+    "popularityScore": 45,
     "popularityLabel": "Moderate demand",
     "description": "Get ready to scream, sing and dance like it’s 1999!",
     "shortDescription": "BOYBAND is the ultimate feel-good night out, throwing it back to the biggest boyband hits with a cheeky twist! Starring pop heartthrob legend Gareth Gates, this is one night guaranteed to put a smile on your face. With all the larger-than-life tunes from the ‘90s and ‘00s; think Backstreet Boys, *NSYNC, Westlife, Take That… the songs you know and love, the bangers you can't help but sing along to, and the moves that will have you dancing in your seat! There's just one little difference… the layers are coming off! We turn the temperature right up, with plenty of eye candy and cheeky moments; get ready for a night of singing, dancing, laughing, and swooning. Whether it's a night out, a birthday celebration, or simply an excuse to let your hair down... Grab your friends, warm up those vocal cords, and relive the glory days of posters on your bedroom wall! So, ‘all rise’ for an epic party night experience!",
@@ -7649,9 +7667,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 86,
-      "minOccupancyPct": 79,
-      "totalAvailable": 578,
-      "totalOccupied": 2668,
+      "minOccupancyPct": 80,
+      "totalAvailable": 571,
+      "totalOccupied": 2675,
       "performancesWithData": 3
     },
     "popularityScore": 65,
@@ -7724,8 +7742,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 95,
       "minOccupancyPct": 82,
-      "totalAvailable": 755,
-      "totalOccupied": 5899,
+      "totalAvailable": 742,
+      "totalOccupied": 5912,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -7765,8 +7783,8 @@
       "avgOccupancyPct": 61,
       "maxOccupancyPct": 61,
       "minOccupancyPct": 61,
-      "totalAvailable": 401,
-      "totalOccupied": 633,
+      "totalAvailable": 399,
+      "totalOccupied": 635,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7988,13 +8006,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 81,
+    "availabilityEstimate": 82,
     "seatingAggregate": {
-      "avgOccupancyPct": 81,
+      "avgOccupancyPct": 82,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 79,
-      "totalAvailable": 995,
-      "totalOccupied": 4415,
+      "totalAvailable": 976,
+      "totalOccupied": 4434,
       "performancesWithData": 5
     },
     "popularityScore": 70,
@@ -8062,16 +8080,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 55,
+    "availabilityEstimate": 56,
     "seatingAggregate": {
-      "avgOccupancyPct": 55,
-      "maxOccupancyPct": 55,
-      "minOccupancyPct": 55,
-      "totalAvailable": 464,
-      "totalOccupied": 570,
+      "avgOccupancyPct": 56,
+      "maxOccupancyPct": 56,
+      "minOccupancyPct": 56,
+      "totalAvailable": 459,
+      "totalOccupied": 575,
       "performancesWithData": 1
     },
-    "popularityScore": 44,
+    "popularityScore": 45,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Lulu - Let The Girl Sing Out - All The Hits Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The UK’s greatest female rock ’n’ roll legend, Lulu, returns to the stage with Let The Girl Sing Out – All The Hits, a spectacular celebration of her extraordinary career.  From Eurovision winner and Bond theme singer to releasing the biggest-selling record in the US in 1967 with To Sir With Love, receiving an OBE, reaching number one with the biggest boyband since The Beatles and becoming a best-selling author, Lulu has captivated audiences for over six decades.  Now, with the release of her brand-new album, Let The Girl Sing Out, Lulu brings together her greatest hits, unforgettable stories and exciting new music for a show not to be missed.",
@@ -8104,9 +8122,17 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/comedy/jimmy-carr-killing-jokes-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/2ZRWoeOFsFPSFHygV02Lrs/fd86d913cda2cae7f95a0d85d5c75f5e/Jimmy_Carr_-_Killing_Jokes_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "SOLD OUT",
-    "availabilityRange": "100%",
+    "availability": "SOLD OUT - SELLING FAST",
+    "availabilityRange": "100-100%",
     "availabilityEstimate": 100,
+    "seatingAggregate": {
+      "avgOccupancyPct": 100,
+      "maxOccupancyPct": 100,
+      "minOccupancyPct": 100,
+      "totalAvailable": 2,
+      "totalOccupied": 1038,
+      "performancesWithData": 1
+    },
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Jimmy Carr: Killing Jokes at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
@@ -8487,8 +8513,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 59,
       "minOccupancyPct": 59,
-      "totalAvailable": 426,
-      "totalOccupied": 608,
+      "totalAvailable": 424,
+      "totalOccupied": 610,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -8523,16 +8549,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 60,
+    "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 60,
-      "maxOccupancyPct": 60,
-      "minOccupancyPct": 60,
-      "totalAvailable": 410,
-      "totalOccupied": 624,
+      "avgOccupancyPct": 61,
+      "maxOccupancyPct": 61,
+      "minOccupancyPct": 61,
+      "totalAvailable": 408,
+      "totalOccupied": 626,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 49,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Paul Simon's Graceland Live In Concert - Featuring the South African Cultural Choir at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Celebrate 40 years of one of the most influential albums of all time as we bring Paul Simon’s legendary masterpiece Graceland back to the stage in a breathtaking live concert experience. Created by the award-winning producers behind The Simon & Garfunkel Story, this brand-new tribute show honours the music, rhythms and spirit of Graceland with extraordinary attention to detail and musical authenticity. Performed track-by-track from start to finish, the show faithfully recreates the album that redefined popular music, blending American songwriting with the vibrant sounds of South Africa. Backed by a sensational live band and the powerful harmonies of the South African Cultural Choir, audiences are transported on a journey that is joyful, emotional and unforgettable. Alongside iconic album tracks including You Can Call Me Al, Diamonds on the Soles of Her Shoes, Graceland and Homeless, the show also features a carefully curated selection of Paul Simon’s greatest hits, celebrating his remarkable career beyond the album. With stunning musicianship, rich storytelling and the unmistakable energy of live African vocals, Graceland Live In Concert is more than a tribute - it is a celebration of a musical landmark that changed the world.",
@@ -8588,6 +8614,39 @@
     ]
   },
   {
+    "title": "The Making Of Britain With Dan Snow",
+    "date": "Wednesday, 28 April 2027",
+    "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/the-making-of-britain-with-dan-snow-tickets",
+    "venue": "New Theatre Cardiff",
+    "scrapedAt": "2026-12-16T15:51:16.766Z",
+    "imageUrl": "https://images.ctfassets.net/le9bkneeoxws/5KkD9AzsWl6o4yMvddLyxO/88fa82fba33e885719efa39422259ce0/DAN_SNOW_1200X600.jpg",
+    "ticketPriceFrom": 35.5,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "from £35.50",
+    "category": "Other",
+    "subVenue": "Main Auditorium",
+    "promoter": "Fane Productions Limited",
+    "genre": "Other",
+    "eventStartDate": "2027-04-28T18:30:00.000Z",
+    "eventEndDate": "2027-04-28T21:00:00.000Z",
+    "imageUrls": [
+      "https://images.ctfassets.net/le9bkneeoxws/5KkD9AzsWl6o4yMvddLyxO/88fa82fba33e885719efa39422259ce0/DAN_SNOW_1200X600.jpg",
+      "https://images.ctfassets.net/le9bkneeoxws/6bxs7siQGLlL0qTWzq2S0e/1a2dcd648479ce3e6e3a6b004b2e0eca/DAN_SNOW_600X600__1_.jpg",
+      "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/the-making-of-britain-with-dan-snow-tickets/opengraph-image?68104698bf9ae90f",
+      "https://images.ctfassets.net/le9bkneeoxws/6bxs7siQGLlL0qTWzq2S0e/1a2dcd648479ce3e6e3a6b004b2e0eca/DAN_SNOW_600X600__1_.jpg?w=2048&fm=webp&q=70"
+    ],
+    "availability": "GOOD",
+    "availabilityRange": "20-50%",
+    "availabilityEstimate": 40,
+    "popularityScore": 31,
+    "popularityLabel": "Moderate demand",
+    "description": "Book your tickets to The Making Of Britain With Dan Snow  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
+    "shortDescription": "Thousands of years ago, enormous stones were dragged across this island and set in a circle on Salisbury Plain. Today, we snake in queues around the monument and say, “It’s just rocks!” What on earth happened in between? Join historian Dan Snow on a journey through thousands of years of invasion, rebellion, power, and reinvention. Meet the monarchs, the Vikings, the inventors, and the ordinary people who changed the course of history. From Stonehenge to the Modern Age, share an evening rollicking through the 2,000 years that made Great Britain. Dan, host of the beloved podcast Dan Snow’s History Hit, has explored the most remote corners of the country, collecting its unique stories and decoding the past, and now he weaves those chapters together live on stage for you. Together, you’ll trace the rise of Roman Britain, and watch Boudica set fire to it. Join the ranks of Owain Glyndwry’s Welsh rebellion and Drake’s fatal voyages across the Pacific. Discover Britain’s wartime secrets.  Then the floor is yours. Put your own questions to Dan, from the battle you’ve always wondered about to the family story you’ve never quite got to the bottom of. Whether you’re an avid history buff or haven’t thought about the Tudors since school, this is the story of all of us—and it’s a lot more exciting than you remember.",
+    "ticketPriceTo": 35.5,
+    "subcategory": "Trafalgar Tickets > New Theatre Cardiff > What's On > Special Events > The Making Of Britain With Dan Snow",
+    "primaryCategory": "Other"
+  },
+  {
     "title": "Giovanni - Unstoppable",
     "date": "Thursday, 29 April 2027",
     "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/dance/giovanni-unstoppable-tickets",
@@ -8611,16 +8670,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 52,
+    "availabilityEstimate": 53,
     "seatingAggregate": {
-      "avgOccupancyPct": 52,
-      "maxOccupancyPct": 52,
-      "minOccupancyPct": 52,
-      "totalAvailable": 486,
-      "totalOccupied": 534,
+      "avgOccupancyPct": 53,
+      "maxOccupancyPct": 53,
+      "minOccupancyPct": 53,
+      "totalAvailable": 484,
+      "totalOccupied": 536,
       "performancesWithData": 1
     },
-    "popularityScore": 38,
+    "popularityScore": 39,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Giovanni - Unstoppable  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "He’s back… and more unstoppable than ever.\n\nGiovanni Pernice returns in 2027 with his brand new live tour – UNSTOPPABLE.\n\nThe Strictly Come Dancing champion and BAFTA winner is ready to set the stage alight once again in a spectacular show packed with passion, precision and pure entertainment.\n\nJoined by a world-class cast of professional dancers and West End performers, Giovanni delivers a high-energy production like no other.\n\nA spectacular show of non-stop action-packed entertainment – this is Giovanni at his absolute best.\n\nDancer. Performer. Showman.\nGiovanni is UNSTOPPABLE. \n\nVIP Meet & Greet ticket includes pre show M&G at 5.15pm, VIP lanyard, signed autograph and photo opportunities.",
@@ -8698,8 +8757,8 @@
       "avgOccupancyPct": 28,
       "maxOccupancyPct": 28,
       "minOccupancyPct": 28,
-      "totalAvailable": 747,
-      "totalOccupied": 290,
+      "totalAvailable": 742,
+      "totalOccupied": 295,
       "performancesWithData": 1
     },
     "popularityScore": 16,
@@ -8736,17 +8795,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/3RLJj1phgNV0zRod5J200S/2e285c8d18969830f28d50f94dbc7375/CirqueTheGreatestShow_2027_600x600.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "40-50%",
-    "availabilityEstimate": 44,
+    "availabilityRange": "50-60%",
+    "availabilityEstimate": 51,
     "seatingAggregate": {
-      "avgOccupancyPct": 44,
-      "maxOccupancyPct": 44,
-      "minOccupancyPct": 44,
-      "totalAvailable": 584,
-      "totalOccupied": 450,
+      "avgOccupancyPct": 51,
+      "maxOccupancyPct": 51,
+      "minOccupancyPct": 51,
+      "totalAvailable": 504,
+      "totalOccupied": 530,
       "performancesWithData": 1
     },
-    "popularityScore": 36,
+    "popularityScore": 41,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Cirque: The Greatest Show at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Where musical theatre meets circus… Cirque returns with an exciting new production for 2027.  Step into a world where iconic musical theatre favourites meet the skill and artistry of extraordinary circus performers in a vibrant celebration of music, movement, and live entertainment.  Featuring daring acrobatics, impressive balancing acts, powerful live vocals, and striking theatrical moments, this family-friendly production brings together the best of both worlds in one unforgettable show.  With sensational vocalists, world-class international circus artists, and the return of Britain's Got Talent stars Max Fox and Christian Lee, alongside a soundtrack of beloved musical theatre classics, Cirque: The Greatest Show is a spectacular live entertainment experience for audiences of all ages in 2027.",
@@ -8906,8 +8965,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 64,
       "minOccupancyPct": 64,
-      "totalAvailable": 373,
-      "totalOccupied": 661,
+      "totalAvailable": 371,
+      "totalOccupied": 663,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -8947,8 +9006,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 63,
-      "totalAvailable": 1722,
-      "totalOccupied": 3688,
+      "totalAvailable": 1718,
+      "totalOccupied": 3692,
       "performancesWithData": 5
     },
     "popularityScore": 59,
@@ -8988,8 +9047,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 216,
-      "totalOccupied": 818,
+      "totalAvailable": 212,
+      "totalOccupied": 822,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -9065,16 +9124,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 56,
+    "availabilityEstimate": 57,
     "seatingAggregate": {
-      "avgOccupancyPct": 56,
-      "maxOccupancyPct": 56,
-      "minOccupancyPct": 56,
-      "totalAvailable": 452,
-      "totalOccupied": 582,
+      "avgOccupancyPct": 57,
+      "maxOccupancyPct": 57,
+      "minOccupancyPct": 57,
+      "totalAvailable": 448,
+      "totalOccupied": 586,
       "performancesWithData": 1
     },
-    "popularityScore": 46,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to That'll Be The Day  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Step into a night of pure entertainment with That’ll Be The Day, as they return with a brand-new version of the beloved show. A feel-good experience unlike any other. bursting with electrifying performances, laugh-out-loud comedy sketches, and chart-topping favourites, the show brings decades of music to life in a vibrant blend of rock ‘n’ roll, pop, and nostalgia.  \n\nFeaturing hits from the 50s through to the 80s, every moment is crafted to have you singing along, smiling, and tapping your feet. It’s a joyful tribute to the songs and artistes that shaped generations and an uplifting celebration guaranteed to leave you wanting more.",
@@ -9221,8 +9280,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 154,
-      "totalOccupied": 880,
+      "totalAvailable": 152,
+      "totalOccupied": 882,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -9331,13 +9390,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 32,
+    "availabilityEstimate": 33,
     "seatingAggregate": {
-      "avgOccupancyPct": 32,
-      "maxOccupancyPct": 32,
-      "minOccupancyPct": 32,
-      "totalAvailable": 711,
-      "totalOccupied": 335,
+      "avgOccupancyPct": 33,
+      "maxOccupancyPct": 33,
+      "minOccupancyPct": 33,
+      "totalAvailable": 706,
+      "totalOccupied": 340,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -9424,8 +9483,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 61,
-      "totalAvailable": 1150,
-      "totalOccupied": 2096,
+      "totalAvailable": 1142,
+      "totalOccupied": 2104,
       "performancesWithData": 3
     },
     "popularityScore": 57,
@@ -9550,8 +9609,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 320,
-      "totalOccupied": 714,
+      "totalAvailable": 318,
+      "totalOccupied": 716,
       "performancesWithData": 1
     },
     "popularityScore": 58,
@@ -9598,7 +9657,7 @@
       "totalOccupied": 545,
       "performancesWithData": 1
     },
-    "popularityScore": 43,
+    "popularityScore": 42,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Tap Factory  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "After thrilling audiences across five continents with over 900 shows, Tap Factory is back in the UK, now in its Reloaded version: bigger, bolder, and more spectacular than ever! Witness eight extraordinary performers pushing the limits of dance, acrobatics, music, and comedy in a reimagined production. With brand-new scenery, evolved choreography, and jaw-dropping stunts, this high-octane show will ignite your senses like never before. Feel the pulse of explosive percussion, experience new generation tap, marvel at breathtaking acrobatics, and laugh out loud as live music collides with electrifying performance. Fast, furious, and funnier than ever, Tap Factory is a dazzling spectacle for the whole family! \nDirected by Vincent PAUSANIAS",
@@ -9635,8 +9694,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 62,
-      "totalAvailable": 1052,
-      "totalOccupied": 2054,
+      "totalAvailable": 1048,
+      "totalOccupied": 2058,
       "performancesWithData": 3
     },
     "popularityScore": 46,
@@ -9978,8 +10037,8 @@
       "avgOccupancyPct": 62,
       "maxOccupancyPct": 62,
       "minOccupancyPct": 62,
-      "totalAvailable": 393,
-      "totalOccupied": 641,
+      "totalAvailable": 391,
+      "totalOccupied": 643,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -10063,8 +10122,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 439,
-      "totalOccupied": 595,
+      "totalAvailable": 437,
+      "totalOccupied": 597,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -10179,16 +10238,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 275,
-      "totalOccupied": 759,
+      "avgOccupancyPct": 74,
+      "maxOccupancyPct": 74,
+      "minOccupancyPct": 74,
+      "totalAvailable": 271,
+      "totalOccupied": 763,
       "performancesWithData": 1
     },
-    "popularityScore": 61,
+    "popularityScore": 62,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Sounds Of The 60s Live - Hosted By Tony Blackburn OBE at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "An evening of 60s classics performed by the Sounds of the 60s All Star Band & Singers, hosted by Radio 2’s legendary DJ, Tony Blackburn OBE. Every week, listeners across the UK tune into BBC Radio 2 to hear the legendary Tony Blackburn play the greatest songs of the 60’s. Now, the legendary DJ will be taking his Sounds of the 60’s show on the road, for a UK tour celebrating the music of this much-loved decade.  Featuring stories and songs from perhaps the most iconic 10 years in music, fashion and popular culture, the Sounds of the 60s tour will bring to life memories of the era. The Sounds of the 60s All-Star Band and Singers will perform classic hits from the likes of The Everly Brothers, Elvis, The Drifters, Marvin Gaye, along with fresh medleys from The Rolling Stones, The Walker Brothers, and some of the greatest soul tracks ever recorded, alongside timeless classics from Diana Ross & The Supremes, The Beatles, The Beach Boys, Stevie Wonder and much more.",
@@ -10442,8 +10501,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 414,
-      "totalOccupied": 620,
+      "totalAvailable": 412,
+      "totalOccupied": 622,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -10564,9 +10623,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 79,
-      "minOccupancyPct": 63,
-      "totalAvailable": 1829,
-      "totalOccupied": 4663,
+      "minOccupancyPct": 64,
+      "totalAvailable": 1824,
+      "totalOccupied": 4668,
       "performancesWithData": 6
     },
     "popularityScore": 72,
@@ -10727,8 +10786,8 @@
       "avgOccupancyPct": 43,
       "maxOccupancyPct": 46,
       "minOccupancyPct": 37,
-      "totalAvailable": 2485,
-      "totalOccupied": 1843,
+      "totalAvailable": 2483,
+      "totalOccupied": 1845,
       "performancesWithData": 4
     },
     "popularityScore": 42,
@@ -10768,8 +10827,8 @@
       "avgOccupancyPct": 29,
       "maxOccupancyPct": 29,
       "minOccupancyPct": 29,
-      "totalAvailable": 730,
-      "totalOccupied": 304,
+      "totalAvailable": 729,
+      "totalOccupied": 305,
       "performancesWithData": 1
     },
     "popularityScore": 27,
@@ -10851,16 +10910,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "10-20%",
-    "availabilityEstimate": 16,
+    "availabilityEstimate": 17,
     "seatingAggregate": {
-      "avgOccupancyPct": 16,
-      "maxOccupancyPct": 16,
-      "minOccupancyPct": 16,
-      "totalAvailable": 868,
-      "totalOccupied": 166,
+      "avgOccupancyPct": 17,
+      "maxOccupancyPct": 17,
+      "minOccupancyPct": 17,
+      "totalAvailable": 863,
+      "totalOccupied": 171,
       "performancesWithData": 1
     },
-    "popularityScore": 15,
+    "popularityScore": 16,
     "popularityLabel": "Low demand",
     "description": "Stories. Adventures. Digressions. Laughter",
     "shortDescription": "Join Sandi for tales from a whirlwind year of journeys, from the Far East to South Africa and Ireland, with dazzling detours to the French Riviera, her beloved Denmark, and everywhere in between. Hear about hand-feeding a giant cat in Cambridgeshire, discover why maps are often nonsense, and learn the Japanese art of ‘sleeping while present’. There’ll be quizzes, prizes, and the chance to change the conversation yourself. Laughter, learning, lions—and plenty of surprises. What’s not to love?  ‘Effortlessly entertaining company … marvelous fun’ The Guardian  These events mark the publication of Sandi’s new book, OUTINGS, published by Virago. Photo credit: Cornelia Street Productions",
@@ -11103,8 +11162,8 @@
       "avgOccupancyPct": 63,
       "maxOccupancyPct": 65,
       "minOccupancyPct": 59,
-      "totalAvailable": 1209,
-      "totalOccupied": 2037,
+      "totalAvailable": 1204,
+      "totalOccupied": 2042,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -11139,13 +11198,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 76,
+    "availabilityEstimate": 77,
     "seatingAggregate": {
-      "avgOccupancyPct": 76,
-      "maxOccupancyPct": 76,
-      "minOccupancyPct": 76,
-      "totalAvailable": 243,
-      "totalOccupied": 791,
+      "avgOccupancyPct": 77,
+      "maxOccupancyPct": 77,
+      "minOccupancyPct": 77,
+      "totalAvailable": 241,
+      "totalOccupied": 793,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -11229,8 +11288,8 @@
       "avgOccupancyPct": 52,
       "maxOccupancyPct": 52,
       "minOccupancyPct": 52,
-      "totalAvailable": 501,
-      "totalOccupied": 533,
+      "totalAvailable": 499,
+      "totalOccupied": 535,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -11363,6 +11422,39 @@
     ]
   },
   {
+    "title": "David Olusoga: The Victorians, Scandal and Sensation",
+    "date": "Tuesday, 16 November 2027",
+    "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/david-olusoga-the-victorians-scandal-and-sensation-tickets",
+    "venue": "New Theatre Cardiff",
+    "scrapedAt": "2026-12-16T15:51:16.766Z",
+    "imageUrl": "https://images.ctfassets.net/le9bkneeoxws/2n9xD0Trg8jTFWSebAXaaa/4fd868d5cb09d716e509275f1ce3b767/1200x600.jpg",
+    "ticketPriceFrom": 39.75,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "from £39.75",
+    "category": "Other",
+    "subVenue": "Main Auditorium",
+    "promoter": "Fane Productions Limited",
+    "genre": "Other",
+    "eventStartDate": "2027-11-16T19:30:00.000Z",
+    "eventEndDate": "2027-11-16T22:00:00.000Z",
+    "imageUrls": [
+      "https://images.ctfassets.net/le9bkneeoxws/2n9xD0Trg8jTFWSebAXaaa/4fd868d5cb09d716e509275f1ce3b767/1200x600.jpg",
+      "https://images.ctfassets.net/le9bkneeoxws/4yhdO7qegDJMtPTuB7JjjN/b98466fc0a335534dc505386a3b6a30e/600x600.jpg",
+      "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/david-olusoga-the-victorians-scandal-and-sensation-tickets/opengraph-image?68104698bf9ae90f",
+      "https://images.ctfassets.net/le9bkneeoxws/4yhdO7qegDJMtPTuB7JjjN/b98466fc0a335534dc505386a3b6a30e/600x600.jpg?w=2048&fm=webp&q=70"
+    ],
+    "availability": "GOOD",
+    "availabilityRange": "20-50%",
+    "availabilityEstimate": 40,
+    "popularityScore": 39,
+    "popularityLabel": "Moderate demand",
+    "description": "Book your tickets to David Olusoga: The Victorians, Scandal and Sensation  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
+    "shortDescription": "Forget the stiff upper lip. The Victorians invented the modern world, and they had no map for it. In a century of railways, boom towns, and bewildering speed, fortunes were made and lost overnight, and a new mass press went wild for every scandal: bigamy, adultery, murder, and rich men marrying their maids. Arsenic crept into the wallpaper. Invasion scares sent respectable men out to drill with rifles. Women were warned about \"bicycle face\". In this brand new show for 2027, David Olusoga returns to the ordinary lives behind the big history, finding the darkness, the humour, and the humanity in them. Using art, photography, video, and real Victorian antiques, he uncovers the triumphs, the fiascos, and the scandals that shaped Britain, in an age of technological and social upheaval that feels uncomfortably close to our own. Meet the people who made modern Britain, scandals and all.",
+    "ticketPriceTo": 39.75,
+    "subcategory": "Trafalgar Tickets > New Theatre Cardiff > What's On > Special Events > David Olusoga: The Victorians, Scandal and Sensation",
+    "primaryCategory": "Other"
+  },
+  {
     "title": "Hand Made Man With Patrick Grant",
     "date": "Friday, 19 November 2027",
     "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/hand-made-man-with-patrick-grant-tickets",
@@ -11465,8 +11557,8 @@
       "avgOccupancyPct": 14,
       "maxOccupancyPct": 14,
       "minOccupancyPct": 14,
-      "totalAvailable": 885,
-      "totalOccupied": 149,
+      "totalAvailable": 886,
+      "totalOccupied": 148,
       "performancesWithData": 1
     },
     "popularityScore": 14,
@@ -12518,34 +12610,34 @@
   {
     "title": "Paul Smith: Happy",
     "date": "Friday, 15 January 2027",
-    "details": "Friday Doors: 18:00",
+    "details": "Friday: 19:30 Doors: 18:00",
     "url": "https://www.livenation.co.uk/event/paul-smith-happy-cardiff-tickets-edp1654668",
     "venue": "Utilita Arena Cardiff",
     "scrapedAt": "2026-05-28T11:32:08.295Z",
-    "description": "Paul Smith: Happy | 2027-01-15T23:59:00Z | Utilita Arena Cardiff",
+    "description": "Paul Smith: Happy | 2027-01-15T19:30:00Z | Utilita Arena Cardiff",
     "shortDescription": "Buy tickets for Paul Smith: Happy at Utilita Arena Cardiff on Fri, 15 Jan 2027 at www.livenation.co.uk. Search for United Kingdom and international concert tickets, tour dates and venues in your area with the world's largest concert search engine.",
     "imageUrl": "https://dynamicmedia.livenationinternational.com/x/d/x/964bedb3-5b0f-41f6-8544-0bbdb74d7614.jpg",
     "imageUrls": [
       "https://dynamicmedia.livenationinternational.com/x/d/x/964bedb3-5b0f-41f6-8544-0bbdb74d7614.jpg"
     ],
-    "eventStartDate": "2027-01-15T23:59:00Z",
+    "eventStartDate": "2027-01-15T19:30:00Z",
     "eventEndDate": "2027-01-15",
     "primaryCategory": "Music"
   },
   {
     "title": "Paul Smith: Happy",
     "date": "Saturday, 16 January 2027",
-    "details": "Saturday Doors: 18:00",
+    "details": "Saturday: 19:30 Doors: 18:00",
     "url": "https://www.livenation.co.uk/event/paul-smith-happy-cardiff-tickets-edp1654669",
     "venue": "Utilita Arena Cardiff",
     "scrapedAt": "2026-05-28T11:32:08.295Z",
-    "description": "Paul Smith: Happy | 2027-01-16T23:59:00Z | Utilita Arena Cardiff",
+    "description": "Paul Smith: Happy | 2027-01-16T19:30:00Z | Utilita Arena Cardiff",
     "shortDescription": "Buy tickets for Paul Smith: Happy at Utilita Arena Cardiff on Sat, 16 Jan 2027 at www.livenation.co.uk. Search for United Kingdom and international concert tickets, tour dates and venues in your area with the world's largest concert search engine.",
     "imageUrl": "https://dynamicmedia.livenationinternational.com/x/d/x/964bedb3-5b0f-41f6-8544-0bbdb74d7614.jpg",
     "imageUrls": [
       "https://dynamicmedia.livenationinternational.com/x/d/x/964bedb3-5b0f-41f6-8544-0bbdb74d7614.jpg"
     ],
-    "eventStartDate": "2027-01-16T23:59:00Z",
+    "eventStartDate": "2027-01-16T19:30:00Z",
     "eventEndDate": "2027-01-16",
     "primaryCategory": "Music"
   },
@@ -16847,12 +16939,12 @@
     "scrapedAt": "2026-11-13T11:05:38.034Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
     "description": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciting talent in the underground scene. Once again we will be hosting 18 bands across 3 stages, both rooms in Clwb Ifor Bach alongside Fuel Rock Club. Taking place on Saturday, April 24th, 2027.\n\nWe are excited to announce our headliner for Noizzefest 2027, Lake Malice. The duo have been on an unstoppable rise since their formation in 2021, culminating in this year's debut full length record, ‘I Wanna Know If It's Real'. And now Noizze welcomes them to bring their contagious energy to Cardiff for one night in April.\n\nAlongside Lake Malice, we welcome the wall of noise in a duo that is Kulk, who released one of the underground's albums of the year. In addition, The Sound Of Modesty, Skin Failure, Phantom Lane & Break Fifty join the lineup alongside the previously announced bands: Ronker, Beyond Extinction, Dye, Breichiau Hir, AARONSON, Sans Froid & De Lour.\n\nThe final 5 bands will be announced in the New Year, as well as full stage splits & times.\n\nTickets are on sale now via DICE for £34 + booking fees.\n\nIf you have any accessibility questions, please email us at business@noizze.co.uk\n\nWe are proud to again be partnering with TJP Tours/TJP Merchandise.\n\nPoster Design by Laurence Crow.",
-    "shortDescription": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciti...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=1329%2C0%2C3248%2C5906",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C0%2C5906%2C5906",
-      "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://clwb.net/wp-content/uploads/2026/09/Noizzefest-website-320x160.jpg"
     ],
     "eventStartDate": "2027-04-24T13:00:00+01:00",
@@ -18188,6 +18280,26 @@
     "primaryCategory": "Other"
   },
   {
+    "title": "Romantic Piano by Candlelight",
+    "date": "2027-02-14",
+    "startTime": "",
+    "venue": "Llandaff Cathedral",
+    "url": "https://www.ents24.com/cardiff-events/llandaff-cathedral/romantic-piano-by-candlelight/7570210",
+    "description": "Make a date with the piano this Valentine’s Day. As the candles flicker, Beethoven’s Moonlight Sonata comes to life, from its tender opening to its passionate finale. A selection of works from the Romantic era completes the programme.\n\nBring someone you love, share the evening with a friend or simply treat yourself to a little romance by candlelight.",
+    "imageUrl": "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg?auto=format&crop=faces&w=630&h=315",
+    "performerNames": [],
+    "scrapedAt": "2026-12-16T15:51:16.766Z",
+    "shortDescription": "Official tickets and information for Romantic Piano by Candlelight at Llandaff Cathedral from Ents24 - rated Excellent on Trustpilot.",
+    "imageUrls": [
+      "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg?auto=format&crop=faces&w=630&h=315",
+      "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg"
+    ],
+    "ticketPriceFrom": 23.1,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "from £23.10",
+    "primaryCategory": "Other"
+  },
+  {
     "title": "Candlelight: Tribute to Queen",
     "date": "2027-03-18",
     "startTime": "",
@@ -18300,7 +18412,7 @@
   {
     "title": "👑 Buff Bingo Bottomless Drag Brunch",
     "date": "Saturday, 19 December 2026",
-    "eventStartDate": "2026-12-19T12:00:00+00:00",
+    "eventStartDate": "2026-12-19",
     "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
     "venue": "Stage & Stem",
     "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
@@ -18310,14 +18422,6 @@
     "ticketPriceFrom": 15,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £15",
-    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
-    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
-    "imageUrls": [
-      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
-      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
-      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
-    ],
-    "eventEndDate": "2026-12-19T16:00:00+00:00",
     "primaryCategory": "Other"
   },
   {

@@ -167,20 +167,6 @@
     "ticketPriceLabel": "£0"
   },
   {
-    "title": "MANCHESTER CALLING – THE TOTAL STONES ROSES, THE SMITHS PRESUMABLY + OAYSIS",
-    "details": "SATURDAY 19TH DECEMBER\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
-    "url": "https://www.tixr.com/groups/theglobe/events/manchester-calling-190050",
-    "venue": "The Globe Cardiff",
-    "scrapedAt": "2026-05-28T11:32:08.295Z",
-    "imageUrl": "https://www.globecardiff.co.uk/wp-content/uploads/2026/05/Cardiff-Facebook-Banner.png",
-    "imageUrls": [
-      "https://www.globecardiff.co.uk/wp-content/uploads/2026/05/Cardiff-Facebook-Banner.png"
-    ],
-    "primaryCategory": "Music",
-    "description": "SATURDAY 19TH DECEMBER\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
-    "date": "Saturday, 19 December 2026"
-  },
-  {
     "title": "BIG MAC’S WHOLLY SOUL BAND – CHRISTMAS SPECIAL!",
     "details": "WEDNESDAY 30TH DECEMBER\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
     "url": "https://www.tixr.com/groups/theglobe/events/big-mac-s-wholly-soul-band-christmas-special-209120",
@@ -711,20 +697,6 @@
     "date": "Friday, 12 March 2027"
   },
   {
-    "title": "THE SISTERS OF MURPHY",
-    "details": "SATURDAY 6TH NOVEMBER 2027\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
-    "url": "https://www.tixr.com/groups/theglobe/events/the-sisters-of-murphy-206134",
-    "venue": "The Globe Cardiff",
-    "scrapedAt": "2026-11-06T18:20:44.122Z",
-    "imageUrl": "https://www.globecardiff.co.uk/wp-content/uploads/2026/10/Sisters-of-Murphy-Cardiff-Event.png",
-    "imageUrls": [
-      "https://www.globecardiff.co.uk/wp-content/uploads/2026/10/Sisters-of-Murphy-Cardiff-Event.png"
-    ],
-    "primaryCategory": "Music",
-    "description": "SATURDAY 6TH NOVEMBER 2027\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
-    "date": "Saturday, 6 November 2027"
-  },
-  {
     "title": "DREAM STATE",
     "details": "SATURDAY 13TH MARCH\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
     "url": "https://www.tixr.com/groups/theglobe/events/dream-state-211450",
@@ -737,6 +709,20 @@
     "primaryCategory": "Music",
     "description": "SATURDAY 13TH MARCH\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
     "date": "Saturday, 13 March 2027"
+  },
+  {
+    "title": "THE SISTERS OF MURPHY",
+    "details": "SATURDAY 6TH NOVEMBER 2027\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
+    "url": "https://www.tixr.com/groups/theglobe/events/the-sisters-of-murphy-206134",
+    "venue": "The Globe Cardiff",
+    "scrapedAt": "2026-11-06T18:20:44.122Z",
+    "imageUrl": "https://www.globecardiff.co.uk/wp-content/uploads/2026/10/Sisters-of-Murphy-Cardiff-Event.png",
+    "imageUrls": [
+      "https://www.globecardiff.co.uk/wp-content/uploads/2026/10/Sisters-of-Murphy-Cardiff-Event.png"
+    ],
+    "primaryCategory": "Music",
+    "description": "SATURDAY 6TH NOVEMBER 2027\n19:00 | 14+ (UNDER 16’S ACCOMPANIED WITH AN ADULT 18)",
+    "date": "Saturday, 6 November 2027"
   },
   {
     "title": "IST IST",
@@ -3445,13 +3431,13 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 16,
+      "avgOccupancyPct": 18,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 24,
       "tierCounts": {
-        "GOOD AVAILABILITY": 23,
-        "MODERATE AVAILABILITY": 1
+        "GOOD AVAILABILITY": 22,
+        "MODERATE AVAILABILITY": 2
       }
     },
     "performances": [
@@ -3475,9 +3461,9 @@
       },
       {
         "date": "Thu 25 Mar 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Fri 26 Mar 2027, 7:30pm",
@@ -6586,8 +6572,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 95,
       "minOccupancyPct": 79,
-      "totalAvailable": 727,
-      "totalOccupied": 4683,
+      "totalAvailable": 708,
+      "totalOccupied": 4702,
       "performancesWithData": 5
     },
     "popularityScore": 47,
@@ -6702,16 +6688,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 76,
+    "availabilityEstimate": 77,
     "seatingAggregate": {
-      "avgOccupancyPct": 76,
-      "maxOccupancyPct": 76,
-      "minOccupancyPct": 76,
-      "totalAvailable": 245,
-      "totalOccupied": 791,
+      "avgOccupancyPct": 77,
+      "maxOccupancyPct": 77,
+      "minOccupancyPct": 77,
+      "totalAvailable": 241,
+      "totalOccupied": 795,
       "performancesWithData": 1
     },
-    "popularityScore": 38,
+    "popularityScore": 39,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to UK Pink Floyd Experience at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "In 2027, the UK Pink Floyd Experience celebrates the 50th anniversary of Animals with a landmark tour honouring one of the band’s most powerful and enduring albums. Audiences will experience a complete live performance of Animals, delivered with the precision, atmosphere, and sonic detail that have made this production a favourite with fans across the UK. The show also journeys through Pink Floyd’s remarkable catalogue, bringing together iconic tracks from every era, along with a few carefully chosen surprises. Known for their meticulous approach, the musicians recreate the sound and feel of the original recordings while adding the energy of a live performance. Accompanied by a striking, fully synchronised light and visual show, this is more than a concert - it is an immersive tribute. Expect over two hours of unforgettable music, including Money, Time, Another Brick in the Wall, and Comfortably Numb. A must-see event for devoted fans and newcomers alike.",
@@ -6751,8 +6737,8 @@
       "avgOccupancyPct": 96,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 96,
-      "totalAvailable": 43,
-      "totalOccupied": 991,
+      "totalAvailable": 40,
+      "totalOccupied": 994,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -6875,16 +6861,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 91,
+    "availabilityEstimate": 92,
     "seatingAggregate": {
-      "avgOccupancyPct": 91,
-      "maxOccupancyPct": 91,
-      "minOccupancyPct": 91,
-      "totalAvailable": 89,
-      "totalOccupied": 947,
+      "avgOccupancyPct": 92,
+      "maxOccupancyPct": 92,
+      "minOccupancyPct": 92,
+      "totalAvailable": 88,
+      "totalOccupied": 948,
       "performancesWithData": 1
     },
-    "popularityScore": 59,
+    "popularityScore": 60,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Motown - How Sweet It Is at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The UK’s favourite 100% LIVE Motown Show - as it is, as it was, as it should be. Delivers first class music with slick choreography and an amazing band for a stunning ‘not to be missed’ Motown experience. Seen by over one million people this show will have you Dancing On The Ceiling with songs from legendary artistes such as The Temptations, Stevie Wonder, The Four Tops, Smokey Robinson, Marvin Gaye, The Jackson Five, The Isley Brothers, Edwin Starr and many more! ‘They had the moves, the looks, the voices and every Motown Classic you could ask for’ Jersey Evening News, Sarah Harding The ULTIMATE celebration of the sweet sound of Motown Let’s Get Ready... to Go Loco, Down in Acapulco",
@@ -6919,13 +6905,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 65,
+    "availabilityEstimate": 66,
     "seatingAggregate": {
-      "avgOccupancyPct": 65,
-      "maxOccupancyPct": 65,
-      "minOccupancyPct": 65,
-      "totalAvailable": 361,
-      "totalOccupied": 676,
+      "avgOccupancyPct": 66,
+      "maxOccupancyPct": 66,
+      "minOccupancyPct": 66,
+      "totalAvailable": 356,
+      "totalOccupied": 681,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -7007,13 +6993,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityEstimate": 84,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
+      "avgOccupancyPct": 84,
       "maxOccupancyPct": 86,
       "minOccupancyPct": 80,
-      "totalAvailable": 543,
-      "totalOccupied": 2703,
+      "totalAvailable": 535,
+      "totalOccupied": 2711,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7089,8 +7075,8 @@
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 88,
-      "totalAvailable": 128,
-      "totalOccupied": 906,
+      "totalAvailable": 126,
+      "totalOccupied": 908,
       "performancesWithData": 1
     },
     "popularityScore": 64,
@@ -7166,8 +7152,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 217,
-      "totalOccupied": 817,
+      "totalAvailable": 219,
+      "totalOccupied": 815,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -7210,8 +7196,8 @@
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 73,
-      "totalAvailable": 283,
-      "totalOccupied": 757,
+      "totalAvailable": 281,
+      "totalOccupied": 759,
       "performancesWithData": 1
     },
     "popularityScore": 38,
@@ -7417,8 +7403,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 71,
-      "totalAvailable": 1085,
-      "totalOccupied": 3228,
+      "totalAvailable": 1079,
+      "totalOccupied": 3234,
       "performancesWithData": 4
     },
     "popularityScore": 60,
@@ -7583,8 +7569,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 68,
       "minOccupancyPct": 68,
-      "totalAvailable": 333,
-      "totalOccupied": 701,
+      "totalAvailable": 329,
+      "totalOccupied": 705,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7663,8 +7649,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 159,
-      "totalOccupied": 875,
+      "totalAvailable": 155,
+      "totalOccupied": 879,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7704,8 +7690,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 86,
       "minOccupancyPct": 86,
-      "totalAvailable": 150,
-      "totalOccupied": 890,
+      "totalAvailable": 149,
+      "totalOccupied": 891,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -7827,14 +7813,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/3LEf5XlU2mmHqly3UJNhnL/1d2c790ae5987b2a4ce54d7d242939f3/CBeebies_HPL_Cardiff_1080_x_1080.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "70-80%",
-    "availabilityEstimate": 78,
+    "availabilityRange": "80-90%",
+    "availabilityEstimate": 80,
     "seatingAggregate": {
-      "avgOccupancyPct": 78,
-      "maxOccupancyPct": 81,
-      "minOccupancyPct": 74,
-      "totalAvailable": 460,
-      "totalOccupied": 1608,
+      "avgOccupancyPct": 80,
+      "maxOccupancyPct": 82,
+      "minOccupancyPct": 77,
+      "totalAvailable": 428,
+      "totalOccupied": 1640,
       "performancesWithData": 2
     },
     "popularityScore": 43,
@@ -7873,12 +7859,12 @@
     "seatingAggregate": {
       "avgOccupancyPct": 90,
       "maxOccupancyPct": 96,
-      "minOccupancyPct": 84,
-      "totalAvailable": 657,
-      "totalOccupied": 5997,
+      "minOccupancyPct": 85,
+      "totalAvailable": 651,
+      "totalOccupied": 6003,
       "performancesWithData": 6
     },
-    "popularityScore": 74,
+    "popularityScore": 73,
     "popularityLabel": "High demand",
     "description": "On sale now",
     "shortDescription": "Salieri has everything - until he hears Mozart. \"This was a music I’d never heard. Filled with such longing, such unfulfillable longing, it had me trembling.” A genius he cannot rival. A gift he believes is divine. Admiration turns to obsession, and obsession to destruction - as he sets out to ruin the man he both worships and despises. Starring Michael Sheen and Callum Scott Howells, this is the first major revival of Peter Shaffer’s iconic play in over a decade - a searing story of envy, ambition and the cost of greatness.",
@@ -7910,16 +7896,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 61,
+    "availabilityEstimate": 62,
     "seatingAggregate": {
-      "avgOccupancyPct": 61,
-      "maxOccupancyPct": 61,
-      "minOccupancyPct": 61,
-      "totalAvailable": 399,
-      "totalOccupied": 635,
+      "avgOccupancyPct": 62,
+      "maxOccupancyPct": 62,
+      "minOccupancyPct": 62,
+      "totalAvailable": 397,
+      "totalOccupied": 637,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 49,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Layton Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Olivier Award winner, and Tony Award nominee, Layton Williams is taking to the stage for his nationwide tour. Marking the upcoming 20th anniversary of his stage debut, Layton will take you on a whistle stop musical tour of his journey from Billy Elliot to Titanique, via Cabaret, Hairspray, Everybody’s Talking About Jamie, the Bad Education classroom, and the Strictly ballroom floor. Supported by a company of fabulous artists, join Layton in a show which promises unforgettable stories, dazzling vocals and iconic dance routines. Book early to avoid disappointment for this strictly limited run of shows. Children’s choir co-produced with Stagecoach.",
@@ -8151,8 +8137,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 91,
       "minOccupancyPct": 81,
-      "totalAvailable": 832,
-      "totalOccupied": 4578,
+      "totalAvailable": 826,
+      "totalOccupied": 4584,
       "performancesWithData": 5
     },
     "popularityScore": 72,
@@ -8436,8 +8422,8 @@
       "avgOccupancyPct": 96,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 96,
-      "totalAvailable": 43,
-      "totalOccupied": 991,
+      "totalAvailable": 41,
+      "totalOccupied": 993,
       "performancesWithData": 1
     },
     "popularityScore": 54,
@@ -8592,8 +8578,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 469,
-      "totalOccupied": 565,
+      "totalAvailable": 465,
+      "totalOccupied": 569,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -8798,8 +8784,8 @@
       "avgOccupancyPct": 37,
       "maxOccupancyPct": 37,
       "minOccupancyPct": 37,
-      "totalAvailable": 649,
-      "totalOccupied": 385,
+      "totalAvailable": 650,
+      "totalOccupied": 384,
       "performancesWithData": 1
     },
     "popularityScore": 28,
@@ -9042,16 +9028,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 38,
+    "availabilityEstimate": 39,
     "seatingAggregate": {
-      "avgOccupancyPct": 38,
-      "maxOccupancyPct": 38,
-      "minOccupancyPct": 38,
-      "totalAvailable": 636,
-      "totalOccupied": 398,
+      "avgOccupancyPct": 39,
+      "maxOccupancyPct": 39,
+      "minOccupancyPct": 39,
+      "totalAvailable": 634,
+      "totalOccupied": 400,
       "performancesWithData": 1
     },
-    "popularityScore": 28,
+    "popularityScore": 29,
     "popularityLabel": "Low demand",
     "description": "Book your tickets to Iliza Shlesinger: Free Nights And Weekends at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Legendary US comedian, actor, writer, producer & author Iliza Shlesinger brings her brand new stand-up show to the UK for a strictly limited run in 2027 as part of her globe spanning world tour. Following the release of her seventh stand -up special, Iliza Shlesinger: A Different Animal, globally on Amazon Prime Video last year, audiences can expect an explosive and relentlessly funny show, full of Iliza’s signature bold, unapologetic comedy that leaves nothing off limits. VIP Meet & Greet Tickets: The Party Goblin Pass -Premium Ticket to the show -Post-show, socially distanced Meet and Greet with Iliza -Photo with Iliza -Autographed Iliza Tour Poster -Exclusive VIP Laminate",
@@ -9129,8 +9115,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 66,
       "minOccupancyPct": 66,
-      "totalAvailable": 354,
-      "totalOccupied": 680,
+      "totalAvailable": 352,
+      "totalOccupied": 682,
       "performancesWithData": 1
     },
     "popularityScore": 38,
@@ -9406,13 +9392,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 30,
+    "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 30,
-      "maxOccupancyPct": 30,
-      "minOccupancyPct": 30,
-      "totalAvailable": 720,
-      "totalOccupied": 314,
+      "avgOccupancyPct": 31,
+      "maxOccupancyPct": 31,
+      "minOccupancyPct": 31,
+      "totalAvailable": 718,
+      "totalOccupied": 316,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -9781,8 +9767,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 71,
-      "totalAvailable": 305,
-      "totalOccupied": 729,
+      "totalAvailable": 303,
+      "totalOccupied": 731,
       "performancesWithData": 1
     },
     "popularityScore": 60,
@@ -9866,8 +9852,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 66,
-      "totalAvailable": 958,
-      "totalOccupied": 2148,
+      "totalAvailable": 951,
+      "totalOccupied": 2155,
       "performancesWithData": 3
     },
     "popularityScore": 48,
@@ -10075,16 +10061,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 88,
+    "availabilityEstimate": 89,
     "seatingAggregate": {
-      "avgOccupancyPct": 88,
-      "maxOccupancyPct": 88,
-      "minOccupancyPct": 88,
-      "totalAvailable": 120,
-      "totalOccupied": 914,
+      "avgOccupancyPct": 89,
+      "maxOccupancyPct": 89,
+      "minOccupancyPct": 89,
+      "totalAvailable": 116,
+      "totalOccupied": 918,
       "performancesWithData": 1
     },
-    "popularityScore": 75,
+    "popularityScore": 76,
     "popularityLabel": "Very high demand",
     "description": "HERE COME THE BOYS ARE BACK!",
     "shortDescription": "Strictly Come Dancing stars Aljaž Škorjanec, Carlos Gu, Gorka Marquez and Julian Caillon unite for an explosive brand-new UK tour of Here Come The Boys. The rockstars of dance return with their biggest, boldest and hottest show yet, packed with jaw-dropping routines, incredible music, sizzling chemistry and plenty of cheeky humour. Expect ballroom brilliance, Latin fire, ripped physiques, irresistible swagger and breathtaking performances as four huge personalities battle it out on the dance floor. It’s sexy, slick, spectacular and just a little bit naughty. Who has the moves, the swagger — and who will steal the show?",
@@ -10294,8 +10280,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 59,
       "minOccupancyPct": 59,
-      "totalAvailable": 426,
-      "totalOccupied": 608,
+      "totalAvailable": 421,
+      "totalOccupied": 613,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -10423,8 +10409,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 75,
-      "totalAvailable": 260,
-      "totalOccupied": 774,
+      "totalAvailable": 262,
+      "totalOccupied": 772,
       "performancesWithData": 1
     },
     "popularityScore": 62,
@@ -10681,8 +10667,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 65,
       "minOccupancyPct": 65,
-      "totalAvailable": 365,
-      "totalOccupied": 669,
+      "totalAvailable": 366,
+      "totalOccupied": 668,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -10804,8 +10790,8 @@
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 64,
-      "totalAvailable": 1786,
-      "totalOccupied": 4706,
+      "totalAvailable": 1789,
+      "totalOccupied": 4703,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -10840,13 +10826,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 38,
+    "availabilityEstimate": 37,
     "seatingAggregate": {
-      "avgOccupancyPct": 38,
-      "maxOccupancyPct": 38,
-      "minOccupancyPct": 38,
-      "totalAvailable": 640,
-      "totalOccupied": 394,
+      "avgOccupancyPct": 37,
+      "maxOccupancyPct": 37,
+      "minOccupancyPct": 37,
+      "totalAvailable": 653,
+      "totalOccupied": 381,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -10928,16 +10914,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 77,
+    "availabilityEstimate": 78,
     "seatingAggregate": {
-      "avgOccupancyPct": 77,
-      "maxOccupancyPct": 77,
-      "minOccupancyPct": 77,
-      "totalAvailable": 234,
-      "totalOccupied": 800,
+      "avgOccupancyPct": 78,
+      "maxOccupancyPct": 78,
+      "minOccupancyPct": 78,
+      "totalAvailable": 232,
+      "totalOccupied": 802,
       "performancesWithData": 1
     },
-    "popularityScore": 67,
+    "popularityScore": 68,
     "popularityLabel": "High demand",
     "description": "Book your tickets to My Royal Life: An Audience With Lucy Worsley at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Step into a glittering royal world with Lucy Worsley, beloved historian and bestselling author, who spent twenty years working as Chief Curator in some of Britain’s most marvellous palaces. Lucy wants to take you behind the scenes and into the history of the royal residences she came to know so well, from Hampton Court’s Haunted Gallery, to the gilded apartments of Kensington Palace. Along the way, we’ll meet some of Britain’s best-known queens and kings, and find out what Lucy really thinks of them. With her trademark warmth and scholarly sparkle, this evening will lift the lid on royal life over the centuries, introducing you to its pageantry and – sometimes – its pain. Prepare to be entertained, enlightened, and thoroughly charmed as Lucy reveals the secrets, stories, and splendours of Britain’s royal past.",
@@ -10974,8 +10960,8 @@
       "avgOccupancyPct": 44,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 39,
-      "totalAvailable": 2442,
-      "totalOccupied": 1886,
+      "totalAvailable": 2436,
+      "totalOccupied": 1892,
       "performancesWithData": 4
     },
     "popularityScore": 43,
@@ -11301,16 +11287,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 39,
+    "availabilityEstimate": 38,
     "seatingAggregate": {
-      "avgOccupancyPct": 39,
-      "maxOccupancyPct": 39,
-      "minOccupancyPct": 39,
-      "totalAvailable": 634,
-      "totalOccupied": 400,
+      "avgOccupancyPct": 38,
+      "maxOccupancyPct": 38,
+      "minOccupancyPct": 38,
+      "totalAvailable": 636,
+      "totalOccupied": 398,
       "performancesWithData": 1
     },
-    "popularityScore": 26,
+    "popularityScore": 25,
     "popularityLabel": "Low demand",
     "description": "Book your tickets to The Amy Winehouse Band at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The Amy Winehouse Band, Amy’s original band who were with her from the very start throughout her meteoric rise, are heading to Cardiff in autumn 2027. Keeping Amy’s musical legacy alive and providing younger fans with the chance to hear these modern classic songs in person for the first time, The Amy Winehouse Band perform songs from throughout her extraordinary career including: Rehab, Back to Black, Tears Dry On Their Own, Valerie, Love Is A Losing Game and more. Led by Amy’s long‑time musical director and bass player Dale Davis, The Amy Winehouse Band features members who both toured and recorded with Amy throughout her career. This performance will have a Support Act.",
@@ -11345,16 +11331,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 61,
+    "availabilityEstimate": 62,
     "seatingAggregate": {
-      "avgOccupancyPct": 61,
-      "maxOccupancyPct": 61,
-      "minOccupancyPct": 61,
-      "totalAvailable": 400,
-      "totalOccupied": 634,
+      "avgOccupancyPct": 62,
+      "maxOccupancyPct": 62,
+      "minOccupancyPct": 62,
+      "totalAvailable": 397,
+      "totalOccupied": 637,
       "performancesWithData": 1
     },
-    "popularityScore": 40,
+    "popularityScore": 41,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to David O'Doherty: At This Stage at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Chambers Touring Proudly Present David O’Doherty: At This Stage An evening of low-voltage song and chatter from the increasingly dishevelled Lidl Bruno Mars. In addition to his comedy and not being Chris O’Dowd, David co-hosts the What Did You Do Yesterday? podcast. He is sometimes on television.",
@@ -11391,8 +11377,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 60,
-      "totalAvailable": 1174,
-      "totalOccupied": 2072,
+      "totalAvailable": 1175,
+      "totalOccupied": 2071,
       "performancesWithData": 3
     },
     "popularityScore": 64,
@@ -11687,8 +11673,8 @@
       "avgOccupancyPct": 43,
       "maxOccupancyPct": 43,
       "minOccupancyPct": 43,
-      "totalAvailable": 594,
-      "totalOccupied": 440,
+      "totalAvailable": 592,
+      "totalOccupied": 442,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -11810,8 +11796,8 @@
       "avgOccupancyPct": 15,
       "maxOccupancyPct": 15,
       "minOccupancyPct": 15,
-      "totalAvailable": 884,
-      "totalOccupied": 150,
+      "totalAvailable": 882,
+      "totalOccupied": 152,
       "performancesWithData": 1
     },
     "popularityScore": 15,
@@ -11934,14 +11920,14 @@
     "availabilityEstimate": 76,
     "seatingAggregate": {
       "avgOccupancyPct": 76,
-      "maxOccupancyPct": 78,
+      "maxOccupancyPct": 79,
       "minOccupancyPct": 73,
-      "totalAvailable": 500,
-      "totalOccupied": 1568,
+      "totalAvailable": 493,
+      "totalOccupied": 1575,
       "performancesWithData": 2
     },
-    "popularityScore": 74,
-    "popularityLabel": "High demand",
+    "popularityScore": 75,
+    "popularityLabel": "Very high demand",
     "description": "Book your tickets to Dynamo at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Globally renowned magician Dynamo has announced his long-awaited return to the big stage with his most ambitious live production to date, It All Started With A Shuffle. Coming to the New Theatre in 2028, this new show will see Dynamo take his extraordinary magic to a whole new height. It All Started with a Shuffle blurs the lines between magic, storytelling and reality. Looking back on his career, Dynamo will take audiences on an extraordinary, interactive journey through the moments that have shaped him and his magic. It may have all started with a pack of cards and a shuffle, but where it ended up, no one could have imagined. Prepare for an intimate journey told on a spectacular scale. This is Dynamo like you’ve never seen him before. The Dynamo Ultimate VIP Close-Up Magic Experience Includes one top-price reserved seat to enjoy the main show. Access a limited, 30-minute pre-show private magic performance by Dynamo for a small group of VIP guests. Meet Dynamo in person for an exclusive, up-close encounter. Have a personal photo taken with Dynamo. Exclusive access to TV memorabilia. Receive a VIP merchandise pack which includes: A custom deck of Dynamo playing cards, personally signed for you A limited-edition tour VIP gift item A VIP Dynamo Tour laminate and lanyard Enjoy priority early entry, and first access to the official tour merchandise stand before general doors open.",
     "ticketPriceTo": 42.75,
@@ -12070,20 +12056,6 @@
     "ticketPriceTo": 31.5,
     "subcategory": "Trafalgar Tickets > New Theatre Cardiff > What's On > Comedy > George Lewis: It Goes By So Fast",
     "primaryCategory": "Comedy"
-  },
-  {
-    "title": "FAT TONY",
-    "details": "SATURDAY 19TH DECEMBER\n14:00 | 18+",
-    "url": "https://www.tixr.com/groups/tramshed/events/fat-tony-203275",
-    "venue": "Tramshed Cardiff",
-    "scrapedAt": "2026-08-28T17:20:04.910Z",
-    "imageUrl": "https://www.tramshedcardiff.com/wp-content/uploads/2026/08/Fat-Tony-Cardiff-1920x1005-1.jpg",
-    "imageUrls": [
-      "https://www.tramshedcardiff.com/wp-content/uploads/2026/08/Fat-Tony-Cardiff-1920x1005-1.jpg"
-    ],
-    "primaryCategory": "Music",
-    "description": "SATURDAY 19TH DECEMBER\n14:00 | 18+",
-    "date": "Saturday, 19 December 2026"
   },
   {
     "title": "MARTIN KEMP – NEW YEAR’S EVE – BACK TO THE 80S",
@@ -12796,7 +12768,7 @@
     ],
     "primaryCategory": "Music",
     "description": "THURSDAY 18TH NOVEMBER\n19:00 | 14+ (UNDER 16S TO BE ACCOMPANIED BY AN ADULT)",
-    "date": "Wednesday, 18 November 2026"
+    "date": "Thursday, 18 November 2027"
   },
   {
     "title": "CLEARWATER CREEDENCE REVIVAL",
@@ -14490,24 +14462,6 @@
     "primaryCategory": "Theatre"
   },
   {
-    "title": "Bingo Lingo",
-    "date": "Friday, 2 April 2027",
-    "url": "https://depotcardiff.com/event/bingo-lingo-165/",
-    "venue": "Depot Cardiff",
-    "scrapedAt": "2026-12-04T16:23:35.948Z",
-    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2025/10/cover4.jpg",
-    "description": "Get ready for a night like no other. BINGO LINGO isn’t your nan’s bingo — it’s a full-blown party packed with huge anthems, outrageous on-stage battles, epic prizes, and hilarious hosts bringing chaos every step of the way. Whether you’re a bingo newbie or a seasoned pro, expect the unexpected: 💃 Wild rounds. 🚨 The legendary rave round. 🎤 Crowd interaction. 🎁 Prizes so good they’ll change your life… 🕺 Stage antics that’ll have you laughing all night. 🌞 Glorious sunshine every night… maybe. 🎟️ TICKETS &amp; TABLES Everyone needs an entry ticket Doors: 18:00 Last entry: 20:00 Reserved tables available (book ahead!) – Small tables hold 8, large tables hold 16. Unreserved tables are held for ticket holders on a first-come basis Birthday, Hen, and Stag packages available 🔥 WHAT IS BINGO LINGO? Imagine bingo, but completely reimagined — with huge music anthems, crazy prizes, wild games, and nonstop laughs from start to finish. This isn’t a quiet night with a dabber — it’s your new favourite party. Whether you’re coming with mates, on a big night out, or just up for something different, BINGO LINGO is packed with high-energy hosts, ridiculous on-stage antics, and unforgettable moments. You don’t need to know the rules — just bring your crew, grab a drink, and get ready to shout for bingo, sing along, and maybe even win something bizarre. 🔗 Terms &amp; FAQs: bingolingo.club",
-    "shortDescription": "Bingo, but not as you know it! Get ready for a night packed with huge anthems, outrageous on-stage battles, epic prizes, and hilarious hosts.",
-    "imageUrls": [
-      "https://depotcardiff.com/wp-content/uploads/2025/10/cover4.jpg",
-      "https://depotcardiff.com/wp-content/uploads/2025/10/cover4.jpg.webp"
-    ],
-    "eventStartDate": "2027-04-02T18:00:00+01:00",
-    "eventEndDate": "2027-04-02T23:00:00+01:00",
-    "subcategory": "Bingo Lingo",
-    "primaryCategory": "Music"
-  },
-  {
     "title": "The Game: Documentary III Album Tour",
     "date": "Sunday, 4 April 2027",
     "url": "https://depotcardiff.com/event/the-game-documentary-iii-album-tour/",
@@ -15368,20 +15322,6 @@
     "eventEndDate": "2027-12-06T23:00:00+00:00",
     "subcategory": "James B Partridge: The Big Christmas Assembly 2027",
     "primaryCategory": "Sports"
-  },
-  {
-    "title": "Florence Black",
-    "date": "Saturday, 19 December 2026",
-    "location": "The Great Hall",
-    "url": "https://www.cardiffstudents.com/ents/event/43085/",
-    "venue": "Cardiff SU",
-    "scrapedAt": "2026-06-24T10:53:56.725Z",
-    "imageUrl": "https://www.cardiffstudents.com/asset/Event/6033/6ff3f849_Florence-Black-Edited-Matt-Higgs-3325-2.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit",
-    "imageUrls": [
-      "https://www.cardiffstudents.com/asset/Event/6033/6ff3f849_Florence-Black-Edited-Matt-Higgs-3325-2.jpg?thumbnail_width=100&thumbnail_height=100&resize_type=CropToFit"
-    ],
-    "primaryCategory": "Music",
-    "description": "universe: florence-black-tickets-03NRF6"
   },
   {
     "title": "Alestorm",
@@ -17416,30 +17356,6 @@
     "ticketPriceLabel": "£17.50"
   },
   {
-    "title": "Massive Horse",
-    "date": "Saturday, 19 December 2026",
-    "eventStartDate": "2026-12-19T19:30:00+00:00",
-    "url": "https://www.fuelrockclub.co.uk/massive-horse/",
-    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8720-web.webp",
-    "venue": "Fuel Rock Club",
-    "scrapedAt": "2026-12-07T09:51:02.526Z",
-    "ticketPriceFrom": 6,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£6.00 + booking fee",
-    "details": "Doors 19:30 · Ages: All Ages, 18+ after 10pm -18+ from 10pm",
-    "ticketUrl": "https://www.universe.com/events/massive-horse-tickets-Q5JB14",
-    "description": "Massive Horse bring surreal comedy, sketches and musical cabaret to Fuel Rock Club, Cardiff on 19 December 2026. Explore the show and ticket details.",
-    "shortDescription": "Massive Horse bring surreal comedy, sketches and musical cabaret to Fuel Rock Club, Cardiff on 19 December 2026. Explore the show and ticket details.",
-    "imageUrls": [
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8720-web.webp",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/Massive-Horse-2026-Placeholder-Poster-scaled.jpeg",
-      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/fuel-event-8720-web-768x1086.webp"
-    ],
-    "eventEndDate": "2026-12-19T22:30:00+00:00",
-    "subcategory": "Massive Horse",
-    "primaryCategory": "Comedy"
-  },
-  {
     "title": "Stella’s Body",
     "date": "Sunday, 20 December 2026",
     "eventStartDate": "2026-12-20T19:30:00+00:00",
@@ -17694,6 +17610,28 @@
     "ticketPriceTo": 10,
     "subcategory": "MTMNAE Presents: Electron + Support",
     "primaryCategory": "Theatre"
+  },
+  {
+    "title": "MTMNAE Presents: Revenant + Support",
+    "date": "Thursday, 25 February 2027",
+    "eventStartDate": "2027-02-25T19:00:00+00:00",
+    "url": "https://www.fuelrockclub.co.uk/revenant/",
+    "imageUrl": "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/facebook-event-968852628832942.jpg",
+    "venue": "Fuel Rock Club",
+    "scrapedAt": "2026-12-20T10:45:54.291Z",
+    "details": "Doors 19:00 · Ages: 16+, 18+ from 10pm -18+ from 10pm",
+    "ticketUrl": "https://ticket247.co.uk/Event/revenant-plus-special-guests-cardiff-at-fuel-rock-club-cardiff-566589",
+    "description": "Revenant play Fuel Rock Club, Cardiff on 25 February 2027 with Crossfire and Dead Machine Carnival. Explore the show and find ticket information.",
+    "shortDescription": "Revenant play Fuel Rock Club, Cardiff on 25 February 2027 with Crossfire and Dead Machine Carnival. Explore the show and find ticket information.",
+    "imageUrls": [
+      "https://www.fuelrockclub.co.uk/wp-content/uploads/2026/11/facebook-event-968852628832942.jpg"
+    ],
+    "ticketPriceFrom": 10,
+    "ticketPriceTo": 10,
+    "ticketCurrency": "GBP",
+    "subcategory": "MTMNAE Presents: Revenant + Support",
+    "primaryCategory": "Theatre",
+    "ticketPriceLabel": "£10"
   },
   {
     "title": "Guinness Men's Six Nations 2027: Wales v Ireland",
@@ -18590,43 +18528,6 @@
     "primaryCategory": "Other"
   },
   {
-    "title": "🎄 Christmas Party! The Story Of Naughty And Nice",
-    "date": "Saturday, 19 December 2026",
-    "eventStartDate": "2026-12-19T22:00:00+00:00",
-    "description": "🎄 YOUR CHRISTMAS NIGHT OUT… ALL WRAPPED UP AND\nVERY NAUGHTY! 🍸\n\nI KNOW WHAT YOU DID LAST\nCHRISTMAS\nThe Story of Naughty &\nNice\nShowing December 18th & 19th at Stage & Stem,\nthis festive night brings together cabaret, burlesque and Musical\nTheatre performers—with a cocktail on arrival to get you in the\nspirit! ✨\n🥂 SPECIAL GROUP BOOKING DEALS\nAVAILABLE!\nOrganising the work Christmas do, a festive\ncatch-up with friends or a big group celebration? Get your gang\ntogether and contact us about our group offers.\nIndividual deals available too—everyone\ndeserves a little naughty this Christmas.\n\n£52 per head\nStage & Stem —\nCardiff’s naughtiest night out this festive\nseason.&nbsp;💋",
-    "venue": "Stage & Stem",
-    "url": "https://www.designmynight.com/cardiff/bars/cathays/stage-stem/christmas-party-the-story-of-naughty-and-nice",
-    "scrapedAt": "2026-10-24T21:56:49.119Z",
-    "subcategory": "Christmas · Special",
-    "eventKeywords": "Christmas, Special, Cabaret, Burlesque",
-    "ticketPriceFrom": 12,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "from £52 per head",
-    "shortDescription": "Buy tickets for Christmas party! The story of Naughty and Nice at Stage & Stem Cardiff. Tickets and information for Christmas party! The story of Naughty and Nice Saturday 19th December 2026 in Cardiff.",
-    "imageUrl": "https://static.designmynight.com/uploads/2026/10/F04FB8D6-B1DF-480B-90CD-3C269653B269-optimised.png",
-    "imageUrls": [
-      "https://static.designmynight.com/uploads/2026/10/F04FB8D6-B1DF-480B-90CD-3C269653B269-optimised.png"
-    ],
-    "eventEndDate": "2026-12-19T22:00:00+00:00",
-    "ticketPriceTo": 12,
-    "primaryCategory": "Musical Theatre"
-  },
-  {
-    "title": "👑 Buff Bingo Bottomless Drag Brunch",
-    "date": "Saturday, 19 December 2026",
-    "eventStartDate": "2026-12-19",
-    "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
-    "venue": "Stage & Stem",
-    "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
-    "scrapedAt": "2026-11-16T20:48:00.045Z",
-    "subcategory": "Drag · Brunch",
-    "eventKeywords": "Drag, Cabaret, Food & Drink",
-    "ticketPriceFrom": 15,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "from £15",
-    "primaryCategory": "Other"
-  },
-  {
     "title": "Open Mic Night",
     "date": "Tuesday, 22 December 2026",
     "eventStartDate": "2026-12-22",
@@ -18678,6 +18579,29 @@
     "eventEndDate": "2026-12-31T03:00:00+00:00",
     "ticketPriceTo": 12,
     "primaryCategory": "Music"
+  },
+  {
+    "title": "👑 Buff Bingo Bottomless Drag Brunch",
+    "date": "Saturday, 30 January 2027",
+    "eventStartDate": "2027-01-30T12:00:00+00:00",
+    "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
+    "venue": "Stage & Stem",
+    "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
+    "scrapedAt": "2026-11-16T20:48:00.045Z",
+    "subcategory": "Drag · Brunch",
+    "eventKeywords": "Drag, Cabaret, Food & Drink",
+    "ticketPriceFrom": 15,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "from £15",
+    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
+    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+    "imageUrls": [
+      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
+    ],
+    "eventEndDate": "2027-01-30T16:00:00+00:00",
+    "primaryCategory": "Other"
   },
   {
     "title": "🪩 The Legendary Funky Love Posse",
@@ -18746,22 +18670,6 @@
     "musicGenres": [
       "Jazz"
     ]
-  },
-  {
-    "title": "Jane's Calamity: A Porter's Musical Sing-a-long",
-    "date": "Saturday, 19 December 2026",
-    "eventStartDate": "2026-12-19 21:00:00",
-    "url": "https://www.facebook.com/events/30453361024263793/",
-    "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=30453361024263793",
-    "venue": "Porters Cardiff",
-    "description": "Join us, once more, for our monthly musical theatre sing-a-long with Jane’s Calamity.\n\nWe’ll have the usual songs, love and laughter, in a room where everyone is welcome.\n\nLet us know what you're looking forward to singing and remember to follow Jane’s Calamity on social media to send your requests leading up to and on the night.\n\nCheck here for more details!",
-    "scrapedAt": "2026-12-07T09:54:54.874Z",
-    "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, December 19 2026",
-    "imageUrls": [
-      "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=30453361024263793",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/30453361024263793-8f9ecc5b.webp?v=1797623273140"
-    ],
-    "primaryCategory": "Musical Theatre"
   },
   {
     "title": "Dark Winter Tales",

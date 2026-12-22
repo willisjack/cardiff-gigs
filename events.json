@@ -279,22 +279,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 23,
-    "ticketPriceTo": 23,
+    "ticketPriceTo": 40,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£23"
+    "ticketPriceLabel": "£23–£40"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -1320,14 +1320,14 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 37,
+      "avgOccupancyPct": 38,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
       "performancesWithData": 31,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 6,
+        "LIMITED AVAILABILITY": 7,
         "GOOD AVAILABILITY": 15,
-        "MODERATE AVAILABILITY": 10
+        "MODERATE AVAILABILITY": 9
       }
     },
     "performances": [
@@ -1465,9 +1465,9 @@
       },
       {
         "date": "Sun 10 Jan 2027, 2:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "LIMITED AVAILABILITY",
+        "availabilityRange": "61-90%",
+        "availabilityEstimate": 76
       },
       {
         "date": "Tue 12 Jan 2027, 7:30pm",
@@ -1570,11 +1570,25 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 1,
+      "performancesWithData": 2,
       "tierCounts": {
-        "SOLD OUT": 1
+        "SOLD OUT": 2
       }
     },
+    "performances": [
+      {
+        "date": "Tue 22 Dec 2026, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Sat 2 Jan 2027, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      }
+    ],
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "shortDescription": "Experience the hilarious and captivating BARRYLESQUE (OH! It's A Parody!). Join us for a night of laughter and entertainment. Book now!",
@@ -6491,7 +6505,7 @@
   },
   {
     "title": "Beauty And The Beast",
-    "date": "Monday, 21 December 2026 – Sunday, 3 January 2027",
+    "date": "Tuesday, 22 December 2026 – Sunday, 3 January 2027",
     "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
     "venue": "New Theatre Cardiff",
     "scrapedAt": "2026-09-04T15:35:21.448Z",
@@ -6503,7 +6517,7 @@
     "subVenue": "Main Auditorium",
     "promoter": "Trafalgar Tickets",
     "genre": "Pantomime",
-    "eventStartDate": "2026-12-21T13:00:00.000Z",
+    "eventStartDate": "2026-12-22T13:00:00.000Z",
     "eventEndDate": "2027-01-03T19:30:00.000Z",
     "imageUrls": [
       "https://images.ctfassets.net/le9bkneeoxws/7kOV14smgjzcfqBQffFRhJ/6bc261225fb774d29641bc2da99cbf27/1200x600_Cardiff_B_TB_V1__1_.jpg",
@@ -6513,13 +6527,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 85,
+    "availabilityEstimate": 86,
     "seatingAggregate": {
-      "avgOccupancyPct": 85,
+      "avgOccupancyPct": 86,
       "maxOccupancyPct": 91,
       "minOccupancyPct": 79,
-      "totalAvailable": 784,
-      "totalOccupied": 4626,
+      "totalAvailable": 768,
+      "totalOccupied": 4642,
       "performancesWithData": 5
     },
     "popularityScore": 64,
@@ -6639,8 +6653,8 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 77,
       "minOccupancyPct": 77,
-      "totalAvailable": 237,
-      "totalOccupied": 799,
+      "totalAvailable": 235,
+      "totalOccupied": 801,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -6683,8 +6697,8 @@
       "avgOccupancyPct": 97,
       "maxOccupancyPct": 97,
       "minOccupancyPct": 97,
-      "totalAvailable": 35,
-      "totalOccupied": 999,
+      "totalAvailable": 33,
+      "totalOccupied": 1001,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -6768,8 +6782,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 80,
-      "totalAvailable": 212,
-      "totalOccupied": 825,
+      "totalAvailable": 208,
+      "totalOccupied": 829,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -6850,14 +6864,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/2tRpcrKY6ImbV6KQH6xDOJ/fa6ab79ba8bebdb0ef0386b51fae0fe1/CPO_Night_at_the_Movies_600x600_NEW_ARTWORK.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "60-70%",
-    "availabilityEstimate": 69,
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 70,
     "seatingAggregate": {
-      "avgOccupancyPct": 69,
-      "maxOccupancyPct": 69,
-      "minOccupancyPct": 69,
-      "totalAvailable": 320,
-      "totalOccupied": 717,
+      "avgOccupancyPct": 70,
+      "maxOccupancyPct": 70,
+      "minOccupancyPct": 70,
+      "totalAvailable": 314,
+      "totalOccupied": 723,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -6938,14 +6952,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/2uR3nR7qKgbwCfanBWI3i7/2669f364b04e229ac9cf95a9ab8602c2/mousetrap_square.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
+      "avgOccupancyPct": 74,
       "maxOccupancyPct": 86,
-      "minOccupancyPct": 81,
-      "totalAvailable": 539,
-      "totalOccupied": 2707,
+      "minOccupancyPct": 66,
+      "totalAvailable": 857,
+      "totalOccupied": 2389,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7093,13 +7107,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 80,
+    "availabilityEstimate": 81,
     "seatingAggregate": {
-      "avgOccupancyPct": 80,
-      "maxOccupancyPct": 80,
-      "minOccupancyPct": 80,
-      "totalAvailable": 205,
-      "totalOccupied": 829,
+      "avgOccupancyPct": 81,
+      "maxOccupancyPct": 81,
+      "minOccupancyPct": 81,
+      "totalAvailable": 201,
+      "totalOccupied": 833,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -7142,8 +7156,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 254,
-      "totalOccupied": 786,
+      "totalAvailable": 249,
+      "totalOccupied": 791,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -7348,9 +7362,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 77,
-      "minOccupancyPct": 70,
-      "totalAvailable": 1172,
-      "totalOccupied": 3141,
+      "minOccupancyPct": 71,
+      "totalAvailable": 1164,
+      "totalOccupied": 3149,
       "performancesWithData": 4
     },
     "popularityScore": 57,
@@ -7427,17 +7441,9 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/dance/varna-international-ballet-swan-lake-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/4LC8V68F4ZVmmysyr4Vn58/a4e0ace963ace4437665c78665b4f942/swan_lake_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "SOLD OUT - SELLING FAST",
-    "availabilityRange": "100-100%",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
     "availabilityEstimate": 100,
-    "seatingAggregate": {
-      "avgOccupancyPct": 100,
-      "maxOccupancyPct": 100,
-      "minOccupancyPct": 100,
-      "totalAvailable": 0,
-      "totalOccupied": 968,
-      "performancesWithData": 1
-    },
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Varna International Ballet - Swan Lake  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
@@ -7515,8 +7521,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 322,
-      "totalOccupied": 712,
+      "totalAvailable": 320,
+      "totalOccupied": 714,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -7724,8 +7730,8 @@
       "avgOccupancyPct": 83,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 80,
-      "totalAvailable": 542,
-      "totalOccupied": 2704,
+      "totalAvailable": 537,
+      "totalOccupied": 2709,
       "performancesWithData": 3
     },
     "popularityScore": 66,
@@ -7764,9 +7770,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 84,
-      "minOccupancyPct": 79,
-      "totalAvailable": 374,
-      "totalOccupied": 1694,
+      "minOccupancyPct": 80,
+      "totalAvailable": 371,
+      "totalOccupied": 1697,
       "performancesWithData": 2
     },
     "popularityScore": 44,
@@ -7805,9 +7811,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 97,
-      "minOccupancyPct": 85,
-      "totalAvailable": 605,
-      "totalOccupied": 6049,
+      "minOccupancyPct": 86,
+      "totalAvailable": 600,
+      "totalOccupied": 6054,
       "performancesWithData": 6
     },
     "popularityScore": 74,
@@ -7932,8 +7938,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 72,
-      "totalAvailable": 293,
-      "totalOccupied": 741,
+      "totalAvailable": 291,
+      "totalOccupied": 743,
       "performancesWithData": 1
     },
     "popularityScore": 51,
@@ -8077,14 +8083,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/qVaZfvoGbCN7z2URz00O3/f9d0bc41ae20bc7e2492b98a1564ce63/Dinnerladies_new_600x600.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 78,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
+      "avgOccupancyPct": 78,
       "maxOccupancyPct": 87,
-      "minOccupancyPct": 74,
-      "totalAvailable": 942,
-      "totalOccupied": 4468,
+      "minOccupancyPct": 72,
+      "totalAvailable": 1182,
+      "totalOccupied": 4228,
       "performancesWithData": 5
     },
     "popularityScore": 68,
@@ -8368,8 +8374,8 @@
       "avgOccupancyPct": 97,
       "maxOccupancyPct": 97,
       "minOccupancyPct": 97,
-      "totalAvailable": 28,
-      "totalOccupied": 1006,
+      "totalAvailable": 27,
+      "totalOccupied": 1007,
       "performancesWithData": 1
     },
     "popularityScore": 54,
@@ -8732,17 +8738,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/6bxs7siQGLlL0qTWzq2S0e/1a2dcd648479ce3e6e3a6b004b2e0eca/DAN_SNOW_600X600__1_.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "30-40%",
-    "availabilityEstimate": 39,
+    "availabilityRange": "40-50%",
+    "availabilityEstimate": 40,
     "seatingAggregate": {
-      "avgOccupancyPct": 39,
-      "maxOccupancyPct": 39,
-      "minOccupancyPct": 39,
-      "totalAvailable": 626,
-      "totalOccupied": 408,
+      "avgOccupancyPct": 40,
+      "maxOccupancyPct": 40,
+      "minOccupancyPct": 40,
+      "totalAvailable": 616,
+      "totalOccupied": 418,
       "performancesWithData": 1
     },
-    "popularityScore": 30,
+    "popularityScore": 31,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Making Of Britain With Dan Snow  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Thousands of years ago, enormous stones were dragged across this island and set in a circle on Salisbury Plain. Today, we snake in queues around the monument and say, “It’s just rocks!” What on earth happened in between? Join historian Dan Snow on a journey through thousands of years of invasion, rebellion, power, and reinvention. Meet the monarchs, the Vikings, the inventors, and the ordinary people who changed the course of history. From Stonehenge to the Modern Age, share an evening rollicking through the 2,000 years that made Great Britain. Dan, host of the beloved podcast Dan Snow’s History Hit, has explored the most remote corners of the country, collecting its unique stories and decoding the past, and now he weaves those chapters together live on stage for you. Together, you’ll trace the rise of Roman Britain, and watch Boudica set fire to it. Join the ranks of Owain Glyndwry’s Welsh rebellion and Drake’s fatal voyages across the Pacific. Discover Britain’s wartime secrets. Then the floor is yours. Put your own questions to Dan, from the battle you’ve always wondered about to the family story you’ve never quite got to the bottom of. Whether you’re an avid history buff or haven’t thought about the Tudors since school, this is the story of all of us—and it’s a lot more exciting than you remember.",
@@ -8856,16 +8862,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "30-40%",
-    "availabilityEstimate": 30,
+    "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 30,
-      "maxOccupancyPct": 30,
-      "minOccupancyPct": 30,
-      "totalAvailable": 721,
-      "totalOccupied": 316,
+      "avgOccupancyPct": 31,
+      "maxOccupancyPct": 31,
+      "minOccupancyPct": 31,
+      "totalAvailable": 719,
+      "totalOccupied": 318,
       "performancesWithData": 1
     },
-    "popularityScore": 17,
+    "popularityScore": 18,
     "popularityLabel": "Low demand",
     "description": "Book your tickets to Q The Music - The James Bond Concert Spectacular at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "See the world’s leading Bond concert one last time as it bows out after nearly 30 years. Fresh from a sell-out, critically acclaimed concert with five-time Bond composer David Arnold at the London Palladium, Q The Music presents The James Bond Themed Concert for one final tour. As the leading James Bond concert, praised by fans across the world, now is your last chance to experience the thrilling, adrenaline-fueled production brought to life on stage. The UK’s best musicians, including players who performed on the original Bond soundtracks, deliver the legendary scores with extraordinary detail and power – add show-stopping vocals and you have a night of exceptional quality from start to finish. The evening will be hosted by Miss Moneypenny herself: Caroline Bliss, who will guide you through the concert as compere, sharing the odd anecdote concerning her time in this legendary series. As the only James Bond concert created by die-hard Bond fans, for Bond fans, they understand the music better than anyone else: you won’t want to miss the final tour! Nobody does it better!",
@@ -8941,16 +8947,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 74,
+    "availabilityEstimate": 75,
     "seatingAggregate": {
-      "avgOccupancyPct": 74,
-      "maxOccupancyPct": 74,
-      "minOccupancyPct": 74,
-      "totalAvailable": 264,
-      "totalOccupied": 770,
+      "avgOccupancyPct": 75,
+      "maxOccupancyPct": 75,
+      "minOccupancyPct": 75,
+      "totalAvailable": 262,
+      "totalOccupied": 772,
       "performancesWithData": 1
     },
-    "popularityScore": 57,
+    "popularityScore": 58,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Flo And Joan: With Feeling at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The time has come for critically acclaimed musical comedy duo Flo & Joan to write another bio as they make their highly anticipated return to the stage with a brand-new show. “Gosh, they are almost like a real band” (Bruce Dessau, Beyond a Joke). The pair will try and take up as much of the stage and as little of your patience as possible as they use another \"real band’s\" setlist to write their own show - ruminating on themes such as ‘what is music?’, ‘how do you be a band?’, and ‘is comedy?’ in the sharp-tongued, deadpan way they have become accustomed to. As seen on Live at the Apollo, The Royal Variety Performance, Comic Relief’s Red Nose Day Live 2023 and their own comedy special ’Alive on Stage’ for Amazon Prime.",
@@ -9028,8 +9034,8 @@
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 82,
-      "totalAvailable": 184,
-      "totalOccupied": 850,
+      "totalAvailable": 183,
+      "totalOccupied": 851,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -9069,8 +9075,8 @@
       "avgOccupancyPct": 67,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 67,
-      "totalAvailable": 340,
-      "totalOccupied": 694,
+      "totalAvailable": 338,
+      "totalOccupied": 696,
       "performancesWithData": 1
     },
     "popularityScore": 38,
@@ -9108,13 +9114,13 @@
     "availabilityEstimate": 70,
     "seatingAggregate": {
       "avgOccupancyPct": 70,
-      "maxOccupancyPct": 73,
+      "maxOccupancyPct": 74,
       "minOccupancyPct": 64,
-      "totalAvailable": 1634,
-      "totalOccupied": 3776,
+      "totalAvailable": 1628,
+      "totalOccupied": 3782,
       "performancesWithData": 5
     },
-    "popularityScore": 59,
+    "popularityScore": 60,
     "popularityLabel": "High demand",
     "description": "The iconic psychological thriller",
     "shortDescription": "A WORLD STAGE PREMIERE Dr Hannibal Lecter will see you now… Come face to face with the chilling cultural phenomenon The Silence of the Lambs as it makes its world stage play premiere. Based on Thomas Harris’s gripping literary masterpiece, this electrifying new play sets the definitive psychological thriller loose in Cardiff. Starring John Partridge (EastEnders, Cabaret) as Hannibal Lecter, Mollie Gallagher (Coronation Street) as Clarice Starling, Oliver Farnworth (Emmerdale) as Agent Jack Crawford, and Sam Jackson (Skins) as Buffalo Bill, this gripping new production brings these iconic characters terrifyingly close. When FBI trainee Clarice Starling is sent to interview the psychiatrist and infamous murderer Hannibal Lecter, it’s hoped his brilliant mind will help catch a sadistic new serial killer, Buffalo Bill. Another girl is missing, and time is running out. But Dr Lecter has questions of his own, and now Clarice must decide: keep a safe distance, or let Hannibal ‘The Cannibal’ into her head…? Written by the award-winning Gina Gionfriddo and directed by the acclaimed Nikolai Foster, The Silence of the Lambs drips with tension and gets you closer than ever to the iconic thrills and terrifyingly memorable characters of the landmark novel. The Clock is ticking. Hunt down a ticket and book now… Before it’s too late. Please note this production contains disturbing scenes of threats, violence and murder, very strong language -including homophobic language used in a historically specific context, depictions of human remains, sexual references, sexual harassment and violence, flashing lights, haze and loud noises (including gunshots). Age guidance 15+. Anyone under the age of 16 must be accompanied by an adult. Running time: 2 hours 15 minutes (including a 20 minute interval)",
@@ -9192,8 +9198,8 @@
       "avgOccupancyPct": 98,
       "maxOccupancyPct": 98,
       "minOccupancyPct": 98,
-      "totalAvailable": 18,
-      "totalOccupied": 1016,
+      "totalAvailable": 16,
+      "totalOccupied": 1018,
       "performancesWithData": 1
     },
     "popularityScore": 80,
@@ -9385,19 +9391,19 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/comedy/henry-paker-pencil-case-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/3tz5Uyyv7KghamXkGuJOuY/5357a308014f8ae95d36bf99a77bf9ba/Henry_Paker_-_Pencil_Case_-_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "80-90%",
-    "availabilityEstimate": 86,
+    "availability": "GOOD - SELLING FAST",
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 71,
     "seatingAggregate": {
-      "avgOccupancyPct": 86,
-      "maxOccupancyPct": 86,
-      "minOccupancyPct": 86,
-      "totalAvailable": 141,
-      "totalOccupied": 893,
+      "avgOccupancyPct": 71,
+      "maxOccupancyPct": 71,
+      "minOccupancyPct": 71,
+      "totalAvailable": 299,
+      "totalOccupied": 735,
       "performancesWithData": 1
     },
-    "popularityScore": 50,
-    "popularityLabel": "High demand",
+    "popularityScore": 41,
+    "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Henry Paker: Pencil Case at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Little Wander presents… Henry Paker: Pencil Case A new genre-defying show from Henry Paker, combining razor-sharp stand-up with live illustration. You’ve looked behind a Wizard’s Curtain. You’ve visited a sausage factory. Do you dare to gaze inside a cartoonist’s pencil case? Leave your preconceptions about comedy/illustration at the door and expect to find them in an absolute state on the way out. Henry Paker is an award-winning comedian, writer, podcaster, illustrator and cartoonist whose work spans television, radio, books and animation. As heard on Three Bean Salad podcast. As seen on The Last Leg and Russell Howard’s Good News. Writer for Would I Lie To You?, 8 Out Of 10 Cats, Mock The Week & many more! Cartoons as seen in Joe Wilkinson: My Autobiography, Kay’s Anatomy, The Times, The Observer, The Spectator and Prospect.",
     "ticketPriceTo": 27.5,
@@ -9636,8 +9642,8 @@
       "avgOccupancyPct": 21,
       "maxOccupancyPct": 21,
       "minOccupancyPct": 21,
-      "totalAvailable": 820,
-      "totalOccupied": 214,
+      "totalAvailable": 818,
+      "totalOccupied": 216,
       "performancesWithData": 1
     },
     "popularityScore": 12,
@@ -9804,14 +9810,14 @@
     "availabilityEstimate": 71,
     "seatingAggregate": {
       "avgOccupancyPct": 71,
-      "maxOccupancyPct": 78,
+      "maxOccupancyPct": 79,
       "minOccupancyPct": 67,
-      "totalAvailable": 914,
-      "totalOccupied": 2192,
+      "totalAvailable": 894,
+      "totalOccupied": 2212,
       "performancesWithData": 3
     },
-    "popularityScore": 49,
-    "popularityLabel": "Moderate demand",
+    "popularityScore": 50,
+    "popularityLabel": "High demand",
     "description": "Murder Trial Tonight returns after four previous sold-out seasons with its most gripping case yet.",
     "shortDescription": "Murder Trial Tonight V: Death in the Family brings a chilling true story that shocked the world to the stage. A devoted mother and wife is found murdered in her own kitchen - and a member of her own family stands accused. In this immersive courtroom experience, you become part of the jury. Watch and listen as the prosecution and defence present every twist, every argument, and every piece of evidence. Then, it’s your turn to decide. Cast your verdict live via QR code and help determine the outcome But the real question is - did you get it right? Once the audience verdict is in, the truth behind the real-life case is revealed on the big screen. Prepare for a night of tension, drama, and moral dilemma where every decision counts. Warning: Contains disturbing content and imagery related to murder.",
     "ticketPriceTo": 25,
@@ -10020,8 +10026,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 89,
-      "totalAvailable": 118,
-      "totalOccupied": 916,
+      "totalAvailable": 116,
+      "totalOccupied": 918,
       "performancesWithData": 1
     },
     "popularityScore": 76,
@@ -10149,8 +10155,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 64,
       "minOccupancyPct": 64,
-      "totalAvailable": 375,
-      "totalOccupied": 659,
+      "totalAvailable": 371,
+      "totalOccupied": 663,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -10322,8 +10328,8 @@
       "avgOccupancyPct": 38,
       "maxOccupancyPct": 38,
       "minOccupancyPct": 38,
-      "totalAvailable": 646,
-      "totalOccupied": 388,
+      "totalAvailable": 644,
+      "totalOccupied": 390,
       "performancesWithData": 1
     },
     "popularityScore": 23,
@@ -10363,8 +10369,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 75,
-      "totalAvailable": 256,
-      "totalOccupied": 778,
+      "totalAvailable": 255,
+      "totalOccupied": 779,
       "performancesWithData": 1
     },
     "popularityScore": 62,
@@ -10616,16 +10622,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 66,
+    "availabilityEstimate": 67,
     "seatingAggregate": {
-      "avgOccupancyPct": 66,
-      "maxOccupancyPct": 66,
-      "minOccupancyPct": 66,
-      "totalAvailable": 348,
-      "totalOccupied": 686,
+      "avgOccupancyPct": 67,
+      "maxOccupancyPct": 67,
+      "minOccupancyPct": 67,
+      "totalAvailable": 342,
+      "totalOccupied": 692,
       "performancesWithData": 1
     },
-    "popularityScore": 53,
+    "popularityScore": 54,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Joe Lycett: Do You Really Lycett? at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Chambers Touring Proudly Presents Joe Lycett: Do You Really Lycett? Is It, Is It Wicked? We’re Lovin’ It, Lovin’ It, Lovin’ It, We’re Lovin’ It Lycett Joe Lycett is back and he is unleashed! He was leashed! Now the leash has been removed, so there is no leash! Don’t come if you love leashes! You will HATE this show if you want someone on a leash! Expect jokes, a sprinkling of social justice, some material about being a father and a little bit about being on the Celebrity Traitors. joelycett.com | @joelycett",
@@ -10703,8 +10709,8 @@
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 82,
-      "totalAvailable": 190,
-      "totalOccupied": 844,
+      "totalAvailable": 191,
+      "totalOccupied": 843,
       "performancesWithData": 1
     },
     "popularityScore": 52,
@@ -10785,8 +10791,8 @@
       "avgOccupancyPct": 37,
       "maxOccupancyPct": 37,
       "minOccupancyPct": 37,
-      "totalAvailable": 653,
-      "totalOccupied": 381,
+      "totalAvailable": 652,
+      "totalOccupied": 382,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -10868,16 +10874,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 77,
+    "availabilityEstimate": 78,
     "seatingAggregate": {
-      "avgOccupancyPct": 77,
-      "maxOccupancyPct": 77,
-      "minOccupancyPct": 77,
-      "totalAvailable": 234,
-      "totalOccupied": 800,
+      "avgOccupancyPct": 78,
+      "maxOccupancyPct": 78,
+      "minOccupancyPct": 78,
+      "totalAvailable": 231,
+      "totalOccupied": 803,
       "performancesWithData": 1
     },
-    "popularityScore": 67,
+    "popularityScore": 68,
     "popularityLabel": "High demand",
     "description": "Book your tickets to My Royal Life: An Audience With Lucy Worsley at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Step into a glittering royal world with Lucy Worsley, beloved historian and bestselling author, who spent twenty years working as Chief Curator in some of Britain’s most marvellous palaces. Lucy wants to take you behind the scenes and into the history of the royal residences she came to know so well, from Hampton Court’s Haunted Gallery, to the gilded apartments of Kensington Palace. Along the way, we’ll meet some of Britain’s best-known queens and kings, and find out what Lucy really thinks of them. With her trademark warmth and scholarly sparkle, this evening will lift the lid on royal life over the centuries, introducing you to its pageantry and – sometimes – its pain. Prepare to be entertained, enlightened, and thoroughly charmed as Lucy reveals the secrets, stories, and splendours of Britain’s royal past.",
@@ -11331,8 +11337,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 60,
-      "totalAvailable": 1146,
-      "totalOccupied": 2100,
+      "totalAvailable": 1144,
+      "totalOccupied": 2102,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -11457,8 +11463,8 @@
       "avgOccupancyPct": 53,
       "maxOccupancyPct": 53,
       "minOccupancyPct": 53,
-      "totalAvailable": 491,
-      "totalOccupied": 543,
+      "totalAvailable": 487,
+      "totalOccupied": 547,
       "performancesWithData": 1
     },
     "popularityScore": 51,
@@ -11583,8 +11589,8 @@
       "avgOccupancyPct": 51,
       "maxOccupancyPct": 51,
       "minOccupancyPct": 51,
-      "totalAvailable": 510,
-      "totalOccupied": 524,
+      "totalAvailable": 506,
+      "totalOccupied": 528,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -11627,8 +11633,8 @@
       "avgOccupancyPct": 45,
       "maxOccupancyPct": 45,
       "minOccupancyPct": 45,
-      "totalAvailable": 569,
-      "totalOccupied": 465,
+      "totalAvailable": 566,
+      "totalOccupied": 468,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -11668,8 +11674,8 @@
       "avgOccupancyPct": 47,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 47,
-      "totalAvailable": 546,
-      "totalOccupied": 488,
+      "totalAvailable": 544,
+      "totalOccupied": 490,
       "performancesWithData": 1
     },
     "popularityScore": 34,
@@ -11709,8 +11715,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 53,
-      "totalAvailable": 1872,
-      "totalOccupied": 4620,
+      "totalAvailable": 1870,
+      "totalOccupied": 4622,
       "performancesWithData": 6
     },
     "popularityScore": 57,
@@ -11789,13 +11795,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "40-50%",
-    "availabilityEstimate": 48,
+    "availabilityEstimate": 49,
     "seatingAggregate": {
-      "avgOccupancyPct": 48,
-      "maxOccupancyPct": 48,
-      "minOccupancyPct": 48,
-      "totalAvailable": 533,
-      "totalOccupied": 501,
+      "avgOccupancyPct": 49,
+      "maxOccupancyPct": 49,
+      "minOccupancyPct": 49,
+      "totalAvailable": 531,
+      "totalOccupied": 503,
       "performancesWithData": 1
     },
     "popularityScore": 34,
@@ -11835,8 +11841,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 215,
-      "totalOccupied": 819,
+      "totalAvailable": 213,
+      "totalOccupied": 821,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -11875,9 +11881,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 80,
-      "minOccupancyPct": 77,
-      "totalAvailable": 442,
-      "totalOccupied": 1626,
+      "minOccupancyPct": 78,
+      "totalAvailable": 434,
+      "totalOccupied": 1634,
       "performancesWithData": 2
     },
     "popularityScore": 76,
@@ -11958,8 +11964,8 @@
       "avgOccupancyPct": 41,
       "maxOccupancyPct": 41,
       "minOccupancyPct": 41,
-      "totalAvailable": 607,
-      "totalOccupied": 427,
+      "totalAvailable": 605,
+      "totalOccupied": 429,
       "performancesWithData": 1
     },
     "popularityScore": 29,
@@ -13883,24 +13889,6 @@
     "primaryCategory": "Music"
   },
   {
-    "title": "Catseye",
-    "date": "Monday, 21 December 2026",
-    "url": "https://depotcardiff.com/event/catseye/",
-    "venue": "Depot Cardiff",
-    "scrapedAt": "2026-11-07T11:52:16.323Z",
-    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/09/Catseye_26_Cardiff_01_1920x1005_Anno-1-1024x576.jpg",
-    "description": "🚨 EYEKONS, THIS ONE&#8217;S FOR YOU! 🚨 Get ready for CATSEYE — the ultimate KATSEYE tribute experience! Expect all the hits, fierce energy, insane vocals and iconic choreography. Whether you know every dance or you&#8217;re the parent who&#8217;s heard Gnarly 500 times in the car&#8230; you&#8217;re going to LOVE this one. 📍 DEPOT, Cardiff 📅 Monday 21st December 2026 Ages 4+ welcome Under 18s must be accompanied by an adult Babies in arms are not permitted Due to large crowds and loud music, 4 years old is the youngest age we would recommend. ♿ Accessibility Information There is limited accessibility for this event, available on a first-come, first-served basis. To request accessibility facilities, please contact our ticketing partner custcare@skiddle.com after purchasing your ticket. If you require an essential companion, do not purchase a ticket for them before contacting customer support, as tickets cannot be refunded once applied. ❓Frequently Asked Questions Who needs a ticket? Everyone attending (except those entitled to a carer companion ticket) will need a ticket. Can we bring our own food? Street food and sweet treats will be available. No external food or drink is permitted. Does my teenager need to be accompanied? Yes &#8211; all under 18s must be accompanied by a responsible adult over 18. Parents/carers/guardians retain full responsibility for their child. Is this suitable for noise- or light-sensitive children? These are loud events with special effects and flashing lights. If your child is noise-sensitive, we recommend bringing ear defenders.",
-    "shortDescription": "The ultimate KATSEYE tribute experience. Expect all the hits, fierce energy, insane vocals and iconic choreography.",
-    "imageUrls": [
-      "https://depotcardiff.com/wp-content/uploads/2026/09/Catseye_26_Cardiff_01_1920x1005_Anno-1-1024x576.jpg",
-      "https://depotcardiff.com/wp-content/uploads/2026/09/Catseye_26_Cardiff_01_1920x1005_Anno-1.jpg.webp"
-    ],
-    "eventStartDate": "2026-12-21T11:00:00+00:00",
-    "eventEndDate": "2026-12-21T17:30:00+00:00",
-    "subcategory": "Catseye",
-    "primaryCategory": "Music"
-  },
-  {
     "title": "R&B Lovers Indoor Festival",
     "date": "Sunday, 27 December 2026 – Monday, 28 December 2026",
     "url": "https://depotcardiff.com/event/rb-lovers-indoor-festival/",
@@ -14391,6 +14379,24 @@
     "eventStartDate": "2027-04-04T19:00:00+01:00",
     "eventEndDate": "2027-04-04T23:00:00+01:00",
     "subcategory": "The Game: Documentary III Album Tour",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "James Marriott",
+    "date": "Wednesday, 7 April 2027",
+    "url": "https://depotcardiff.com/event/james-marriott/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/09/JM-web-pic.jpg",
+    "description": "James Marriott brings his UK Tour 2027 to Depot on 7 April TICKETS ➡️ Presale — Thu 1 Oct 2026, 09:00 ➡️ Any remaining tickets — Fri 2 Oct 2026, 09:00 SIGN UP FOR PRESALE ACCESS",
+    "shortDescription": "One of the UK's most talked-about young artists is heading to Cardiff. James Marriott brings his UK Tour 2027 to Depot.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/09/JM-web-pic.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/09/JM-web-pic.jpg.webp"
+    ],
+    "eventStartDate": "2027-04-07T19:00:00+01:00",
+    "eventEndDate": "2027-04-07T23:00:00+01:00",
+    "subcategory": "James Marriott",
     "primaryCategory": "Music"
   },
   {
@@ -15049,6 +15055,193 @@
     "eventEndDate": "2027-07-21T22:30:00+01:00",
     "subcategory": "Crowded House at Cardiff Castle",
     "primaryCategory": "Theatre"
+  },
+  {
+    "title": "Duke Dumont at Cardiff Castle",
+    "date": "Friday, 30 July 2027",
+    "url": "https://depotcardiff.com/event/duke-dumont-at-cardiff-castle/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/11/DUKE_DUMONT_2025_MAY_21-382-Edit-1-1-1024x576.jpg",
+    "description": "When Duke Dumont played Shangri-La in DEPOT, it was our quickest ever sell-out, and thousands of you missed out on tickets. Next summer he&#8217;s coming back to Wales for a huge headline show at Cardiff Castle. Since then, the British DJ and producer has racked up more than four billion streams and multiple UK Number 1 singles, without ever losing touch with his club roots. His latest album, Union, was made with live performance at its core, with tracks like The Chant capturing the energy of a Duke Dumont show. He headlined Coachella in 2022, and his long-running For Club Play Only series is still a favourite with dance music fans. Expect a night of house music, big anthems and tracks from Union under the castle walls. 🔞 This event is 18+ Tickets Pre-sale: 10am, Thursday 3 December General sale: 10am, Friday 4 December",
+    "shortDescription": "The British DJ and producer returns to Wales after a record sell-out at DEPOT. Cardiff Castle, 30 July 2027. This event is 18+",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/11/DUKE_DUMONT_2025_MAY_21-382-Edit-1-1-1024x576.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/11/DUKE_DUMONT_2025_MAY_21-382-Edit-1-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-07-30T17:00:00+01:00",
+    "eventEndDate": "2027-07-30T22:30:00+01:00",
+    "subcategory": "Duke Dumont at Cardiff Castle",
+    "primaryCategory": "Theatre"
+  },
+  {
+    "title": "Public Service Broadcasting at Cardiff Castle",
+    "date": "Saturday, 31 July 2027",
+    "url": "https://depotcardiff.com/event/public-service-broadcasting-at-cardiff-castle/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/11/PUBLIC-SERVICE-BROADCASTING-credit-Alex-Lake-1.jpg",
+    "description": "Public Service Broadcasting are bringing Every Valley home. To mark ten years since the album&#8217;s release, the band will play it in full at Cardiff Castle on Saturday 31 July 2027, in a world exclusive show. Recorded in the former mining and steelworks town of Ebbw Vale, Every Valley tells the story of the rise and decline of the Welsh coal industry. It became the band&#8217;s first UK Top 5 album, and it remains the record most closely tied to Wales in their catalogue. &#8220;We&#8217;ve been lucky to play some memorable gigs in amazing places before, and this will be right up there with them,&#8221; said J. Willgoose, Esq. &#8220;This record means a lot to us, and we know it means a lot to our fans, too. We hope to put on a really special show and to make it one to remember.&#8221; Since 2009 the band have turned archive film, sampled voices and live instrumentation into some of the most inventive records and shows in the UK. Inform-Educate-Entertain took on Everest and wartime Britain, The Race for Space went into orbit, and 2024&#8217;s The Last Flight followed Amelia Earhart&#8217;s final voyage. This September they played their biggest headline show yet, a sold-out night at London&#8217;s Alexandra Palace. This is the only place in the world Every Valley will be played in full for its anniversary. Expect fans from across Wales and well beyond. 🎟️ TICKETS Presale: 10am Thursday 19 November General sale: 10am Friday 20 November",
+    "shortDescription": "Ten years of Every Valley, the album that told the story of Welsh coal, played in full at a world exclusive show.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/11/PUBLIC-SERVICE-BROADCASTING-credit-Alex-Lake-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/11/PUBLIC-SERVICE-BROADCASTING-credit-Alex-Lake-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-07-31T17:00:00+01:00",
+    "eventEndDate": "2027-07-31T22:30:00+01:00",
+    "subcategory": "Public Service Broadcasting at Cardiff Castle",
+    "primaryCategory": "Theatre"
+  },
+  {
+    "title": "Kingfishr at Cardiff Castle",
+    "date": "Friday, 6 August 2027",
+    "url": "https://depotcardiff.com/event/kingfishr-at-cardiff-castle/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/11/kingfishr-1920x1080-1.jpg",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "description": "Kingfishr return to Cardiff next summer, headlining DEPOT Live at Cardiff Castle on Friday 6 August 2027 as part of their Weight of the Feather tour. It&#8217;s a big step up from their sold-out show at DEPOT earlier this year. Fronted by Eddie Keogh, alongside close friends Eoghan &#8220;McGoo&#8221; McGrath and Eoin &#8220;Fitz&#8221; Fitzgibbon, the Limerick trio blend emotionally charged songwriting with a rousing, joyous folk sound that feels as intimate as it is euphoric. Their 2025 debut Halcyon went straight to number one in Ireland and into the UK Top 10, driven largely by word of mouth and the runaway success of Killeagh. The track has been certified more than 22 times platinum in Ireland, spent a combined 17 weeks at number one, and was called &#8220;a modern addition to the Irish folk canon&#8221; by The Guardian. Built on relentless touring, their rise has taken them from sold-out venues and park stages across Ireland to Australia, the US and a fully sold-out 16-date European headline tour this winter. Second album Weight of the Feather lands in April, written during a period of huge change for the band and exploring the pressures of success and the friendships at its heart. 🎟️ TICKETS Presale: Thursday 19 November 2026, 10am General sale: Friday 20 November 2026, 10am",
+    "shortDescription": "The Limerick trio behind Irish No.1 album Halcyon and 22x platinum hit Killeagh bring their rousing, euphoric live show to the castle.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/11/kingfishr-1920x1080-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/11/kingfishr-1920x1080-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-08-06T17:00:00+01:00",
+    "eventEndDate": "2027-08-06T22:30:00+01:00",
+    "subcategory": "SOLD OUT: Kingfishr at Cardiff Castle",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "Franky Rizardo at Cardiff Castle",
+    "date": "Saturday, 7 August 2027",
+    "url": "https://depotcardiff.com/event/franky-rizardo-at-cardiff-castle/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/10/FRANKYRIZARDO_2026_18-1.jpg",
+    "description": "Franky Rizardo brings his high-energy house sound to DEPOT Live at Cardiff Castle on Saturday 7 August 2027, turning one of Wales’ most iconic landmarks into a huge open-air dancefloor. Franky is the Netherlands’ most internationally booked DJ, and his sets blend groove, energy and emotion. As a core member of the Music On family, he plays some of the world’s biggest stages, with regular appearances at Pacha Ibiza, Space Miami and Reframe Studios in Los Angeles. In 2026 he sold out Amsterdam’s Ziggo Dome with his new concept, More To Life, bringing 15,000 people together at one of the most prestigious venues in the Netherlands. He also founded FLOW, the event brand he launched in 2015. It has since grown into a global movement built on music, connection and community. FLOW has run events from New York and Miami to Ibiza, South America and across Europe, and now has a residency at Pacha Ibiza. In the studio, his productions have racked up millions of streams worldwide, and his label LTF Records ranks among Beatport’s top 10 best-selling house labels. 🔞 Strictly 18+ only =",
+    "shortDescription": "Dutch house heavyweight and FLOW founder brings his high-energy open-air show to the Welsh capital. Strictly 18+.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/10/FRANKYRIZARDO_2026_18-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/10/FRANKYRIZARDO_2026_18-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-08-07T14:00:00+01:00",
+    "eventEndDate": "2027-08-07T23:00:00+01:00",
+    "subcategory": "Franky Rizardo at Cardiff Castle",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "SImply Red at Singleton Park",
+    "date": "Friday, 20 August 2027",
+    "url": "https://depotcardiff.com/event/simply-red-at-singleton-park/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/09/Simply-Red-16x9-1.jpg",
+    "description": "Simply Red are back on the road. After a year away from the spotlight, Mick Hucknall and the band return in 2027 with Summer Funk &#8217;27 — a UK and European headline tour built as a proper summer spectacle, calling at some of the continent&#8217;s most extraordinary settings. The Welsh leg lands at Swansea&#8217;s Singleton Park on Friday 20 August. This is a tour made for long, sun-soaked evenings. Across the summer it winds through historic wonders and breathtaking natural backdrops — the ancient Anfiteatro agli Scavi in Pompeii, the Roman arena at Pula, the open-air greenery of Germany&#8217;s Sauerland Park — alongside landmark UK dates including a first-ever show at London&#8217;s Gunnersbury Park and Halifax&#8217;s magnificent Piece Hall. Singleton Park takes its place among some of the most beautiful stages in Europe. At the heart of it is Hucknall&#8217;s timeless blue-eyed soul voice — still soaring, as the Mail on Sunday put it — leading a band on formidable form: Ian Kirkham (sax), Kenji Suzuki (guitar), Kevin Robinson (trumpet), Roman Roth (drums), Gary Sanctuary (keys) and Orefo Orakwue (bass). Expect a high-energy, celebratory set — &#8220;raucous,&#8221; in the words of The Times — stacked with the hits: the rush of Fairground, the funk of Something Got Me Started, the soul of Money&#8217;s Too Tight (To Mention), drawn from a catalogue spanning more than four decades. &#8220;You can expect a set full of Simply Red upbeat hits to get you on your feet having fun in the sun with friends and family,&#8221; says Mick Hucknall. Summer Funk &#8217;27 is the band&#8217;s first tour since their sold-out 2025 40th anniversary run — nearly 50 shows across the UK, Europe and Latin America that sparked a full critical reappraisal. And the numbers speak for themselves: five number one albums, a number one single, nine further UK Top 10 hits, three BRIT Awards, two Ivor Novellos and a MOBO for Outstanding Achievement, with 1991&#8217;s Stars the best-selling album in Britain and Europe two years running. For the Swansea show, Simply Red are joined by two more of British music&#8217;s most distinctive voices: Lisa Stansfield and Heather Small. One of the great live bands of the last forty years, on one of the summer&#8217;s most spectacular tours — and Swansea is on the map. 🎟 Tickets Presale opens Wednesday 23 September, 10AM General sale from Thursday 24 September, 10AM",
+    "shortDescription": "Simply Red live at Singleton Park, Swansea — Fri 20 Aug 2027. Summer Funk '27 tour with special guests Lisa Stansfield & Heather Small.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/09/Simply-Red-16x9-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/09/Simply-Red-16x9-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-08-20T17:00:00+01:00",
+    "eventEndDate": "2027-08-20T22:30:00+01:00",
+    "subcategory": "SImply Red at Singleton Park",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "Hannah Laing at Singleton Park",
+    "date": "Saturday, 21 August 2027",
+    "url": "https://depotcardiff.com/event/hannah-laing-at-singleton-park/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/11/SUL01125-Edit-1.jpg",
+    "description": "Shangri-La presents Hannah Laing · Saturday 21 August 2027 · Singleton Park, Swansea Hannah Laing brings her high-energy doof sound to Swansea this summer, headlining a huge outdoor show at Singleton Park on Saturday 21 August 2027 as part of the first-ever Singleton Live series. The Scottish DJ, producer and doof label founder is one of the most in-demand names in dance music right now. Her sets blend thunderous techno, trance and hard dance with euphoric melodies, massive hooks and vocal riffs you&#8217;ll recognise instantly, and they&#8217;re built for a big outdoor crowd. Her breakout single Good Love went Top 10 in the UK and has passed 137 million streams. Her music has now racked up more than 500 million streams in total, and she reaches over two million monthly listeners on Spotify. She sold more than 150,000 tickets to her own headline shows across 2024 and 2025. Hannah started out as a resident DJ in Scotland while working as a dental nurse. Since then she&#8217;s played Creamfields, The Warehouse Project, fabric, CRSSD, Hideout and Beyond The Valley, as well as Amnesia and Hï Ibiza, where she became the first female artist to land a residency. In 2024 she launched doof, a record label, event series and community. Its releases have hit number one on Beatport several times, and its events have sold out venues across the UK. TICKETS Presale: Wednesday 25 November, 10am. General sale: Thursday 26 November, 10am.",
+    "shortDescription": "Hannah Laing headlines Singleton Live on Saturday 21 August 2027, bringing her high-energy doof blend of techno, trance and hard dance.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/11/SUL01125-Edit-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/11/SUL01125-Edit-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-08-21T14:00:00+01:00",
+    "eventEndDate": "2027-08-21T23:00:00+01:00",
+    "subcategory": "Hannah Laing at Singleton Park",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "Craig Charles Funk & Soul House Party",
+    "date": "Saturday, 4 September 2027",
+    "url": "https://depotcardiff.com/event/craig-charles-funk-soul-house-party/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/10/Craig-Charles-Cover.jpg",
+    "description": "Step into Craig&#8217;s living room and immerse yourself in the ultimate Funk &#038; Soul House Party experience. Renowned DJ Craig Charles invites fans to join him as he delves into his extensive record collection, spinning straight-up groove bangers, exclusive funk and soul cuts, and much more. With over 30 years in the music industry, Craig Charles has cemented his status as one of the most exciting DJs around. From the iconic stages of Glastonbury to the airwaves of BBC Radio 6 Music, Craig has captivated audiences with his infectious energy and unbeatable music taste. Now, fans have the opportunity to be part of the action as Craig brings his unparalleled talent to the intimate setting of his own living room. Whether you&#8217;re a die-hard fan or simply looking for a night of unforgettable music, Craig&#8217;s Funk &#038; Soul House Party promises to deliver an experience like no other. So, turn up the volume, hit the dancefloor, and get ready for a night that will leave you grooving until the early hours. 🎟 Tickets Presale opens Wednesday 14 October, 11AM General sale from Thursday 15 October, 11AM SIGN-UP FOR PRESALE ACCESS",
+    "shortDescription": "Craig Charles delves into his extensive record collection, spinning straight-up groove bangers, exclusive funk and soul cuts, plus more.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/10/Craig-Charles-Cover.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/10/Craig-Charles-Cover.jpg.webp"
+    ],
+    "eventStartDate": "2027-09-04T07:00:00+01:00",
+    "eventEndDate": "2027-09-04T23:59:00+01:00",
+    "subcategory": "Craig Charles Funk &#038; Soul House Party",
+    "primaryCategory": "Music",
+    "genre": "Soul",
+    "musicGenres": [
+      "Soul"
+    ]
+  },
+  {
+    "title": "The Dualers",
+    "date": "Saturday, 25 September 2027",
+    "url": "https://depotcardiff.com/event/the-dualers/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/08/Dualers-Promo-Pic-2026-1-1.jpg",
+    "description": "The Dualers – Britain’s finest Ska &#038; Reggae band – are bringing their legendary live show to Depot, for one unforgettable night. The 9-piece South-East London outfit first broke through with their chart hit Kiss on the Lips, and have since sold out arenas and theatres across the UK, Europe and Asia, including record-breaking runs at London’s O2 Indigo and headline shows at Wembley Arena and Manchester Apollo. Now, with new music from their hotly anticipated album Beach Life, The Dualers are back on tour – ready to deliver their unique blend of Jamaican Rhythm &#038; Blues, Ska and Reggae to the Tiger Yard stage. Expect an electric atmosphere, unstoppable dancing, and all the feel-good energy that has made The Dualers a must-see live act.",
+    "shortDescription": "The Dualers – Britain’s finest Ska & Reggae band – are bringing their legendary live show to Depot, for one unforgettable night.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/08/Dualers-Promo-Pic-2026-1-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/08/Dualers-Promo-Pic-2026-1-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-09-25T17:00:00+01:00",
+    "eventEndDate": "2027-09-25T21:00:00+01:00",
+    "subcategory": "The Dualers",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "History Of Jungle",
+    "date": "Saturday, 6 November 2027",
+    "url": "https://depotcardiff.com/event/history-of-jungle/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/09/cardiff-2027-sign-up-event-cover-1.jpg",
+    "description": "After a sold out debut, History of Jungle returns to DEPOT on Saturday 6 November 2027. The first one went clean out. DEPOT filled, rewinds all night, and a city that proved it still knows every break. So we are coming back bigger. Same building, more of everything. Strictly jungle from the years the sound was built, played properly, on a system rigged to carry it. Line up announced soon. Sign up now at www.cardiffforever.co.uk and you get the line up before it goes public, plus first access when pre-sale tickets go on sale on Thursday 1 October at 9am.",
+    "shortDescription": "History of Jungle returns to DEPOT, Cardiff, Saturday 6 November 2027, after a sold out debut. Lineup TBA.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/09/cardiff-2027-sign-up-event-cover-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/09/cardiff-2027-sign-up-event-cover-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-11-06T14:00:00+00:00",
+    "eventEndDate": "2027-11-06T23:00:00+00:00",
+    "subcategory": "History Of Jungle",
+    "primaryCategory": "Music"
+  },
+  {
+    "title": "James B Partridge: The Big Christmas Assembly 2027",
+    "date": "Monday, 6 December 2027",
+    "url": "https://depotcardiff.com/event/james-b-partridge-the-big-christmas-assembly-2027/",
+    "venue": "Depot Cardiff",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "imageUrl": "https://depotcardiff.com/wp-content/uploads/2026/12/JBP-Generic-Christmas-2027-1920x1080-1.jpg",
+    "description": "Join James B Partridge for The Big Christmas Assembly 2027 &#8211; the nostalgic, feel-good festive singalong that brings your childhood Christmases flooding back. Packed with more festive classics, throwback mashups, and laugh-out-loud stories than you can throw a glitter-glue halo at. What began as playful performances for his pupils has grown into a nationwide phenomenon &#8211; from TikTok fame to closing the field at Glastonbury Festival. With recent appearances on Virgin Radio, BBC Radio 2, The One Show and Songs of Praise, James has never been more in demand &#8211; and with the majority of his 2026 Christmas tour selling out well in advance, early booking is strongly advised. Whether you&#8217;re organising the work Christmas party, planning that festive night out with friends, or simply treating yourself to the perfect pre-Christmas warm-up &#8211; this is guaranteed to get you, and everyone around you, well and truly in the spirit. Mulled wine in hand, the whole room singing Calypso Carol like it&#8217;s the last day of term &#8211; the kind of communal magic that lingers all the way to Boxing Day. James says: &#8220;I&#8217;ve always loved how the songs we sang as children at Christmas brought so much joy. This show is a celebration of those moments &#8211; from assembly halls to nativity plays &#8211; and I can&#8217;t wait to see audiences relive them together.&#8221; TICKETS 🎟️ PRE-SALE &#8211; Wednesday 16th December, 10am 🎟️ GENERAL SALE &#8211; Friday 18th December, 10am SIGN-UP FOR PRESALE ACCESS",
+    "shortDescription": "The Big Christmas Assembly - the nostalgic, feel-good festive singalong that brings your childhood Christmases flooding back.",
+    "imageUrls": [
+      "https://depotcardiff.com/wp-content/uploads/2026/12/JBP-Generic-Christmas-2027-1920x1080-1.jpg",
+      "https://depotcardiff.com/wp-content/uploads/2026/12/JBP-Generic-Christmas-2027-1920x1080-1.jpg.webp"
+    ],
+    "eventStartDate": "2027-12-06T19:00:00+00:00",
+    "eventEndDate": "2027-12-06T23:00:00+00:00",
+    "subcategory": "James B Partridge: The Big Christmas Assembly 2027",
+    "primaryCategory": "Sports"
   },
   {
     "title": "Alestorm",
@@ -17587,9 +17780,34 @@
     "genre": "Christmas"
   },
   {
+    "title": "Andy Zaltzman: 2026 – The Certifiable History",
+    "date": "Friday, 29 January 2027",
+    "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
+    "category": "Comedy",
+    "url": "https://www.shermantheatre.co.uk/event/andy-zaltzman-2026-the-certifiable-history/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-10-24T14:44:01.175Z",
+    "details": "29 Jan 2027",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "popularityScore": 80,
+    "popularityLabel": "Very high demand",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg"
+    ],
+    "subcategory": "Andy Zaltzman: 2026 &#8211; The Certifiable History",
+    "ticketPriceFrom": 25,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£25",
+    "primaryCategory": "Comedy",
+    "genre": "Comedy"
+  },
+  {
     "title": "Monument",
     "date": "Friday, 29 January 2027 – Saturday, 13 February 2027",
-    "description": "With the eyes of the world watching, the residents of Llanycoed gather in their Village Hall. An important decision needs to be made: should a memorial be built - a memorial that could define this village forever?",
+    "description": "29 Jan - 13 Feb 2027",
     "category": "Made at Sherman",
     "url": "https://www.shermantheatre.co.uk/event/monument/",
     "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/MONUMENT_DSC0471-2-1272x954.jpg",
@@ -17605,26 +17823,6 @@
     "ticketPriceLabel": "£20",
     "primaryCategory": "Other",
     "genre": "Made at Sherman"
-  },
-  {
-    "title": "Andy Zaltzman: 2026 – The Certifiable History",
-    "date": "Friday, 29 January 2027",
-    "description": "Following his sell-out The Zaltgeist tour show, Andy will assess the state of our world-renowned planet at the conclusion of another furiously odd year, in his unique comedic style.",
-    "category": "Comedy",
-    "url": "https://www.shermantheatre.co.uk/event/andy-zaltzman-2026-the-certifiable-history/",
-    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg",
-    "venue": "Sherman Theatre",
-    "scrapedAt": "2026-10-24T14:44:01.175Z",
-    "details": "29 Jan 2027",
-    "imageUrls": [
-      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/AZ_2426_1365-1272x954.jpg"
-    ],
-    "subcategory": "Andy Zaltzman: 2026 &#8211; The Certifiable History",
-    "ticketPriceFrom": 25,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£25",
-    "primaryCategory": "Comedy",
-    "genre": "Comedy"
   },
   {
     "title": "Jack Skipper: Nothing Heavy",
@@ -17705,6 +17903,66 @@
     "ticketPriceLabel": "£19.50",
     "primaryCategory": "Theatre",
     "genre": "Drama"
+  },
+  {
+    "title": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "date": "Wednesday, 10 March 2027",
+    "description": "A funny, heart-warming, brand new show from Shôn Dale-Jones about the pursuit of optimism that will leave you a little more determined to feel hopeful - a joyous mix of theatre, storytelling, and stand-up comedy from this BBC award-winning writer.",
+    "category": "Theatre",
+    "url": "https://www.shermantheatre.co.uk/event/shon-dale-jones-the-office-of-eternal-optimism/",
+    "imageUrl": "",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "9 & 10 Mar 2027",
+    "subcategory": "Shôn Dale Jones: The Office of Eternal Optimism",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£20",
+    "primaryCategory": "Theatre",
+    "genre": "Theatre"
+  },
+  {
+    "title": "Macbeth",
+    "date": "Friday, 12 March 2027 – Saturday, 27 March 2027",
+    "description": "Ambition knows no limits in a digital world designed to reward outrage and spectacle. Francesca Goodridge brings Shakespeare's tale of power, manipulation, and self-mythology crashing into today's manosphere.",
+    "category": "Made at Sherman",
+    "url": "https://www.shermantheatre.co.uk/event/macbeth/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/ShermanTheatre_Macbeth2027_Landscape_ART.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "12-27 Mar 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/ShermanTheatre_Macbeth2027_Landscape_ART.jpg"
+    ],
+    "subcategory": "Macbeth",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 36,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£36",
+    "primaryCategory": "Other",
+    "genre": "Made at Sherman"
+  },
+  {
+    "title": "The Mab",
+    "date": "Wednesday, 7 April 2027 – Friday, 9 April 2027",
+    "description": "Journey through the magical stories of the Mabinogi with live music, puppetry and illusion in a new action-packed stage production.",
+    "category": "Family",
+    "url": "https://www.shermantheatre.co.uk/event/y-mab/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/MAB-1080x566-LANDSCAPE-FACEBOOK-IMAGE.png",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "7-9 Apr 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/10/MAB-1080x566-LANDSCAPE-FACEBOOK-IMAGE.png"
+    ],
+    "subcategory": "The Mab",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 20,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£20",
+    "primaryCategory": "Family",
+    "genre": "Family"
   },
   {
     "title": "Katie Norris: Mother Succubus",
@@ -17900,6 +18158,108 @@
     "genre": "Opera"
   },
   {
+    "title": "Horrible Histories: Horrible Henrys",
+    "date": "Tuesday, 27 July 2027 – Wednesday, 28 July 2027",
+    "description": "We all know King Henry the Eighth – but wait till you meet the seven horrid Henrys that came before him!",
+    "category": "Family",
+    "url": "https://www.shermantheatre.co.uk/event/horrible-histories-horrible-henrys/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Henrys-2560x1080px-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "27-28 Jul 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Henrys-2560x1080px-1272x954.jpg"
+    ],
+    "subcategory": "Horrible Histories: Horrible Henrys",
+    "ticketPriceFrom": 18.5,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£18.50",
+    "primaryCategory": "Family",
+    "genre": "Family"
+  },
+  {
+    "title": "Gwenllïan",
+    "date": "Monday, 20 September 2027 – Friday, 24 September 2027",
+    "description": "Gwenllïan lives a quiet life as a nun, knowing nothing of the world beyond the priory walls or of her true identity as the heir to the Welsh crown. But every night, she is plagued by hellish nightmares and haunted by voices speaking a strange and unfamiliar tongue – voices she believes belong to the devil himself…",
+    "category": "Drama",
+    "url": "https://www.shermantheatre.co.uk/event/gwenllian/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "20-24 Sept 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/11/ThC-KK349-Gwenllian-1280x562-1-1272x562.jpg"
+    ],
+    "subcategory": "Gwenllïan",
+    "ticketPriceFrom": 16,
+    "ticketPriceTo": 30,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£16–£30",
+    "primaryCategory": "Theatre",
+    "genre": "Drama"
+  },
+  {
+    "title": "The Three Billy Goats Gruff",
+    "date": "Monday, 22 November 2027 – Friday, 31 December 2027",
+    "description": "Hanna Jarman’s new telling of the much-loved tale of The Three Billy Goats Gruff is a celebration of kindness, togetherness and looking out for one another.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/billy-goats-gruff/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "22 Nov - 31 Dec 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "The Three Billy Goats Gruff",
+    "ticketPriceFrom": 12,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£12",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
+    "title": "Y Tri Bwch Gafr",
+    "date": "Tuesday, 26 January 2027 – Saturday, 2 January 2027",
+    "description": "Hanna Jarman’s new telling of the much-loved tale of The Three Billy Goats Gruff is a celebration of kindness, togetherness and looking out for one another.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/y-tri-bwch-gafr-in-welsh/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "23 Nov 2026 - 2 Jan 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "Y Tri Bwch Gafr",
+    "ticketPriceFrom": 12,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£12",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
+    "title": "Treasure Island",
+    "date": "Friday, 26 November 2027 – Friday, 31 December 2027",
+    "description": "Set sail on the adventure of a lifetime as you join Ianto on his swashbuckling voyage of discovery. Batten down the hatches for an adventure crammed with double-crossing pirates, parrots, sword fights, mermaids, rum and a dash of danger.",
+    "category": "Christmas",
+    "url": "https://www.shermantheatre.co.uk/event/treasure-islandish/",
+    "imageUrl": "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg",
+    "venue": "Sherman Theatre",
+    "scrapedAt": "2026-12-22T11:54:01.066Z",
+    "details": "26 Nov - 31 Dec 2027",
+    "imageUrls": [
+      "https://www.shermantheatre.co.uk/wp-content/uploads/2026/12/Sherman-Christmas-27_background-image-003-1272x954.jpg"
+    ],
+    "subcategory": "Treasure Island",
+    "ticketPriceFrom": 18,
+    "ticketPriceTo": 38,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£18–£38",
+    "primaryCategory": "Other",
+    "genre": "Christmas"
+  },
+  {
     "title": "LIAM C",
     "date": "Sunday, 29 November 2026 – Tuesday, 29 December 2026",
     "description": "After a sell out tour in spring Liam C & The Boys are back by popular demand for their final shows of 2026.",
@@ -18028,9 +18388,9 @@
       "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg?auto=format&crop=faces&w=630&h=315",
       "https://ents24.imgix.net/image/000/014/386/c37b5e5e17caac18c56c29641a99924d4c108502.jpg"
     ],
-    "ticketPriceFrom": 54,
+    "ticketPriceFrom": 50.5,
     "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£54.00",
+    "ticketPriceLabel": "£50.50",
     "primaryCategory": "Other"
   },
   {
@@ -18444,7 +18804,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, December 22 2026",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1894297702005423",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1894297702005423-fcfa61b2.webp?v=1797795637146"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1894297702005423-fcfa61b2.webp?v=1797923142532"
     ],
     "primaryCategory": "Other"
   },
@@ -18460,7 +18820,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 5 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1797795637160"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1797923142533"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18476,7 +18836,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff and Laura Kendrick on Friday, January 8 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2035812167094338",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1797795637160"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1797923142534"
     ],
     "primaryCategory": "Musical Theatre"
   },
@@ -18492,7 +18852,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, January 9 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1797623273163"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1797923142533"
     ],
     "primaryCategory": "Other"
   },
@@ -18508,7 +18868,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 10 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1797795637161"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1797923142535"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18527,7 +18887,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 12 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1797795637161"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1797923142536"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18559,7 +18919,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 17 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1797795637161"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1797923142536"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18578,7 +18938,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 19 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1797795637162"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1797923142537"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18594,7 +18954,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 22 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1797795637162"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1797923142538"
     ],
     "primaryCategory": "Other"
   },
@@ -18610,7 +18970,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 24 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1797795637163"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1797923142538"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18629,7 +18989,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 26 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1797795637164"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1797923142539"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18645,7 +19005,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 31 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1797795637163"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1797923142539"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",

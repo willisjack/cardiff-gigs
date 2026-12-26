@@ -279,22 +279,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 25.24,
-    "ticketPriceTo": 25.24,
+    "ticketPriceTo": 43.89,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£25.24"
+    "ticketPriceLabel": "£25.24–£43.89"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -1682,13 +1682,13 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 24,
+      "avgOccupancyPct": 28,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 7,
       "tierCounts": {
-        "GOOD AVAILABILITY": 5,
-        "MODERATE AVAILABILITY": 2
+        "GOOD AVAILABILITY": 4,
+        "MODERATE AVAILABILITY": 3
       }
     },
     "performances": [
@@ -1700,9 +1700,9 @@
       },
       {
         "date": "Wed 20 Jan 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Thu 21 Jan 2027, 2:30pm",
@@ -1929,21 +1929,21 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 24,
+      "avgOccupancyPct": 19,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 7,
       "tierCounts": {
-        "MODERATE AVAILABILITY": 2,
-        "GOOD AVAILABILITY": 5
+        "GOOD AVAILABILITY": 6,
+        "MODERATE AVAILABILITY": 1
       }
     },
     "performances": [
       {
         "date": "Tue 2 Feb 2027, 7:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "GOOD AVAILABILITY",
+        "availabilityRange": "0-30%",
+        "availabilityEstimate": 15
       },
       {
         "date": "Wed 3 Feb 2027, 7:30pm",
@@ -6542,8 +6542,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 81,
-      "totalAvailable": 607,
-      "totalOccupied": 4803,
+      "totalAvailable": 596,
+      "totalOccupied": 4814,
       "performancesWithData": 5
     },
     "popularityScore": 47,
@@ -6663,8 +6663,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 81,
-      "totalAvailable": 194,
-      "totalOccupied": 842,
+      "totalAvailable": 192,
+      "totalOccupied": 844,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -6787,13 +6787,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 85,
+    "availabilityEstimate": 86,
     "seatingAggregate": {
-      "avgOccupancyPct": 85,
-      "maxOccupancyPct": 85,
-      "minOccupancyPct": 85,
-      "totalAvailable": 152,
-      "totalOccupied": 885,
+      "avgOccupancyPct": 86,
+      "maxOccupancyPct": 86,
+      "minOccupancyPct": 86,
+      "totalAvailable": 150,
+      "totalOccupied": 887,
       "performancesWithData": 1
     },
     "popularityScore": 58,
@@ -7117,13 +7117,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 82,
+    "availabilityEstimate": 83,
     "seatingAggregate": {
-      "avgOccupancyPct": 82,
-      "maxOccupancyPct": 82,
-      "minOccupancyPct": 82,
-      "totalAvailable": 181,
-      "totalOccupied": 853,
+      "avgOccupancyPct": 83,
+      "maxOccupancyPct": 83,
+      "minOccupancyPct": 83,
+      "totalAvailable": 177,
+      "totalOccupied": 857,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -7250,8 +7250,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 84,
-      "totalOccupied": 952,
+      "totalAvailable": 82,
+      "totalOccupied": 954,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -7373,8 +7373,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 71,
-      "totalAvailable": 1112,
-      "totalOccupied": 3216,
+      "totalAvailable": 1109,
+      "totalOccupied": 3219,
       "performancesWithData": 4
     },
     "popularityScore": 57,
@@ -7776,16 +7776,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 84,
+    "availabilityEstimate": 85,
     "seatingAggregate": {
-      "avgOccupancyPct": 84,
-      "maxOccupancyPct": 86,
+      "avgOccupancyPct": 85,
+      "maxOccupancyPct": 87,
       "minOccupancyPct": 82,
-      "totalAvailable": 326,
-      "totalOccupied": 1742,
+      "totalAvailable": 322,
+      "totalOccupied": 1746,
       "performancesWithData": 2
     },
-    "popularityScore": 45,
+    "popularityScore": 46,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to CBeebies House Party Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "You’re all invited to the CBeebies House Party LIVE! A family fun-packed stage show with sensational songs, stupendous surprises and mega moments. Join the superstars of CBeebies as they throw an epic party just for you! Get ready to rave… with dancing, singing, streamers, giant jellies, balloons and bubbles galore…. and of course, a CBeebies Bedtime Story. But…It’s not time for bedtime! It’s time to…party! Rave legends, Utah Saints’ remix of the iconic CBeebies’ Goodnight Song sends audiences home chanting ’It’s not time for bedtime!’ This must-see family show is produced by the team behind CBeebies House and CBeebies Bedtime Stories, and directed by CBeebies superstar, Justin Fletcher. It celebrates inclusivity and togetherness, with every single performance featuring a fabulous BSL interpreter to ensure everyone can join the fun. CBeebies House Party LIVE is the ultimate family celebration – a non-stop, glittering party that leaves family audiences ecstatic. If you’re ready to party, this is the show for you!",
@@ -8099,8 +8099,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 67,
-      "totalAvailable": 1414,
-      "totalOccupied": 3996,
+      "totalAvailable": 1416,
+      "totalOccupied": 3994,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8379,16 +8379,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 98,
+    "availabilityEstimate": 99,
     "seatingAggregate": {
-      "avgOccupancyPct": 98,
-      "maxOccupancyPct": 98,
-      "minOccupancyPct": 98,
-      "totalAvailable": 17,
-      "totalOccupied": 1017,
+      "avgOccupancyPct": 99,
+      "maxOccupancyPct": 99,
+      "minOccupancyPct": 99,
+      "totalAvailable": 15,
+      "totalOccupied": 1019,
       "performancesWithData": 1
     },
-    "popularityScore": 54,
+    "popularityScore": 55,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Dianne And Vito Back In Business  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "After whirlwind seasons on and off the dance floor, Dianne and Vito are heading back on tour with a spectacular new show - bigger, bolder and more exhilarating than ever. Back in Business explodes with the passion, personality and electric chemistry that have made this dynamic duo audience favourites. A dazzling celebration of dance, music and laughter, the show reunites two of the UK’s most magnetic performers for a night packed with breathtaking choreography, playful comedy and irresistible charm, not to mention the genuine chemistry you only get when best friends share the stage. From fiery Latin to timeless ballroom - and everything in between - every routine bursts with style, storytelling and emotion. Created by Dianne and Vito alongside world-class choreographers and a visionary artistic team, this spectacular production delivers show-stopping moments, sensational creativity and stories that linger long after the final curtain. Heading to Cardiff in spring, Back in Business promises glamour, rhythm and pure joy in one unforgettable evening. Book your tickets now and experience Dianne and Vito back where they belong - centre stage!",
@@ -8795,8 +8795,8 @@
       "avgOccupancyPct": 54,
       "maxOccupancyPct": 54,
       "minOccupancyPct": 54,
-      "totalAvailable": 466,
-      "totalOccupied": 554,
+      "totalAvailable": 465,
+      "totalOccupied": 555,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -8877,8 +8877,8 @@
       "avgOccupancyPct": 32,
       "maxOccupancyPct": 32,
       "minOccupancyPct": 32,
-      "totalAvailable": 707,
-      "totalOccupied": 330,
+      "totalAvailable": 708,
+      "totalOccupied": 329,
       "performancesWithData": 1
     },
     "popularityScore": 18,
@@ -9126,8 +9126,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 64,
-      "totalAvailable": 1586,
-      "totalOccupied": 3824,
+      "totalAvailable": 1584,
+      "totalOccupied": 3826,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -9288,17 +9288,17 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 95,
+    "availabilityEstimate": 96,
     "seatingAggregate": {
-      "avgOccupancyPct": 95,
-      "maxOccupancyPct": 95,
-      "minOccupancyPct": 95,
-      "totalAvailable": 48,
-      "totalOccupied": 986,
+      "avgOccupancyPct": 96,
+      "maxOccupancyPct": 96,
+      "minOccupancyPct": 96,
+      "totalAvailable": 46,
+      "totalOccupied": 988,
       "performancesWithData": 1
     },
-    "popularityScore": 74,
-    "popularityLabel": "High demand",
+    "popularityScore": 75,
+    "popularityLabel": "Very high demand",
     "description": "Book your tickets to David The Medium: The Way Back Home Tour at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Following the incredible success of his sold-out 2025 tour, David the Medium returns to the UK & Ireland for another unforgettable evening of live mediumship. As a Psychic Medium, David connects with those who have departed the physical world and crossed over into the Afterlife. Through his ability to see, hear and feel their presence, David takes to the stage and allows the messages that come through to guide the evening, bringing messages of love, support, guidance, peace, clarity and validation to members of the audience. Whether you experienced David’s sold-out tour in 2025 or are discovering his work for the first time, this is a special opportunity to witness his mediumship live and experience the connection, emotion and moments of validation that unfold on stage. David the Medium is back! Come and experience an evening of connection, love and messages from the Other Side. VIP tickets include premium front-row seating, plus an exclusive post-show Meet & Greet with David, complete with a photo opportunity. For entertainment purposes only. Purchasing a ticket does not guarantee a personal reading. The show will be filmed. By purchasing a ticket and attending, you acknowledge and agree that you may be filmed or photographed and that footage, including any reading or interaction you have with David, may be edited and published online, including on YouTube and other platforms.",
     "ticketPriceTo": 46.5,
@@ -9611,8 +9611,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 61,
-      "totalAvailable": 1115,
-      "totalOccupied": 2131,
+      "totalAvailable": 1114,
+      "totalOccupied": 2132,
       "performancesWithData": 3
     },
     "popularityScore": 57,
@@ -9696,8 +9696,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 80,
-      "totalAvailable": 207,
-      "totalOccupied": 827,
+      "totalAvailable": 205,
+      "totalOccupied": 829,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -10036,8 +10036,8 @@
       "avgOccupancyPct": 90,
       "maxOccupancyPct": 90,
       "minOccupancyPct": 90,
-      "totalAvailable": 107,
-      "totalOccupied": 927,
+      "totalAvailable": 108,
+      "totalOccupied": 926,
       "performancesWithData": 1
     },
     "popularityScore": 76,
@@ -10637,8 +10637,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 71,
       "minOccupancyPct": 71,
-      "totalAvailable": 302,
-      "totalOccupied": 732,
+      "totalAvailable": 304,
+      "totalOccupied": 730,
       "performancesWithData": 1
     },
     "popularityScore": 57,
@@ -10719,8 +10719,8 @@
       "avgOccupancyPct": 83,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 83,
-      "totalAvailable": 176,
-      "totalOccupied": 858,
+      "totalAvailable": 174,
+      "totalOccupied": 860,
       "performancesWithData": 1
     },
     "popularityScore": 52,
@@ -10889,8 +10889,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 218,
-      "totalOccupied": 816,
+      "totalAvailable": 216,
+      "totalOccupied": 818,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -11388,8 +11388,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 230,
-      "totalOccupied": 804,
+      "totalAvailable": 226,
+      "totalOccupied": 808,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -11473,8 +11473,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 469,
-      "totalOccupied": 565,
+      "totalAvailable": 467,
+      "totalOccupied": 567,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11643,8 +11643,8 @@
       "avgOccupancyPct": 51,
       "maxOccupancyPct": 51,
       "minOccupancyPct": 51,
-      "totalAvailable": 505,
-      "totalOccupied": 529,
+      "totalAvailable": 503,
+      "totalOccupied": 531,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -11684,8 +11684,8 @@
       "avgOccupancyPct": 50,
       "maxOccupancyPct": 50,
       "minOccupancyPct": 50,
-      "totalAvailable": 518,
-      "totalOccupied": 516,
+      "totalAvailable": 514,
+      "totalOccupied": 520,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -11725,8 +11725,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 53,
-      "totalAvailable": 1846,
-      "totalOccupied": 4646,
+      "totalAvailable": 1847,
+      "totalOccupied": 4645,
       "performancesWithData": 6
     },
     "popularityScore": 57,
@@ -11892,8 +11892,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 82,
-      "totalAvailable": 309,
-      "totalOccupied": 1759,
+      "totalAvailable": 311,
+      "totalOccupied": 1757,
       "performancesWithData": 2
     },
     "popularityScore": 84,

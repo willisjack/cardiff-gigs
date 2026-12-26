@@ -279,22 +279,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 25.24,
-    "ticketPriceTo": 25.24,
+    "ticketPriceTo": 43.89,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£25.24"
+    "ticketPriceLabel": "£25.24–£43.89"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -1320,13 +1320,13 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 39,
+      "avgOccupancyPct": 40,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
       "performancesWithData": 26,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 6,
-        "MODERATE AVAILABILITY": 8,
+        "LIMITED AVAILABILITY": 7,
+        "MODERATE AVAILABILITY": 7,
         "GOOD AVAILABILITY": 12
       }
     },
@@ -1375,9 +1375,9 @@
       },
       {
         "date": "Sat 2 Jan 2027, 2:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "LIMITED AVAILABILITY",
+        "availabilityRange": "61-90%",
+        "availabilityEstimate": 76
       },
       {
         "date": "Sat 2 Jan 2027, 7:30pm",
@@ -1540,14 +1540,20 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 3,
+      "performancesWithData": 4,
       "tierCounts": {
-        "SOLD OUT": 3
+        "SOLD OUT": 4
       }
     },
     "performances": [
       {
         "date": "Mon 28 Dec 2026, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Wed 30 Dec 2026, 8:30pm",
         "availability": "SOLD OUT",
         "availabilityRange": "100%",
         "availabilityEstimate": 100
@@ -1923,21 +1929,21 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 19,
+      "avgOccupancyPct": 24,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 7,
       "tierCounts": {
-        "GOOD AVAILABILITY": 6,
-        "MODERATE AVAILABILITY": 1
+        "MODERATE AVAILABILITY": 2,
+        "GOOD AVAILABILITY": 5
       }
     },
     "performances": [
       {
         "date": "Tue 2 Feb 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Wed 3 Feb 2027, 7:30pm",
@@ -6533,10 +6539,10 @@
     "availabilityEstimate": 86,
     "seatingAggregate": {
       "avgOccupancyPct": 86,
-      "maxOccupancyPct": 95,
+      "maxOccupancyPct": 96,
       "minOccupancyPct": 81,
-      "totalAvailable": 756,
-      "totalOccupied": 4654,
+      "totalAvailable": 742,
+      "totalOccupied": 4668,
       "performancesWithData": 5
     },
     "popularityScore": 47,
@@ -6607,13 +6613,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 56,
+    "availabilityEstimate": 57,
     "seatingAggregate": {
-      "avgOccupancyPct": 56,
-      "maxOccupancyPct": 56,
-      "minOccupancyPct": 56,
-      "totalAvailable": 450,
-      "totalOccupied": 584,
+      "avgOccupancyPct": 57,
+      "maxOccupancyPct": 57,
+      "minOccupancyPct": 57,
+      "totalAvailable": 446,
+      "totalOccupied": 588,
       "performancesWithData": 1
     },
     "popularityScore": 30,
@@ -6656,8 +6662,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 81,
-      "totalAvailable": 196,
-      "totalOccupied": 840,
+      "totalAvailable": 192,
+      "totalOccupied": 844,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -6700,8 +6706,8 @@
       "avgOccupancyPct": 99,
       "maxOccupancyPct": 99,
       "minOccupancyPct": 99,
-      "totalAvailable": 6,
-      "totalOccupied": 1028,
+      "totalAvailable": 8,
+      "totalOccupied": 1026,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -6912,16 +6918,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 64,
+    "availabilityEstimate": 65,
     "seatingAggregate": {
-      "avgOccupancyPct": 64,
-      "maxOccupancyPct": 64,
-      "minOccupancyPct": 64,
-      "totalAvailable": 373,
-      "totalOccupied": 667,
+      "avgOccupancyPct": 65,
+      "maxOccupancyPct": 65,
+      "minOccupancyPct": 65,
+      "totalAvailable": 367,
+      "totalOccupied": 673,
       "performancesWithData": 1
     },
-    "popularityScore": 32,
+    "popularityScore": 33,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Sky Full Of Stars at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready for an electrifying night of music and magic with Sky Full of Stars—the most authentic tribute to Coldplay! This spectacular live experience doesn’t just capture the sound and spirit of one of the world’s biggest bands—it makes you part of the show. With LED wristbands lighting up the crowd, the energy of the music surrounds you like never before! Whether you’re a lifelong Coldplay fan or just looking for an unforgettable night out, Sky Full of Stars delivers dazzling performances, stunning visuals, and an atmosphere that truly brings Coldplay’s greatest hits to life. From the anthemic Viva La Vida to the uplifting A Sky Full of Stars, plus all the songs you love, including Clocks, Yellow, Paradise, and Hymn for the Weekend. So, grab your tickets, bring your friends, and get ready for a night packed with music, energy, and moments you won’t forget.",
@@ -6961,8 +6967,8 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 71,
-      "totalAvailable": 754,
-      "totalOccupied": 2492,
+      "totalAvailable": 746,
+      "totalOccupied": 2500,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -7159,8 +7165,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 220,
-      "totalOccupied": 820,
+      "totalAvailable": 216,
+      "totalOccupied": 824,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -7284,8 +7290,8 @@
       "avgOccupancyPct": 40,
       "maxOccupancyPct": 40,
       "minOccupancyPct": 40,
-      "totalAvailable": 621,
-      "totalOccupied": 413,
+      "totalAvailable": 616,
+      "totalOccupied": 418,
       "performancesWithData": 1
     },
     "popularityScore": 22,
@@ -7370,7 +7376,7 @@
       "totalOccupied": 3211,
       "performancesWithData": 4
     },
-    "popularityScore": 58,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to A Christmas Carol Goes Wrong  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The sell-out West End smash hit production of Christmas Carol Goes Wrong from the multi award-winning MISCHIEF, the team behind The Play That Goes Wrong and the BBC comedy series The Goes Wrong Show, is back on tour. The Cornley Amateur Drama Society return with tidings of chaos and joy, ready to tackle the Charles Dickens’ classic, A Christmas Carol. Battling miscommunication, delays to their set, actors missing in action and a growing feud over who will play the lead, it’s sure to be a disastrous take on the much-loved classic story of Ebenezer Scrooge. Will Cornley finally change their ways, or will their misfortunes wreak havoc yet again. Enjoy MISCHIEF’s festive slice of pure escapism at the worst production in Christmas past, present and yet to come! DON’T BE A SCROOGE, BOOK NOW! Runtime: 2hrs 20 mins including interval Age Guidance: 8+ Content Guidance: The production contains moderately bad language with some sexual references and innuendo. There are depictions of violence for comedic effect. The show includes a moment in act 2 with audience interaction.",
@@ -7599,17 +7605,17 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 89,
+    "availabilityEstimate": 88,
     "seatingAggregate": {
-      "avgOccupancyPct": 89,
-      "maxOccupancyPct": 89,
-      "minOccupancyPct": 89,
-      "totalAvailable": 118,
-      "totalOccupied": 916,
+      "avgOccupancyPct": 88,
+      "maxOccupancyPct": 88,
+      "minOccupancyPct": 88,
+      "totalAvailable": 120,
+      "totalOccupied": 914,
       "performancesWithData": 1
     },
-    "popularityScore": 50,
-    "popularityLabel": "High demand",
+    "popularityScore": 49,
+    "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Scott Bennett: Stuff at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "As a society we love stuff, it’s a statement about who we are and who we want to be. But apparently, this message is at odds with the looming environmental crisis. We’re now struggling to balance these worlds, to focus on the things that bring us real connections and nourish the soul. Award-winning comedian and award-winning Product Designer, Scott Bennett is desperately trying to cleanse his life of stuff, but is this even possible anymore? Tour support for Micky Flanagan, Rob Brydon Jason Manford, and John Bishop. The star of Live at the Apollo, The News Quiz, The Now Show, The Ultimate Choice and Chortle Best Club Comedian Nominee 2022.",
     "ticketPriceTo": 28.5,
@@ -8046,13 +8052,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 281,
-      "totalOccupied": 753,
+      "avgOccupancyPct": 74,
+      "maxOccupancyPct": 74,
+      "minOccupancyPct": 74,
+      "totalAvailable": 273,
+      "totalOccupied": 761,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -8091,9 +8097,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 78,
-      "minOccupancyPct": 66,
-      "totalAvailable": 1429,
-      "totalOccupied": 3981,
+      "minOccupancyPct": 67,
+      "totalAvailable": 1421,
+      "totalOccupied": 3989,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -8178,7 +8184,7 @@
       "totalOccupied": 611,
       "performancesWithData": 1
     },
-    "popularityScore": 47,
+    "popularityScore": 46,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Lulu - Let The Girl Sing Out - All The Hits Live  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The UK’s greatest female rock ’n’ roll legend, Lulu, returns to the stage with Let The Girl Sing Out – All The Hits, a spectacular celebration of her extraordinary career. From Eurovision winner and Bond theme singer to releasing the biggest-selling record in the US in 1967 with To Sir With Love, receiving an OBE, reaching number one with the biggest boyband since The Beatles and becoming a best-selling author, Lulu has captivated audiences for over six decades. Now, with the release of her brand-new album, Let The Girl Sing Out, Lulu brings together her greatest hits, unforgettable stories and exciting new music for a show not to be missed.",
@@ -8703,8 +8709,8 @@
       "avgOccupancyPct": 36,
       "maxOccupancyPct": 36,
       "minOccupancyPct": 36,
-      "totalAvailable": 659,
-      "totalOccupied": 377,
+      "totalAvailable": 658,
+      "totalOccupied": 378,
       "performancesWithData": 1
     },
     "popularityScore": 29,
@@ -8959,7 +8965,7 @@
       "totalOccupied": 778,
       "performancesWithData": 1
     },
-    "popularityScore": 58,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Flo And Joan: With Feeling at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The time has come for critically acclaimed musical comedy duo Flo & Joan to write another bio as they make their highly anticipated return to the stage with a brand-new show. “Gosh, they are almost like a real band” (Bruce Dessau, Beyond a Joke). The pair will try and take up as much of the stage and as little of your patience as possible as they use another \"real band’s\" setlist to write their own show - ruminating on themes such as ‘what is music?’, ‘how do you be a band?’, and ‘is comedy?’ in the sharp-tongued, deadpan way they have become accustomed to. As seen on Live at the Apollo, The Royal Variety Performance, Comic Relief’s Red Nose Day Live 2023 and their own comedy special ’Alive on Stage’ for Amazon Prime.",
@@ -9078,8 +9084,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 324,
-      "totalOccupied": 710,
+      "totalAvailable": 325,
+      "totalOccupied": 709,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -9194,18 +9200,18 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/other/an-audience-with-aggers-and-tuffers-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/6KrbDjG4ig9WaxBRNzdUzH/ed855e6eadf12d1e58d5b154e36d9a94/AGGERS_TUFFERS-600X600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "90-100%",
-    "availabilityEstimate": 99,
+    "availability": "SOLD OUT - SELLING FAST",
+    "availabilityRange": "100-100%",
+    "availabilityEstimate": 100,
     "seatingAggregate": {
-      "avgOccupancyPct": 99,
-      "maxOccupancyPct": 99,
-      "minOccupancyPct": 99,
-      "totalAvailable": 6,
-      "totalOccupied": 1028,
+      "avgOccupancyPct": 100,
+      "maxOccupancyPct": 100,
+      "minOccupancyPct": 100,
+      "totalAvailable": 4,
+      "totalOccupied": 1030,
       "performancesWithData": 1
     },
-    "popularityScore": 81,
+    "popularityScore": 82,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to An Audience With Aggers And Tuffers  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Whether it’s a last gasp winner against Nepal, the demolition of Sri Lanka, or falling just short against India, the T20 World Cup showed us that it’s never dull talking about English cricket! You won’t want to miss cricket legends Jonathan \"Aggers\" Agnew and Phil \"Tuffers\" Tufnell, as they return to the stage for their unmissable 2027 tour. Aggers, the iconic BBC cricket correspondent and beloved voice of Test Match Special for over 30 years, will charm you with his sharp wit, impeccable anecdotes and his trademark insider’s eye on the game we love. Tuffers, former England spin bowler, King of the Jungle, and one of British sport’s great characters, will have you in stitches with outrageous tales from his maverick playing days and his second life as one of the nation’s favourite media personalities. Together, they’ll dissect it all: the highs, the lows, the howlers and the heroes. From how Stokes & McCullum will tackle a home summer of tests against New Zealand, India and Pakistan, to the future of English cricket., and from the commentary box to the jungle, no stone will go unturned, and no question is off limits. Whether you’re a die-hard cricket fan or simply after a brilliant night out, Aggers and Tuffers will not disappoint. Age restriction: 12+",
@@ -9242,8 +9248,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 59,
       "minOccupancyPct": 59,
-      "totalAvailable": 426,
-      "totalOccupied": 608,
+      "totalAvailable": 423,
+      "totalOccupied": 611,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -9286,8 +9292,8 @@
       "avgOccupancyPct": 95,
       "maxOccupancyPct": 95,
       "minOccupancyPct": 95,
-      "totalAvailable": 48,
-      "totalOccupied": 986,
+      "totalAvailable": 47,
+      "totalOccupied": 987,
       "performancesWithData": 1
     },
     "popularityScore": 74,
@@ -9437,13 +9443,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 97,
+    "availabilityEstimate": 98,
     "seatingAggregate": {
-      "avgOccupancyPct": 97,
-      "maxOccupancyPct": 97,
-      "minOccupancyPct": 97,
-      "totalAvailable": 26,
-      "totalOccupied": 1008,
+      "avgOccupancyPct": 98,
+      "maxOccupancyPct": 98,
+      "minOccupancyPct": 98,
+      "totalAvailable": 24,
+      "totalOccupied": 1010,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -9815,8 +9821,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 72,
-      "totalAvailable": 787,
-      "totalOccupied": 2319,
+      "totalAvailable": 784,
+      "totalOccupied": 2322,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10070,8 +10076,8 @@
       "avgOccupancyPct": 34,
       "maxOccupancyPct": 34,
       "minOccupancyPct": 34,
-      "totalAvailable": 685,
-      "totalOccupied": 355,
+      "totalAvailable": 683,
+      "totalOccupied": 357,
       "performancesWithData": 1
     },
     "popularityScore": 27,
@@ -10158,8 +10164,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 68,
       "minOccupancyPct": 68,
-      "totalAvailable": 336,
-      "totalOccupied": 698,
+      "totalAvailable": 332,
+      "totalOccupied": 702,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -10460,8 +10466,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 66,
       "minOccupancyPct": 66,
-      "totalAvailable": 350,
-      "totalOccupied": 684,
+      "totalAvailable": 353,
+      "totalOccupied": 681,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -10625,16 +10631,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 70,
+    "availabilityEstimate": 71,
     "seatingAggregate": {
-      "avgOccupancyPct": 70,
-      "maxOccupancyPct": 70,
-      "minOccupancyPct": 70,
-      "totalAvailable": 307,
-      "totalOccupied": 727,
+      "avgOccupancyPct": 71,
+      "maxOccupancyPct": 71,
+      "minOccupancyPct": 71,
+      "totalAvailable": 305,
+      "totalOccupied": 729,
       "performancesWithData": 1
     },
-    "popularityScore": 56,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Joe Lycett: Do You Really Lycett? at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Chambers Touring Proudly Presents Joe Lycett: Do You Really Lycett? Is It, Is It Wicked? We’re Lovin’ It, Lovin’ It, Lovin’ It, We’re Lovin’ It Lycett Joe Lycett is back and he is unleashed! He was leashed! Now the leash has been removed, so there is no leash! Don’t come if you love leashes! You will HATE this show if you want someone on a leash! Expect jokes, a sprinkling of social justice, some material about being a father and a little bit about being on the Celebrity Traitors. joelycett.com | @joelycett",
@@ -11338,13 +11344,13 @@
     "availabilityEstimate": 65,
     "seatingAggregate": {
       "avgOccupancyPct": 65,
-      "maxOccupancyPct": 68,
-      "minOccupancyPct": 60,
-      "totalAvailable": 1133,
-      "totalOccupied": 2113,
+      "maxOccupancyPct": 67,
+      "minOccupancyPct": 61,
+      "totalAvailable": 1132,
+      "totalOccupied": 2114,
       "performancesWithData": 3
     },
-    "popularityScore": 64,
+    "popularityScore": 63,
     "popularityLabel": "High demand",
     "description": "Book your tickets to The Rocky Horror Show at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Ready to thrill you with fun and naughty moments once again, Richard O’Brien’s legendary rock ‘n’ roll musical, The Rocky Horror Show, returns to Cardiff as part of its brand-new world tour! Seen by over 40 million theatregoers worldwide, The Rocky Horror Show follows squeaky-clean college sweethearts Brad and Janet. When a flat tyre leaves them stranded outside a mysterious mansion, they find themselves at the mercy of the charismatic Dr Frank’n’Furter. What follows is a wild night of fun, frolics, frocks, and frivolity they’ll never forget. Directed by Christopher Luscombe, this is the biggest party in town, bursting with timeless iconic classics including Sweet Transvestite, Damn It, Janet, and the pelvic-thrusting, showstopping Time Warp. Don’t dream it, be there!",
@@ -11381,8 +11387,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 232,
-      "totalOccupied": 802,
+      "totalAvailable": 230,
+      "totalOccupied": 804,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -11420,13 +11426,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 67,
+    "availabilityEstimate": 68,
     "seatingAggregate": {
-      "avgOccupancyPct": 67,
-      "maxOccupancyPct": 67,
-      "minOccupancyPct": 67,
-      "totalAvailable": 337,
-      "totalOccupied": 697,
+      "avgOccupancyPct": 68,
+      "maxOccupancyPct": 68,
+      "minOccupancyPct": 68,
+      "totalAvailable": 334,
+      "totalOccupied": 700,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -11466,8 +11472,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 470,
-      "totalOccupied": 564,
+      "totalAvailable": 469,
+      "totalOccupied": 565,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11510,8 +11516,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 159,
-      "totalOccupied": 875,
+      "totalAvailable": 157,
+      "totalOccupied": 877,
       "performancesWithData": 1
     },
     "popularityScore": 77,
@@ -11551,8 +11557,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 62,
-      "totalAvailable": 1150,
-      "totalOccupied": 2096,
+      "totalAvailable": 1148,
+      "totalOccupied": 2098,
       "performancesWithData": 3
     },
     "popularityScore": 64,
@@ -11631,16 +11637,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 50,
+    "availabilityEstimate": 51,
     "seatingAggregate": {
-      "avgOccupancyPct": 50,
-      "maxOccupancyPct": 50,
-      "minOccupancyPct": 50,
-      "totalAvailable": 514,
-      "totalOccupied": 520,
+      "avgOccupancyPct": 51,
+      "maxOccupancyPct": 51,
+      "minOccupancyPct": 51,
+      "totalAvailable": 510,
+      "totalOccupied": 524,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 49,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to David Olusoga: Meet the Victorians – Scandal & Sensation at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Beyond the clichés who were the Victorians? What was it like to live through their age of astonishing progress, but also shocking crime, grinding poverty, and private tragedy? The Victorians lived with bewildering change and endless scandal. There were invasion scares that sent respectable men out to drill with rifles, the first anti-vax riots, great moral crusades against drink and the pub, and a paranoia about the ‘criminal class’. They even feared that the invention of the bicycle would lead women to abandon their children and contract a condition called ‘bicycle face’! In this brand new show for 2027, David Olusoga explores the ordinary lives behind the big history, finding the darkness, the humour, and the humanity in them. Using art, photography, video, and Victorian antiques, he uncovers the triumphs, the fiascos, and the scandals that shaped Britain, in an age of technological and social upheaval that feels uncomfortably close to our own. Meet the people who made modern Britain, scandals and all.",
@@ -11677,8 +11683,8 @@
       "avgOccupancyPct": 50,
       "maxOccupancyPct": 50,
       "minOccupancyPct": 50,
-      "totalAvailable": 519,
-      "totalOccupied": 515,
+      "totalAvailable": 518,
+      "totalOccupied": 516,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -11718,8 +11724,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 53,
-      "totalAvailable": 1849,
-      "totalOccupied": 4643,
+      "totalAvailable": 1847,
+      "totalOccupied": 4645,
       "performancesWithData": 6
     },
     "popularityScore": 57,
@@ -11920,17 +11926,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/2JQK0r4iyvaTrSOq7jXulS/1aa0ee479e6ae7df5220c535010d062e/Tom_Allen_600x600__1_.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "70-80%",
-    "availabilityEstimate": 79,
+    "availabilityRange": "80-90%",
+    "availabilityEstimate": 80,
     "seatingAggregate": {
-      "avgOccupancyPct": 79,
-      "maxOccupancyPct": 79,
-      "minOccupancyPct": 79,
-      "totalAvailable": 212,
-      "totalOccupied": 822,
+      "avgOccupancyPct": 80,
+      "maxOccupancyPct": 80,
+      "minOccupancyPct": 80,
+      "totalAvailable": 210,
+      "totalOccupied": 824,
       "performancesWithData": 1
     },
-    "popularityScore": 55,
+    "popularityScore": 56,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Tom Allen: Totally at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Tom is totalling up what life is all about. He’s been told to live in the moment, but gets distracted by old women on the bus listening to music without earphones. Annoying influencers show him what his house is supposed to look like, but his kitchen has just flooded and the plumber wants to fit a ‘fanny trap’? He knows he should be enjoying things but he still feels like he doesn’t quite fit in, and that he may have been getting life, just ever so slightly... wrong? Co-host of ITV’s Cooking with the Stars and the Like Minded Friends podcast, and host of everyone’s favourite gardening visualised podcast, Pottering. You might have seen Tom on the likes of The Great British Bake Off: An Extra Slice, Last One Laughing: Halloween Special, Apprentice You’re Fired, Cats Does Countdown, Live at the Apollo, 8 Out of 10 Cats, Would I Lie To You? and QI. As well as starring in the hit musical Titanique, Tom is also a best-selling author with two memoirs, No Shame and Too Much and most recently his debut novel Common Decency. Tom’s returning to the stage and there’s a lot to catch up about. His last tour, Completely, was a runaway sell-out success, and this one is ’Totally’ tipped to follow.",
@@ -17109,12 +17115,12 @@
     "scrapedAt": "2026-11-13T11:05:38.034Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
     "description": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciting talent in the underground scene. Once again we will be hosting 18 bands across 3 stages, both rooms in Clwb Ifor Bach alongside Fuel Rock Club. Taking place on Saturday, April 24th, 2027.\n\nWe are excited to announce our headliner for Noizzefest 2027, Lake Malice. The duo have been on an unstoppable rise since their formation in 2021, culminating in this year's debut full length record, ‘I Wanna Know If It's Real'. And now Noizze welcomes them to bring their contagious energy to Cardiff for one night in April.\n\nAlongside Lake Malice, we welcome the wall of noise in a duo that is Kulk, who released one of the underground's albums of the year. In addition, The Sound Of Modesty, Skin Failure, Phantom Lane & Break Fifty join the lineup alongside the previously announced bands: Ronker, Beyond Extinction, Dye, Breichiau Hir, AARONSON, Sans Froid & De Lour.\n\nThe final 5 bands will be announced in the New Year, as well as full stage splits & times.\n\nTickets are on sale now via DICE for £34 + booking fees.\n\nIf you have any accessibility questions, please email us at business@noizze.co.uk\n\nWe are proud to again be partnering with TJP Tours/TJP Merchandise.\n\nPoster Design by Laurence Crow.",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciti...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=1329%2C0%2C3248%2C5906",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C0%2C5906%2C5906",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544&w=1300&h=630&auto=compress",
       "https://clwb.net/wp-content/uploads/2026/09/Noizzefest-website-320x160.jpg"
     ],
     "eventStartDate": "2027-04-24T13:00:00+01:00",
@@ -18368,7 +18374,7 @@
   {
     "title": "👑 Buff Bingo Bottomless Drag Brunch",
     "date": "Saturday, 30 January 2027",
-    "eventStartDate": "2027-01-30",
+    "eventStartDate": "2027-01-30T12:00:00+00:00",
     "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
     "venue": "Stage & Stem",
     "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
@@ -18378,6 +18384,14 @@
     "ticketPriceFrom": 15,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £15",
+    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
+    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+    "imageUrls": [
+      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
+    ],
+    "eventEndDate": "2027-01-30T16:00:00+00:00",
     "primaryCategory": "Other"
   },
   {

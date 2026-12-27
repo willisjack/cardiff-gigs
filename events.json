@@ -1320,28 +1320,22 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 41,
+      "avgOccupancyPct": 38,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 25,
+      "performancesWithData": 24,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 8,
-        "MODERATE AVAILABILITY": 5,
+        "MODERATE AVAILABILITY": 6,
+        "LIMITED AVAILABILITY": 6,
         "GOOD AVAILABILITY": 12
       }
     },
     "performances": [
       {
-        "date": "Sun 27 Dec 2026, 7:30pm",
-        "availability": "LIMITED AVAILABILITY",
-        "availabilityRange": "61-90%",
-        "availabilityEstimate": 76
-      },
-      {
         "date": "Mon 28 Dec 2026, 7:30pm",
-        "availability": "LIMITED AVAILABILITY",
-        "availabilityRange": "61-90%",
-        "availabilityEstimate": 76
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Tue 29 Dec 2026, 7:30pm",
@@ -1512,9 +1506,9 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 3,
+      "performancesWithData": 5,
       "tierCounts": {
-        "SOLD OUT": 3
+        "SOLD OUT": 5
       }
     },
     "performances": [
@@ -1525,7 +1519,19 @@
         "availabilityEstimate": 100
       },
       {
+        "date": "Wed 30 Dec 2026, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
         "date": "Thu 31 Dec 2026, 3:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Fri 1 Jan 2027, 8:30pm",
         "availability": "SOLD OUT",
         "availabilityRange": "100%",
         "availabilityEstimate": 100
@@ -3978,21 +3984,21 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 23,
+      "avgOccupancyPct": 27,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 8,
       "tierCounts": {
-        "GOOD AVAILABILITY": 6,
-        "MODERATE AVAILABILITY": 2
+        "MODERATE AVAILABILITY": 3,
+        "GOOD AVAILABILITY": 5
       }
     },
     "performances": [
       {
         "date": "Tue 20 Apr 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Wed 21 Apr 2027, 2:30pm",
@@ -4303,13 +4309,13 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 27,
+      "avgOccupancyPct": 30,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
       "performancesWithData": 8,
       "tierCounts": {
-        "MODERATE AVAILABILITY": 1,
-        "GOOD AVAILABILITY": 6,
+        "MODERATE AVAILABILITY": 2,
+        "GOOD AVAILABILITY": 5,
         "LIMITED AVAILABILITY": 1
       }
     },
@@ -4358,9 +4364,9 @@
       },
       {
         "date": "Sat 8 May 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       }
     ],
     "popularityScore": 49,
@@ -6528,13 +6534,13 @@
     "availabilityEstimate": 90,
     "seatingAggregate": {
       "avgOccupancyPct": 90,
-      "maxOccupancyPct": 94,
+      "maxOccupancyPct": 95,
       "minOccupancyPct": 82,
-      "totalAvailable": 550,
-      "totalOccupied": 4860,
+      "totalAvailable": 535,
+      "totalOccupied": 4875,
       "performancesWithData": 5
     },
-    "popularityScore": 46,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
@@ -6646,16 +6652,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 81,
+    "availabilityEstimate": 82,
     "seatingAggregate": {
-      "avgOccupancyPct": 81,
-      "maxOccupancyPct": 81,
-      "minOccupancyPct": 81,
-      "totalAvailable": 192,
-      "totalOccupied": 844,
+      "avgOccupancyPct": 82,
+      "maxOccupancyPct": 82,
+      "minOccupancyPct": 82,
+      "totalAvailable": 190,
+      "totalOccupied": 846,
       "performancesWithData": 1
     },
-    "popularityScore": 40,
+    "popularityScore": 41,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to UK Pink Floyd Experience at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "In 2027, the UK Pink Floyd Experience celebrates the 50th anniversary of Animals with a landmark tour honouring one of the band’s most powerful and enduring albums. Audiences will experience a complete live performance of Animals, delivered with the precision, atmosphere, and sonic detail that have made this production a favourite with fans across the UK. The show also journeys through Pink Floyd’s remarkable catalogue, bringing together iconic tracks from every era, along with a few carefully chosen surprises. Known for their meticulous approach, the musicians recreate the sound and feel of the original recordings while adding the energy of a live performance. Accompanied by a striking, fully synchronised light and visual show, this is more than a concert - it is an immersive tribute. Expect over two hours of unforgettable music, including Money, Time, Another Brick in the Wall, and Comfortably Numb. A must-see event for devoted fans and newcomers alike.",
@@ -6739,8 +6745,8 @@
       "avgOccupancyPct": 96,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 96,
-      "totalAvailable": 47,
-      "totalOccupied": 1035,
+      "totalAvailable": 45,
+      "totalOccupied": 1037,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -6824,8 +6830,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 252,
-      "totalOccupied": 784,
+      "totalAvailable": 249,
+      "totalOccupied": 787,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -6863,13 +6869,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 276,
-      "totalOccupied": 761,
+      "avgOccupancyPct": 74,
+      "maxOccupancyPct": 74,
+      "minOccupancyPct": 74,
+      "totalAvailable": 272,
+      "totalOccupied": 765,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -6912,8 +6918,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 65,
       "minOccupancyPct": 65,
-      "totalAvailable": 363,
-      "totalOccupied": 677,
+      "totalAvailable": 360,
+      "totalOccupied": 680,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -6951,13 +6957,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 77,
+    "availabilityEstimate": 78,
     "seatingAggregate": {
-      "avgOccupancyPct": 77,
+      "avgOccupancyPct": 78,
       "maxOccupancyPct": 87,
-      "minOccupancyPct": 72,
-      "totalAvailable": 731,
-      "totalOccupied": 2515,
+      "minOccupancyPct": 73,
+      "totalAvailable": 728,
+      "totalOccupied": 2518,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7033,8 +7039,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 83,
-      "totalOccupied": 951,
+      "totalAvailable": 80,
+      "totalOccupied": 954,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -7197,8 +7203,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 246,
-      "totalOccupied": 788,
+      "totalAvailable": 248,
+      "totalOccupied": 786,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -7238,8 +7244,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 79,
-      "totalOccupied": 957,
+      "totalAvailable": 82,
+      "totalOccupied": 954,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -7361,8 +7367,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 72,
-      "totalAvailable": 1101,
-      "totalOccupied": 3227,
+      "totalAvailable": 1098,
+      "totalOccupied": 3230,
       "performancesWithData": 4
     },
     "popularityScore": 58,
@@ -7527,8 +7533,8 @@
       "avgOccupancyPct": 70,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 70,
-      "totalAvailable": 312,
-      "totalOccupied": 722,
+      "totalAvailable": 310,
+      "totalOccupied": 724,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -7736,8 +7742,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 81,
-      "totalAvailable": 513,
-      "totalOccupied": 2733,
+      "totalAvailable": 516,
+      "totalOccupied": 2730,
       "performancesWithData": 3
     },
     "popularityScore": 67,
@@ -7777,8 +7783,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 83,
-      "totalAvailable": 316,
-      "totalOccupied": 1752,
+      "totalAvailable": 313,
+      "totalOccupied": 1755,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7816,13 +7822,13 @@
     "availabilityEstimate": 91,
     "seatingAggregate": {
       "avgOccupancyPct": 91,
-      "maxOccupancyPct": 97,
+      "maxOccupancyPct": 96,
       "minOccupancyPct": 86,
-      "totalAvailable": 597,
-      "totalOccupied": 6063,
+      "totalAvailable": 604,
+      "totalOccupied": 6056,
       "performancesWithData": 6
     },
-    "popularityScore": 74,
+    "popularityScore": 73,
     "popularityLabel": "High demand",
     "description": "On sale now",
     "shortDescription": "Salieri has everything - until he hears Mozart. \"This was a music I’d never heard. Filled with such longing, such unfulfillable longing, it had me trembling.” A genius he cannot rival. A gift he believes is divine. Admiration turns to obsession, and obsession to destruction - as he sets out to ruin the man he both worships and despises. Starring Michael Sheen and Callum Scott Howells, this is the first major revival of Peter Shaffer’s iconic play in over a decade - a searing story of envy, ambition and the cost of greatness.",
@@ -7944,8 +7950,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 72,
-      "totalAvailable": 287,
-      "totalOccupied": 747,
+      "totalAvailable": 285,
+      "totalOccupied": 749,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -8095,8 +8101,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 67,
-      "totalAvailable": 1405,
-      "totalOccupied": 4005,
+      "totalAvailable": 1398,
+      "totalOccupied": 4012,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8530,17 +8536,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/7dsWPTruRr1g3cHmjPLK74/955c98f75e56853490db2fb86502901d/FRANK_GARDNER_600x600.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "50-60%",
-    "availabilityEstimate": 59,
+    "availabilityRange": "60-70%",
+    "availabilityEstimate": 60,
     "seatingAggregate": {
-      "avgOccupancyPct": 59,
-      "maxOccupancyPct": 59,
-      "minOccupancyPct": 59,
-      "totalAvailable": 419,
-      "totalOccupied": 615,
+      "avgOccupancyPct": 60,
+      "maxOccupancyPct": 60,
+      "minOccupancyPct": 60,
+      "totalAvailable": 417,
+      "totalOccupied": 617,
       "performancesWithData": 1
     },
-    "popularityScore": 35,
+    "popularityScore": 36,
     "popularityLabel": "Moderate demand",
     "description": "Dangerous places. Wild adventures. One extraordinary life.",
     "shortDescription": "Frank Gardner is the BBC’s Security Correspondent. He has also kayaked among icebergs in Antarctica, met mountain gorillas in Rwanda, and filmed a raid on a Colombian jungle drug lab on his phone. And yes, in 2004 he was shot six times in Riyadh. It didn’t stop him for long. Frank’s message is simple: a catastrophic, life-changing injury doesn’t mean the fun stops. In this one-man show, Frank tells the story in full. How a City banker with fluent Arabic became the BBC’s first full-time Gulf correspondent. The day that changed everything, and what he found on the other side: ‘something oddly liberating about a near-death experience.’ The determined, often funny road back. And the life since, the spy novels, remote places and some very unlikely adventures, much of it told through his own footage and photographs. Then the world as he sees it now. After decades reporting from the Middle East and beyond, he cuts through the headlines to what is really going on. The news moves fast, sometimes within the span of a single tour, so don’t expect every night to be quite the same. Finally, it’s your turn. In a live audience Q&A, ask Frank anything, from spy novels to the state of the world. Funny, candid, eye-opening, and uplifting: this is the story only Frank Gardner could tell.",
@@ -8745,16 +8751,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "40-50%",
-    "availabilityEstimate": 45,
+    "availabilityEstimate": 46,
     "seatingAggregate": {
-      "avgOccupancyPct": 45,
-      "maxOccupancyPct": 45,
-      "minOccupancyPct": 45,
-      "totalAvailable": 571,
-      "totalOccupied": 463,
+      "avgOccupancyPct": 46,
+      "maxOccupancyPct": 46,
+      "minOccupancyPct": 46,
+      "totalAvailable": 562,
+      "totalOccupied": 472,
       "performancesWithData": 1
     },
-    "popularityScore": 34,
+    "popularityScore": 35,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Making Of Britain With Dan Snow  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Thousands of years ago, enormous stones were dragged across this island and set in a circle on Salisbury Plain. Today, we snake in queues around the monument and say, “It’s just rocks!” What on earth happened in between? Join historian Dan Snow on a journey through thousands of years of invasion, rebellion, power, and reinvention. Meet the monarchs, the Vikings, the inventors, and the ordinary people who changed the course of history. From Stonehenge to the Modern Age, share an evening rollicking through the 2,000 years that made Great Britain. Dan, host of the beloved podcast Dan Snow’s History Hit, has explored the most remote corners of the country, collecting its unique stories and decoding the past, and now he weaves those chapters together live on stage for you. Together, you’ll trace the rise of Roman Britain, and watch Boudica set fire to it. Join the ranks of Owain Glyndwry’s Welsh rebellion and Drake’s fatal voyages across the Pacific. Discover Britain’s wartime secrets. Then the floor is yours. Put your own questions to Dan, from the battle you’ve always wondered about to the family story you’ve never quite got to the bottom of. Whether you’re an avid history buff or haven’t thought about the Tudors since school, this is the story of all of us—and it’s a lot more exciting than you remember.",
@@ -9122,8 +9128,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 64,
-      "totalAvailable": 1581,
-      "totalOccupied": 3829,
+      "totalAvailable": 1580,
+      "totalOccupied": 3830,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -9519,8 +9525,8 @@
       "avgOccupancyPct": 36,
       "maxOccupancyPct": 36,
       "minOccupancyPct": 36,
-      "totalAvailable": 669,
-      "totalOccupied": 377,
+      "totalAvailable": 667,
+      "totalOccupied": 379,
       "performancesWithData": 1
     },
     "popularityScore": 21,
@@ -9558,13 +9564,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "0-10%",
-    "availabilityEstimate": 8,
+    "availabilityEstimate": 9,
     "seatingAggregate": {
-      "avgOccupancyPct": 8,
-      "maxOccupancyPct": 8,
-      "minOccupancyPct": 8,
-      "totalAvailable": 949,
-      "totalOccupied": 85,
+      "avgOccupancyPct": 9,
+      "maxOccupancyPct": 9,
+      "minOccupancyPct": 9,
+      "totalAvailable": 946,
+      "totalOccupied": 88,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -9818,8 +9824,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 72,
-      "totalAvailable": 774,
-      "totalOccupied": 2332,
+      "totalAvailable": 770,
+      "totalOccupied": 2336,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10202,8 +10208,8 @@
       "avgOccupancyPct": 15,
       "maxOccupancyPct": 15,
       "minOccupancyPct": 15,
-      "totalAvailable": 875,
-      "totalOccupied": 158,
+      "totalAvailable": 873,
+      "totalOccupied": 160,
       "performancesWithData": 1
     },
     "popularityScore": 12,
@@ -10710,16 +10716,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityEstimate": 84,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
-      "maxOccupancyPct": 83,
-      "minOccupancyPct": 83,
-      "totalAvailable": 171,
-      "totalOccupied": 863,
+      "avgOccupancyPct": 84,
+      "maxOccupancyPct": 84,
+      "minOccupancyPct": 84,
+      "totalAvailable": 167,
+      "totalOccupied": 867,
       "performancesWithData": 1
     },
-    "popularityScore": 52,
+    "popularityScore": 53,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Bron Lewis: Brutal at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "’Lewis has a skilful, natural delivery, in control of her material and holding the audience rapt without seeming to make an effort’ Chortle Bron Lewis is in a brutal chapter of her life. Her house is chaotic, her kids are growing in size and sass, her partner is getting on her tits, and every social situation is gruelling. Bron has to bite her tongue all day, every day to keep the venom in, but on stage it’s a different story. See how brutal she can be. With enough stories to last a lifetime, Bron quit her teaching job in 2020 and committed to comedy. From there, she has had a meteoric rise to stardom, becoming one of Australia’s best known acts and amassing an enormous social media audience. Her 2026 Australian tour completely sold out, as did her debut Edinburgh and London seasons, with numerous extra performances added. And now she hits the rest of the UK for the first time. She is also both the best and the worst mum living at her house.",
@@ -10751,13 +10757,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 74,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
+      "avgOccupancyPct": 74,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 64,
-      "totalAvailable": 1730,
-      "totalOccupied": 4762,
+      "totalAvailable": 1728,
+      "totalOccupied": 4764,
       "performancesWithData": 6
     },
     "popularityScore": 74,
@@ -10926,8 +10932,8 @@
       "avgOccupancyPct": 45,
       "maxOccupancyPct": 49,
       "minOccupancyPct": 41,
-      "totalAvailable": 2370,
-      "totalOccupied": 1958,
+      "totalAvailable": 2368,
+      "totalOccupied": 1960,
       "performancesWithData": 4
     },
     "popularityScore": 45,
@@ -11184,8 +11190,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 411,
-      "totalOccupied": 623,
+      "totalAvailable": 409,
+      "totalOccupied": 625,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -11384,8 +11390,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 79,
-      "totalAvailable": 222,
-      "totalOccupied": 812,
+      "totalAvailable": 220,
+      "totalOccupied": 814,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -11428,8 +11434,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 325,
-      "totalOccupied": 709,
+      "totalAvailable": 323,
+      "totalOccupied": 711,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -11469,8 +11475,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 469,
-      "totalOccupied": 565,
+      "totalAvailable": 466,
+      "totalOccupied": 568,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11513,8 +11519,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 154,
-      "totalOccupied": 880,
+      "totalAvailable": 152,
+      "totalOccupied": 882,
       "performancesWithData": 1
     },
     "popularityScore": 77,
@@ -11554,8 +11560,8 @@
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 62,
-      "totalAvailable": 1148,
-      "totalOccupied": 2098,
+      "totalAvailable": 1146,
+      "totalOccupied": 2100,
       "performancesWithData": 3
     },
     "popularityScore": 64,
@@ -11595,8 +11601,8 @@
       "avgOccupancyPct": 52,
       "maxOccupancyPct": 52,
       "minOccupancyPct": 52,
-      "totalAvailable": 496,
-      "totalOccupied": 538,
+      "totalAvailable": 494,
+      "totalOccupied": 540,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -11634,16 +11640,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 52,
+    "availabilityEstimate": 53,
     "seatingAggregate": {
-      "avgOccupancyPct": 52,
-      "maxOccupancyPct": 52,
-      "minOccupancyPct": 52,
-      "totalAvailable": 492,
-      "totalOccupied": 542,
+      "avgOccupancyPct": 53,
+      "maxOccupancyPct": 53,
+      "minOccupancyPct": 53,
+      "totalAvailable": 488,
+      "totalOccupied": 546,
       "performancesWithData": 1
     },
-    "popularityScore": 50,
+    "popularityScore": 51,
     "popularityLabel": "High demand",
     "description": "Book your tickets to David Olusoga: Meet the Victorians – Scandal & Sensation at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Beyond the clichés who were the Victorians? What was it like to live through their age of astonishing progress, but also shocking crime, grinding poverty, and private tragedy? The Victorians lived with bewildering change and endless scandal. There were invasion scares that sent respectable men out to drill with rifles, the first anti-vax riots, great moral crusades against drink and the pub, and a paranoia about the ‘criminal class’. They even feared that the invention of the bicycle would lead women to abandon their children and contract a condition called ‘bicycle face’! In this brand new show for 2027, David Olusoga explores the ordinary lives behind the big history, finding the darkness, the humour, and the humanity in them. Using art, photography, video, and Victorian antiques, he uncovers the triumphs, the fiascos, and the scandals that shaped Britain, in an age of technological and social upheaval that feels uncomfortably close to our own. Meet the people who made modern Britain, scandals and all.",
@@ -11721,8 +11727,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 53,
-      "totalAvailable": 1825,
-      "totalOccupied": 4667,
+      "totalAvailable": 1816,
+      "totalOccupied": 4676,
       "performancesWithData": 6
     },
     "popularityScore": 58,
@@ -11888,8 +11894,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 83,
-      "totalAvailable": 307,
-      "totalOccupied": 1761,
+      "totalAvailable": 301,
+      "totalOccupied": 1767,
       "performancesWithData": 2
     },
     "popularityScore": 84,
@@ -11929,8 +11935,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 80,
-      "totalAvailable": 208,
-      "totalOccupied": 826,
+      "totalAvailable": 206,
+      "totalOccupied": 828,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -18489,7 +18495,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 5 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798275550646"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798400409659"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18505,7 +18511,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff and Laura Kendrick on Friday, January 8 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2035812167094338",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798275550647"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798400409660"
     ],
     "primaryCategory": "Musical Theatre"
   },
@@ -18521,7 +18527,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, January 9 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1797968224243"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1798400409662"
     ],
     "primaryCategory": "Other"
   },
@@ -18537,7 +18543,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 10 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798275550647"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798400409661"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18556,7 +18562,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 12 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798275550648"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798400409662"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18572,7 +18578,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 15 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4645519179037092",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798275550648"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798400409664"
     ],
     "primaryCategory": "Other"
   },
@@ -18588,7 +18594,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 17 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1797968224235"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1798400409664"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18607,7 +18613,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 19 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798275550649"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798400409663"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18623,7 +18629,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 22 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798275550649"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798400409665"
     ],
     "primaryCategory": "Other"
   },
@@ -18639,7 +18645,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 24 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798275550650"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798400409665"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18658,7 +18664,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 26 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798275550651"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798400409666"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18674,7 +18680,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 31 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798275550650"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798400409666"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",

@@ -279,22 +279,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 25.24,
-    "ticketPriceTo": 25.24,
+    "ticketPriceTo": 43.89,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£25.24"
+    "ticketPriceLabel": "£25.24–£43.89"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -1320,34 +1320,28 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 40,
+      "avgOccupancyPct": 41,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 26,
+      "performancesWithData": 25,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 7,
-        "MODERATE AVAILABILITY": 7,
+        "LIMITED AVAILABILITY": 8,
+        "MODERATE AVAILABILITY": 5,
         "GOOD AVAILABILITY": 12
       }
     },
     "performances": [
       {
-        "date": "Sun 27 Dec 2026, 2:30pm",
+        "date": "Sun 27 Dec 2026, 7:30pm",
         "availability": "LIMITED AVAILABILITY",
         "availabilityRange": "61-90%",
         "availabilityEstimate": 76
       },
       {
-        "date": "Sun 27 Dec 2026, 7:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
-      },
-      {
         "date": "Mon 28 Dec 2026, 7:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "LIMITED AVAILABILITY",
+        "availabilityRange": "61-90%",
+        "availabilityEstimate": 76
       },
       {
         "date": "Tue 29 Dec 2026, 7:30pm",
@@ -1501,28 +1495,6 @@
     "primaryCategory": "Musical Theatre"
   },
   {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
-  },
-  {
     "title": "BARRYLESQUE (OH! It's A Parody!)",
     "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
     "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
@@ -1589,6 +1561,28 @@
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£3",
     "primaryCategory": "Comedy"
+  },
+  {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
   },
   {
     "title": "Tchaikovsky 5",
@@ -6542,14 +6536,14 @@
       "https://images.ctfassets.net/le9bkneeoxws/1jTPVBizXbF66vdHZncBJC/597a9df52dac5e922c676545771bd766/1080x1080_Cardiff_B_TB_V2.jpg?w=2048&fm=webp&q=75"
     ],
     "availability": "LIMITED - SELLING FAST",
-    "availabilityRange": "80-90%",
-    "availabilityEstimate": 89,
+    "availabilityRange": "90-100%",
+    "availabilityEstimate": 90,
     "seatingAggregate": {
-      "avgOccupancyPct": 89,
+      "avgOccupancyPct": 90,
       "maxOccupancyPct": 94,
-      "minOccupancyPct": 81,
-      "totalAvailable": 606,
-      "totalOccupied": 4804,
+      "minOccupancyPct": 82,
+      "totalAvailable": 575,
+      "totalOccupied": 4835,
       "performancesWithData": 5
     },
     "popularityScore": 46,
@@ -6757,8 +6751,8 @@
       "avgOccupancyPct": 96,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 96,
-      "totalAvailable": 45,
-      "totalOccupied": 1037,
+      "totalAvailable": 47,
+      "totalOccupied": 1035,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -6974,8 +6968,8 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 72,
-      "totalAvailable": 738,
-      "totalOccupied": 2508,
+      "totalAvailable": 737,
+      "totalOccupied": 2509,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7378,9 +7372,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 79,
-      "minOccupancyPct": 71,
-      "totalAvailable": 1105,
-      "totalOccupied": 3223,
+      "minOccupancyPct": 72,
+      "totalAvailable": 1101,
+      "totalOccupied": 3227,
       "performancesWithData": 4
     },
     "popularityScore": 58,
@@ -7457,9 +7451,17 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/dance/varna-international-ballet-swan-lake-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/4LC8V68F4ZVmmysyr4Vn58/a4e0ace963ace4437665c78665b4f942/swan_lake_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "SOLD OUT",
-    "availabilityRange": "100%",
+    "availability": "SOLD OUT - SELLING FAST",
+    "availabilityRange": "100-100%",
     "availabilityEstimate": 100,
+    "seatingAggregate": {
+      "avgOccupancyPct": 100,
+      "maxOccupancyPct": 100,
+      "minOccupancyPct": 100,
+      "totalAvailable": 2,
+      "totalOccupied": 966,
+      "performancesWithData": 1
+    },
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Varna International Ballet - Swan Lake  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
@@ -7786,9 +7788,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 87,
-      "minOccupancyPct": 82,
-      "totalAvailable": 320,
-      "totalOccupied": 1748,
+      "minOccupancyPct": 83,
+      "totalAvailable": 313,
+      "totalOccupied": 1755,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7828,8 +7830,8 @@
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 86,
-      "totalAvailable": 606,
-      "totalOccupied": 6054,
+      "totalAvailable": 604,
+      "totalOccupied": 6056,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -8105,8 +8107,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 67,
-      "totalAvailable": 1406,
-      "totalOccupied": 4004,
+      "totalAvailable": 1397,
+      "totalOccupied": 4013,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8187,8 +8189,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 59,
       "minOccupancyPct": 59,
-      "totalAvailable": 421,
-      "totalOccupied": 613,
+      "totalAvailable": 420,
+      "totalOccupied": 614,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -8760,8 +8762,8 @@
       "avgOccupancyPct": 45,
       "maxOccupancyPct": 45,
       "minOccupancyPct": 45,
-      "totalAvailable": 571,
-      "totalOccupied": 463,
+      "totalAvailable": 566,
+      "totalOccupied": 468,
       "performancesWithData": 1
     },
     "popularityScore": 34,
@@ -9132,8 +9134,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 64,
-      "totalAvailable": 1584,
-      "totalOccupied": 3826,
+      "totalAvailable": 1583,
+      "totalOccupied": 3827,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -9414,8 +9416,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 72,
-      "totalAvailable": 289,
-      "totalOccupied": 745,
+      "totalAvailable": 287,
+      "totalOccupied": 747,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -9621,7 +9623,7 @@
       "totalOccupied": 2136,
       "performancesWithData": 3
     },
-    "popularityScore": 58,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Strangers On A Train at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Bill Kenwright Ltd presents STRANGERS ON A TRAIN A play by Craig Warner Based on the novel by Patricia Highsmith Directed by Roxana Silbert Based on the novel by Patricia Highsmith and inspired by Hitchcock’s iconic film, Strangers on a Train arrives on stage in a thrilling new production starring Lewis Cope and Jonny Labey. Two strangers meet on a train. Charles Bruno has an idea: the perfect crime. Two murders. Two strangers. No motive. No connection. No consequences. Guy Haines dismisses it as a joke. But Bruno isn’t joking. As Bruno’s obsession spirals out of control, Guy finds himself trapped in a nightmare of guilt, manipulation and fear. Dark, gripping and full of suspense, Strangers on a Train is a psychological thriller about obsession, manipulation and the devastating consequences of a chance encounter. Lewis Cope’s previous stage roles include Leonard Vole in the London production of Agatha Christie’s Witness for the Prosecution. He is best known for his portrayal of Nicky Miligan in Emmerdale, and his hugely popular appearance on the 2025 series of Strictly Come Dancing. Jonny Labey has appeared in numerous stage productions, including originating the leading role of Scott Hastings in the West End production of Baz Luhrmann’s Strictly Ballroom. He is also widely known to TV audiences for his portrayal of Rex Gallagher in Hollyoaks and Paul Coker in EastEnders. Starring alongside Lewis and Jonny are Kellie Shirley (Carly Wicks in EastEnders, The Long Run) as Elsie Bruno, Mollie Vevers (Catherine in Call the Midwife) as Anne Faulkner and Mark Womack (Emmerdale) as Arthur Gerard.",
@@ -9828,8 +9830,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 72,
-      "totalAvailable": 774,
-      "totalOccupied": 2332,
+      "totalAvailable": 772,
+      "totalOccupied": 2334,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10385,8 +10387,8 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 77,
       "minOccupancyPct": 77,
-      "totalAvailable": 240,
-      "totalOccupied": 794,
+      "totalAvailable": 238,
+      "totalOccupied": 796,
       "performancesWithData": 1
     },
     "popularityScore": 64,
@@ -10558,8 +10560,8 @@
       "avgOccupancyPct": 20,
       "maxOccupancyPct": 20,
       "minOccupancyPct": 20,
-      "totalAvailable": 827,
-      "totalOccupied": 207,
+      "totalAvailable": 828,
+      "totalOccupied": 206,
       "performancesWithData": 1
     },
     "popularityScore": 12,
@@ -10889,17 +10891,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/5A0FGjieLRUQooNdHUtaFM/42e944101f925dc917658123a098c33f/LUCY_W_2027-600_w_x_600_h.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "70-80%",
-    "availabilityEstimate": 79,
+    "availabilityRange": "80-90%",
+    "availabilityEstimate": 80,
     "seatingAggregate": {
-      "avgOccupancyPct": 79,
-      "maxOccupancyPct": 79,
-      "minOccupancyPct": 79,
-      "totalAvailable": 213,
-      "totalOccupied": 821,
+      "avgOccupancyPct": 80,
+      "maxOccupancyPct": 80,
+      "minOccupancyPct": 80,
+      "totalAvailable": 211,
+      "totalOccupied": 823,
       "performancesWithData": 1
     },
-    "popularityScore": 68,
+    "popularityScore": 69,
     "popularityLabel": "High demand",
     "description": "Book your tickets to My Royal Life: An Audience With Lucy Worsley at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Step into a glittering royal world with Lucy Worsley, beloved historian and bestselling author, who spent twenty years working as Chief Curator in some of Britain’s most marvellous palaces. Lucy wants to take you behind the scenes and into the history of the royal residences she came to know so well, from Hampton Court’s Haunted Gallery, to the gilded apartments of Kensington Palace. Along the way, we’ll meet some of Britain’s best-known queens and kings, and find out what Lucy really thinks of them. With her trademark warmth and scholarly sparkle, this evening will lift the lid on royal life over the centuries, introducing you to its pageantry and – sometimes – its pain. Prepare to be entertained, enlightened, and thoroughly charmed as Lucy reveals the secrets, stories, and splendours of Britain’s royal past.",
@@ -11021,8 +11023,8 @@
       "avgOccupancyPct": 11,
       "maxOccupancyPct": 11,
       "minOccupancyPct": 11,
-      "totalAvailable": 920,
-      "totalOccupied": 114,
+      "totalAvailable": 918,
+      "totalOccupied": 116,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -11479,8 +11481,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 469,
-      "totalOccupied": 565,
+      "totalAvailable": 467,
+      "totalOccupied": 567,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11523,8 +11525,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 157,
-      "totalOccupied": 877,
+      "totalAvailable": 154,
+      "totalOccupied": 880,
       "performancesWithData": 1
     },
     "popularityScore": 77,
@@ -11649,8 +11651,8 @@
       "avgOccupancyPct": 52,
       "maxOccupancyPct": 52,
       "minOccupancyPct": 52,
-      "totalAvailable": 499,
-      "totalOccupied": 535,
+      "totalAvailable": 494,
+      "totalOccupied": 540,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -11731,8 +11733,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 53,
-      "totalAvailable": 1832,
-      "totalOccupied": 4660,
+      "totalAvailable": 1835,
+      "totalOccupied": 4657,
       "performancesWithData": 6
     },
     "popularityScore": 58,

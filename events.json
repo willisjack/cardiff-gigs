@@ -1929,21 +1929,21 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 19,
+      "avgOccupancyPct": 24,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 7,
       "tierCounts": {
-        "GOOD AVAILABILITY": 6,
-        "MODERATE AVAILABILITY": 1
+        "MODERATE AVAILABILITY": 2,
+        "GOOD AVAILABILITY": 5
       }
     },
     "performances": [
       {
         "date": "Tue 2 Feb 2027, 7:30pm",
-        "availability": "GOOD AVAILABILITY",
-        "availabilityRange": "0-30%",
-        "availabilityEstimate": 15
+        "availability": "MODERATE AVAILABILITY",
+        "availabilityRange": "31-60%",
+        "availabilityEstimate": 46
       },
       {
         "date": "Wed 3 Feb 2027, 7:30pm",
@@ -4435,7 +4435,7 @@
         "GOOD AVAILABILITY": 1
       }
     },
-    "popularityScore": 9,
+    "popularityScore": 8,
     "popularityLabel": "Very low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1793802927268/TM-2426x1365.jpg",
@@ -4703,7 +4703,7 @@
         "availabilityEstimate": 15
       }
     ],
-    "popularityScore": 26,
+    "popularityScore": 25,
     "popularityLabel": "Low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1785752872002/8500_73_CATS_MOON_Cardiff_WhatsOn_1200x900px.jpg",
@@ -5978,8 +5978,8 @@
         "availabilityEstimate": 15
       }
     ],
-    "popularityScore": 15,
-    "popularityLabel": "Low demand",
+    "popularityScore": 14,
+    "popularityLabel": "Very low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1795531046004/AIC_1280x960px_Image_Cardiff.jpg",
       "https://images.baskercdn.com/wmc/media/v/1795531046004/AIC_1280x960px_Image_Cardiff.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
@@ -6515,7 +6515,7 @@
   },
   {
     "title": "Beauty And The Beast",
-    "date": "Saturday, 26 December 2026 – Sunday, 3 January 2027",
+    "date": "Sunday, 27 December 2026 – Sunday, 3 January 2027",
     "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
     "venue": "New Theatre Cardiff",
     "scrapedAt": "2026-09-04T15:35:21.448Z",
@@ -6527,7 +6527,7 @@
     "subVenue": "Main Auditorium",
     "promoter": "Trafalgar Tickets",
     "genre": "Pantomime",
-    "eventStartDate": "2026-12-26T14:00:00.000Z",
+    "eventStartDate": "2026-12-27T13:00:00.000Z",
     "eventEndDate": "2027-01-03T19:30:00.000Z",
     "imageUrls": [
       "https://images.ctfassets.net/le9bkneeoxws/7kOV14smgjzcfqBQffFRhJ/6bc261225fb774d29641bc2da99cbf27/1200x600_Cardiff_B_TB_V1__1_.jpg",
@@ -6542,15 +6542,15 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 81,
-      "totalAvailable": 596,
-      "totalOccupied": 4814,
+      "totalAvailable": 584,
+      "totalOccupied": 4826,
       "performancesWithData": 5
     },
     "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
-    "ticketPriceTo": 36,
+    "ticketPriceTo": 34,
     "subcategory": "Trafalgar Tickets > New Theatre Cardiff > What's On > Pantomime > Beauty And The Beast",
     "primaryCategory": "Comedy"
   },
@@ -6755,7 +6755,7 @@
       "totalOccupied": 1037,
       "performancesWithData": 1
     },
-    "popularityScore": 69,
+    "popularityScore": 68,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Murder, She Didn't Write at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Don your deerstalker, grab your magnifying glass and get your ‘finger of suspicion’ at the ready Cardiff! Degrees of Error, are bringing their multiple sell-out show for your sleuthing pleasure. They’ll create a classic murder mystery on-the-spot in this ingenious improvised comedy. You, the audience, become the author as the cast act out your very own Agatha Christie-inspired masterpiece live on stage. At each show this extraordinarily talented company use audience suggestions to create a unique, original and extremely comical murder mystery just for you. All you have to do... is solve it! Ms Gold poisoned at a synchronised swimming gala? Dr Blue exploded by cannon during a hot air balloon race? Professor Violet crushed to death at a Love Island recoupling? You decide! But will you guess whodunnit before the killer is revealed?",
@@ -6880,8 +6880,8 @@
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 73,
       "minOccupancyPct": 73,
-      "totalAvailable": 278,
-      "totalOccupied": 759,
+      "totalAvailable": 276,
+      "totalOccupied": 761,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -6968,11 +6968,11 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 72,
-      "totalAvailable": 742,
-      "totalOccupied": 2504,
+      "totalAvailable": 739,
+      "totalOccupied": 2507,
       "performancesWithData": 3
     },
-    "popularityScore": 63,
+    "popularityScore": 62,
     "popularityLabel": "High demand",
     "description": "Book your tickets to The Mousetrap at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Since 1952, Agatha Christie’s The Mousetrap has captivated the world with silent clues, shifting shadows and the best-kept secret in theatre history. Now, the record-breaking classic embarks on its 75th Anniversary Tour across the UK and Ireland. A shocking murder rattles London. Far from the chaos, a remote country guesthouse welcomes seven strangers seeking refuge. But when a police sergeant battles through a deadly snowstorm with a warning no one expects, it becomes clear the threat is already within their walls. Every whisper hides a clue. Every story masks a lie. And as suspicion tightens its grip, one question chills the room: Who among them is capable of murder? Step into Monkswell Manor and solve the great British murder mystery that has kept the world guessing for generations. This 75th anniversary tour boasts an impressive cast including Mark Curry (Wicked, The Woman in Black) and Marcia Lecky (Doctor Who, Ted Lasso).",
@@ -7040,16 +7040,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 91,
+    "availabilityEstimate": 92,
     "seatingAggregate": {
-      "avgOccupancyPct": 91,
-      "maxOccupancyPct": 91,
-      "minOccupancyPct": 91,
-      "totalAvailable": 91,
-      "totalOccupied": 943,
+      "avgOccupancyPct": 92,
+      "maxOccupancyPct": 92,
+      "minOccupancyPct": 92,
+      "totalAvailable": 85,
+      "totalOccupied": 949,
       "performancesWithData": 1
     },
-    "popularityScore": 66,
+    "popularityScore": 67,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Fascinating Aïda: Bawdacious! at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The world’s greatest cabaret troupe is back with a BRAND NEW SHOW! Devilishly funny and gloriously glamorous Dillie, Liza and Adèle, with Michael Roulston on piano, are back on the road following their hugely successful 40th Anniversary Tour. With brand new songs generated by human neural networks and using their combined deep-learning age of 278 years, they have data-mined their back catalogue to bring audiences their greatest, most sensationally analogue show ever! As the saying goes … when the world is going to sh*t, be sure to book tickets to see Fascinating Aïda!",
@@ -7117,13 +7117,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityEstimate": 82,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
-      "maxOccupancyPct": 83,
-      "minOccupancyPct": 83,
-      "totalAvailable": 177,
-      "totalOccupied": 857,
+      "avgOccupancyPct": 82,
+      "maxOccupancyPct": 82,
+      "minOccupancyPct": 82,
+      "totalAvailable": 181,
+      "totalOccupied": 853,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -7368,16 +7368,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 74,
+    "availabilityEstimate": 75,
     "seatingAggregate": {
-      "avgOccupancyPct": 74,
-      "maxOccupancyPct": 78,
+      "avgOccupancyPct": 75,
+      "maxOccupancyPct": 79,
       "minOccupancyPct": 71,
-      "totalAvailable": 1109,
-      "totalOccupied": 3219,
+      "totalAvailable": 1105,
+      "totalOccupied": 3223,
       "performancesWithData": 4
     },
-    "popularityScore": 57,
+    "popularityScore": 58,
     "popularityLabel": "High demand",
     "description": "Book your tickets to A Christmas Carol Goes Wrong  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The sell-out West End smash hit production of Christmas Carol Goes Wrong from the multi award-winning MISCHIEF, the team behind The Play That Goes Wrong and the BBC comedy series The Goes Wrong Show, is back on tour. The Cornley Amateur Drama Society return with tidings of chaos and joy, ready to tackle the Charles Dickens’ classic, A Christmas Carol. Battling miscommunication, delays to their set, actors missing in action and a growing feud over who will play the lead, it’s sure to be a disastrous take on the much-loved classic story of Ebenezer Scrooge. Will Cornley finally change their ways, or will their misfortunes wreak havoc yet again. Enjoy MISCHIEF’s festive slice of pure escapism at the worst production in Christmas past, present and yet to come! DON’T BE A SCROOGE, BOOK NOW! Runtime: 2hrs 20 mins including interval Age Guidance: 8+ Content Guidance: The production contains moderately bad language with some sexual references and innuendo. There are depictions of violence for comedic effect. The show includes a moment in act 2 with audience interaction.",
@@ -7531,8 +7531,8 @@
       "avgOccupancyPct": 70,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 70,
-      "totalAvailable": 314,
-      "totalOccupied": 720,
+      "totalAvailable": 312,
+      "totalOccupied": 722,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -7611,8 +7611,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 89,
-      "totalAvailable": 118,
-      "totalOccupied": 916,
+      "totalAvailable": 115,
+      "totalOccupied": 919,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -7781,8 +7781,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 82,
-      "totalAvailable": 322,
-      "totalOccupied": 1746,
+      "totalAvailable": 317,
+      "totalOccupied": 1751,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7822,8 +7822,8 @@
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 86,
-      "totalAvailable": 608,
-      "totalOccupied": 6052,
+      "totalAvailable": 606,
+      "totalOccupied": 6054,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -8058,8 +8058,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 74,
       "minOccupancyPct": 74,
-      "totalAvailable": 271,
-      "totalOccupied": 763,
+      "totalAvailable": 265,
+      "totalOccupied": 769,
       "performancesWithData": 1
     },
     "popularityScore": 40,
@@ -8099,8 +8099,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 67,
-      "totalAvailable": 1416,
-      "totalOccupied": 3994,
+      "totalAvailable": 1412,
+      "totalOccupied": 3998,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8343,8 +8343,8 @@
       "avgOccupancyPct": 19,
       "maxOccupancyPct": 22,
       "minOccupancyPct": 15,
-      "totalAvailable": 1690,
-      "totalOccupied": 378,
+      "totalAvailable": 1688,
+      "totalOccupied": 380,
       "performancesWithData": 2
     },
     "popularityScore": 12,
@@ -8831,13 +8831,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 58,
+    "availabilityEstimate": 59,
     "seatingAggregate": {
-      "avgOccupancyPct": 58,
-      "maxOccupancyPct": 58,
-      "minOccupancyPct": 58,
-      "totalAvailable": 430,
-      "totalOccupied": 604,
+      "avgOccupancyPct": 59,
+      "maxOccupancyPct": 59,
+      "minOccupancyPct": 59,
+      "totalAvailable": 428,
+      "totalOccupied": 606,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -9567,8 +9567,8 @@
       "avgOccupancyPct": 8,
       "maxOccupancyPct": 8,
       "minOccupancyPct": 8,
-      "totalAvailable": 955,
-      "totalOccupied": 79,
+      "totalAvailable": 949,
+      "totalOccupied": 85,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -9611,8 +9611,8 @@
       "avgOccupancyPct": 66,
       "maxOccupancyPct": 72,
       "minOccupancyPct": 61,
-      "totalAvailable": 1114,
-      "totalOccupied": 2132,
+      "totalAvailable": 1112,
+      "totalOccupied": 2134,
       "performancesWithData": 3
     },
     "popularityScore": 57,
@@ -9822,8 +9822,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 72,
-      "totalAvailable": 777,
-      "totalOccupied": 2329,
+      "totalAvailable": 776,
+      "totalOccupied": 2330,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -9996,7 +9996,7 @@
       "totalOccupied": 342,
       "performancesWithData": 1
     },
-    "popularityScore": 20,
+    "popularityScore": 19,
     "popularityLabel": "Low demand",
     "description": "Book your tickets to Uptown Funk at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Following Bruno Mars’ phenomenal Wembley Stadium run, selling more than half a million tickets, Uptown Funk brings the sound, style and swagger of one of the world’s biggest artists to the stage. Fronted by the UK’s leading Bruno Mars tribute artist and backed by an incredible live band, sensational singers and slick dancers, this is a full-scale concert experience packed with energy, musicianship and nonstop hits. Get ready for 24K Magic, Treasure, Locked Out of Heaven, That’s What I Like, Grenade, Marry You, Just the Way You Are, The Lazy Song, Silk Sonic’s Leave the Door Open, the latest hit I Just Might and, of course, the unstoppable Uptown Funk. Expect huge vocals, sharp choreography, dazzling production and all the feel-good energy of a Bruno Mars stadium show. Don’t believe us? Just watch.",
@@ -10801,8 +10801,8 @@
       "avgOccupancyPct": 37,
       "maxOccupancyPct": 37,
       "minOccupancyPct": 37,
-      "totalAvailable": 652,
-      "totalOccupied": 382,
+      "totalAvailable": 650,
+      "totalOccupied": 384,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -11059,8 +11059,8 @@
       "avgOccupancyPct": 21,
       "maxOccupancyPct": 21,
       "minOccupancyPct": 21,
-      "totalAvailable": 822,
-      "totalOccupied": 212,
+      "totalAvailable": 820,
+      "totalOccupied": 214,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -11306,8 +11306,8 @@
       "avgOccupancyPct": 63,
       "maxOccupancyPct": 63,
       "minOccupancyPct": 63,
-      "totalAvailable": 383,
-      "totalOccupied": 651,
+      "totalAvailable": 379,
+      "totalOccupied": 655,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -11388,8 +11388,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 226,
-      "totalOccupied": 808,
+      "totalAvailable": 227,
+      "totalOccupied": 807,
       "performancesWithData": 1
     },
     "popularityScore": 56,
@@ -11432,8 +11432,8 @@
       "avgOccupancyPct": 68,
       "maxOccupancyPct": 68,
       "minOccupancyPct": 68,
-      "totalAvailable": 329,
-      "totalOccupied": 705,
+      "totalAvailable": 327,
+      "totalOccupied": 707,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -11473,8 +11473,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 467,
-      "totalOccupied": 567,
+      "totalAvailable": 469,
+      "totalOccupied": 565,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11517,8 +11517,8 @@
       "avgOccupancyPct": 85,
       "maxOccupancyPct": 85,
       "minOccupancyPct": 85,
-      "totalAvailable": 159,
-      "totalOccupied": 875,
+      "totalAvailable": 157,
+      "totalOccupied": 877,
       "performancesWithData": 1
     },
     "popularityScore": 77,
@@ -11638,17 +11638,17 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 51,
+    "availabilityEstimate": 52,
     "seatingAggregate": {
-      "avgOccupancyPct": 51,
-      "maxOccupancyPct": 51,
-      "minOccupancyPct": 51,
-      "totalAvailable": 503,
-      "totalOccupied": 531,
+      "avgOccupancyPct": 52,
+      "maxOccupancyPct": 52,
+      "minOccupancyPct": 52,
+      "totalAvailable": 501,
+      "totalOccupied": 533,
       "performancesWithData": 1
     },
-    "popularityScore": 49,
-    "popularityLabel": "Moderate demand",
+    "popularityScore": 50,
+    "popularityLabel": "High demand",
     "description": "Book your tickets to David Olusoga: Meet the Victorians – Scandal & Sensation at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Beyond the clichés who were the Victorians? What was it like to live through their age of astonishing progress, but also shocking crime, grinding poverty, and private tragedy? The Victorians lived with bewildering change and endless scandal. There were invasion scares that sent respectable men out to drill with rifles, the first anti-vax riots, great moral crusades against drink and the pub, and a paranoia about the ‘criminal class’. They even feared that the invention of the bicycle would lead women to abandon their children and contract a condition called ‘bicycle face’! In this brand new show for 2027, David Olusoga explores the ordinary lives behind the big history, finding the darkness, the humour, and the humanity in them. Using art, photography, video, and Victorian antiques, he uncovers the triumphs, the fiascos, and the scandals that shaped Britain, in an age of technological and social upheaval that feels uncomfortably close to our own. Meet the people who made modern Britain, scandals and all.",
     "ticketPriceTo": 39.75,
@@ -11725,8 +11725,8 @@
       "avgOccupancyPct": 72,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 53,
-      "totalAvailable": 1847,
-      "totalOccupied": 4645,
+      "totalAvailable": 1844,
+      "totalOccupied": 4648,
       "performancesWithData": 6
     },
     "popularityScore": 57,
@@ -11887,13 +11887,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 85,
+    "availabilityEstimate": 86,
     "seatingAggregate": {
-      "avgOccupancyPct": 85,
+      "avgOccupancyPct": 86,
       "maxOccupancyPct": 88,
-      "minOccupancyPct": 82,
-      "totalAvailable": 311,
-      "totalOccupied": 1757,
+      "minOccupancyPct": 83,
+      "totalAvailable": 307,
+      "totalOccupied": 1761,
       "performancesWithData": 2
     },
     "popularityScore": 84,
@@ -17798,6 +17798,11 @@
     "venue": "Sherman Theatre",
     "scrapedAt": "2026-10-24T18:05:24.561Z",
     "details": "29 Jan - 13 Feb 2027",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "popularityScore": 80,
+    "popularityLabel": "Very high demand",
     "imageUrls": [
       "https://www.shermantheatre.co.uk/wp-content/uploads/2026/09/MONUMENT_DSC0471-2-1272x954.jpg"
     ],
@@ -18375,7 +18380,7 @@
   {
     "title": "👑 Buff Bingo Bottomless Drag Brunch",
     "date": "Saturday, 30 January 2027",
-    "eventStartDate": "2027-01-30",
+    "eventStartDate": "2027-01-30T12:00:00+00:00",
     "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
     "venue": "Stage & Stem",
     "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
@@ -18385,6 +18390,14 @@
     "ticketPriceFrom": 15,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £15",
+    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
+    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+    "imageUrls": [
+      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
+    ],
+    "eventEndDate": "2027-01-30T16:00:00+00:00",
     "primaryCategory": "Other"
   },
   {

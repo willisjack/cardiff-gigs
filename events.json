@@ -1307,28 +1307,6 @@
     "date": "Thursday, 28 January 2027"
   },
   {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
-  },
-  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1342,23 +1320,17 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 42,
+      "avgOccupancyPct": 40,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 23,
+      "performancesWithData": 22,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 8,
+        "LIMITED AVAILABILITY": 7,
         "MODERATE AVAILABILITY": 4,
         "GOOD AVAILABILITY": 11
       }
     },
     "performances": [
-      {
-        "date": "Tue 29 Dec 2026, 7:30pm",
-        "availability": "LIMITED AVAILABILITY",
-        "availabilityRange": "61-90%",
-        "availabilityEstimate": 76
-      },
       {
         "date": "Wed 30 Dec 2026, 2:30pm",
         "availability": "LIMITED AVAILABILITY",
@@ -1505,6 +1477,28 @@
     "primaryCategory": "Musical Theatre"
   },
   {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "BARRYLESQUE (OH! It's A Parody!)",
     "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
     "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
@@ -1522,18 +1516,12 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 5,
+      "performancesWithData": 4,
       "tierCounts": {
-        "SOLD OUT": 5
+        "SOLD OUT": 4
       }
     },
     "performances": [
-      {
-        "date": "Tue 29 Dec 2026, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
       {
         "date": "Wed 30 Dec 2026, 8:30pm",
         "availability": "SOLD OUT",
@@ -6524,16 +6512,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 92,
+    "availabilityEstimate": 91,
     "seatingAggregate": {
-      "avgOccupancyPct": 92,
-      "maxOccupancyPct": 98,
-      "minOccupancyPct": 85,
-      "totalAvailable": 452,
-      "totalOccupied": 4952,
+      "avgOccupancyPct": 91,
+      "maxOccupancyPct": 97,
+      "minOccupancyPct": 86,
+      "totalAvailable": 485,
+      "totalOccupied": 4925,
       "performancesWithData": 5
     },
-    "popularityScore": 69,
+    "popularityScore": 68,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
@@ -6906,13 +6894,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 65,
+    "availabilityEstimate": 66,
     "seatingAggregate": {
-      "avgOccupancyPct": 65,
-      "maxOccupancyPct": 65,
-      "minOccupancyPct": 65,
-      "totalAvailable": 359,
-      "totalOccupied": 681,
+      "avgOccupancyPct": 66,
+      "maxOccupancyPct": 66,
+      "minOccupancyPct": 66,
+      "totalAvailable": 355,
+      "totalOccupied": 685,
       "performancesWithData": 1
     },
     "popularityScore": 33,
@@ -6955,8 +6943,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 73,
-      "totalAvailable": 709,
-      "totalOccupied": 2537,
+      "totalAvailable": 705,
+      "totalOccupied": 2541,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -7032,8 +7020,8 @@
       "avgOccupancyPct": 93,
       "maxOccupancyPct": 93,
       "minOccupancyPct": 93,
-      "totalAvailable": 72,
-      "totalOccupied": 962,
+      "totalAvailable": 69,
+      "totalOccupied": 965,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -7196,8 +7184,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 246,
-      "totalOccupied": 788,
+      "totalAvailable": 244,
+      "totalOccupied": 790,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -7360,8 +7348,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 72,
-      "totalAvailable": 1089,
-      "totalOccupied": 3239,
+      "totalAvailable": 1085,
+      "totalOccupied": 3243,
       "performancesWithData": 4
     },
     "popularityScore": 58,
@@ -7401,8 +7389,8 @@
       "avgOccupancyPct": 93,
       "maxOccupancyPct": 93,
       "minOccupancyPct": 93,
-      "totalAvailable": 76,
-      "totalOccupied": 958,
+      "totalAvailable": 74,
+      "totalOccupied": 960,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7485,8 +7473,8 @@
       "avgOccupancyPct": 100,
       "maxOccupancyPct": 100,
       "minOccupancyPct": 100,
-      "totalAvailable": 1,
-      "totalOccupied": 1031,
+      "totalAvailable": 0,
+      "totalOccupied": 1032,
       "performancesWithData": 1
     },
     "popularityScore": 80,
@@ -7526,8 +7514,8 @@
       "avgOccupancyPct": 70,
       "maxOccupancyPct": 70,
       "minOccupancyPct": 70,
-      "totalAvailable": 310,
-      "totalOccupied": 724,
+      "totalAvailable": 308,
+      "totalOccupied": 726,
       "performancesWithData": 1
     },
     "popularityScore": 49,
@@ -7606,8 +7594,8 @@
       "avgOccupancyPct": 89,
       "maxOccupancyPct": 89,
       "minOccupancyPct": 89,
-      "totalAvailable": 111,
-      "totalOccupied": 923,
+      "totalAvailable": 109,
+      "totalOccupied": 925,
       "performancesWithData": 1
     },
     "popularityScore": 50,
@@ -7647,8 +7635,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 86,
       "minOccupancyPct": 86,
-      "totalAvailable": 142,
-      "totalOccupied": 898,
+      "totalAvailable": 141,
+      "totalOccupied": 899,
       "performancesWithData": 1
     },
     "popularityScore": 45,
@@ -7733,13 +7721,13 @@
     "availabilityEstimate": 78,
     "seatingAggregate": {
       "avgOccupancyPct": 78,
-      "maxOccupancyPct": 82,
+      "maxOccupancyPct": 83,
       "minOccupancyPct": 71,
-      "totalAvailable": 705,
-      "totalOccupied": 2541,
+      "totalAvailable": 702,
+      "totalOccupied": 2544,
       "performancesWithData": 3
     },
-    "popularityScore": 61,
+    "popularityScore": 62,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Before I Go To Sleep at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Memories lie… people do too. Acclaimed actor, author and podcaster Giovanna Fletcher and much loved stage and screen favourite Tom Chambers star in the world stage premiere of Before I Go To Sleep. Based on the international bestselling novel that became a hit film starring Nicole Kidman and Colin Firth, this thrilling new adaptation comes to Cardiff. Christine appears to have an idyllic life… with one terrible exception. Every night, when she goes to sleep, she loses her memory. Every morning she wakes up remembering nothing from the last 20 years of her life — not even the loving husband lying next to her. As she desperately tries to piece her life back together, hidden and terrifying truths begin to emerge, forcing her to question everything. Adapted for the stage by Rachel Wagstaff and directed by Loveday Ingram, the team behind the hugely successful stage adaptation of The Girl on the Train, this tense, fast-paced, psychological thriller explores the fragile vulnerability of memory, identity and trust, with twists and turns that will keep you gripped until its shocking climax. PG 15+. This production contains some strong language and some scenes that depict traumatic events, physical altercation and psychological manipulation. Please contact https://trafalgartickets.com/new-theatre-cardiff/en-GB/contact-us if you have any concerns.",
@@ -7775,9 +7763,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 87,
-      "minOccupancyPct": 84,
-      "totalAvailable": 296,
-      "totalOccupied": 1772,
+      "minOccupancyPct": 85,
+      "totalAvailable": 292,
+      "totalOccupied": 1776,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7816,9 +7804,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 91,
       "maxOccupancyPct": 96,
-      "minOccupancyPct": 86,
-      "totalAvailable": 589,
-      "totalOccupied": 6071,
+      "minOccupancyPct": 87,
+      "totalAvailable": 582,
+      "totalOccupied": 6078,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -8253,8 +8241,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 92,
       "minOccupancyPct": 92,
-      "totalAvailable": 86,
-      "totalOccupied": 948,
+      "totalAvailable": 84,
+      "totalOccupied": 950,
       "performancesWithData": 1
     },
     "popularityScore": 65,
@@ -8379,8 +8367,8 @@
       "avgOccupancyPct": 99,
       "maxOccupancyPct": 99,
       "minOccupancyPct": 99,
-      "totalAvailable": 11,
-      "totalOccupied": 1023,
+      "totalAvailable": 7,
+      "totalOccupied": 1027,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -8749,8 +8737,8 @@
       "avgOccupancyPct": 47,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 47,
-      "totalAvailable": 553,
-      "totalOccupied": 481,
+      "totalAvailable": 551,
+      "totalOccupied": 483,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -8916,8 +8904,8 @@
       "avgOccupancyPct": 57,
       "maxOccupancyPct": 57,
       "minOccupancyPct": 57,
-      "totalAvailable": 445,
-      "totalOccupied": 589,
+      "totalAvailable": 443,
+      "totalOccupied": 591,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -8998,8 +8986,8 @@
       "avgOccupancyPct": 40,
       "maxOccupancyPct": 40,
       "minOccupancyPct": 40,
-      "totalAvailable": 623,
-      "totalOccupied": 411,
+      "totalAvailable": 621,
+      "totalOccupied": 413,
       "performancesWithData": 1
     },
     "popularityScore": 29,
@@ -9039,8 +9027,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 165,
-      "totalOccupied": 869,
+      "totalAvailable": 163,
+      "totalOccupied": 871,
       "performancesWithData": 1
     },
     "popularityScore": 51,
@@ -9121,8 +9109,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 64,
-      "totalAvailable": 1572,
-      "totalOccupied": 3838,
+      "totalAvailable": 1570,
+      "totalOccupied": 3840,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -9162,8 +9150,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 169,
-      "totalOccupied": 865,
+      "totalAvailable": 167,
+      "totalOccupied": 867,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -9398,16 +9386,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 73,
+    "availabilityEstimate": 72,
     "seatingAggregate": {
-      "avgOccupancyPct": 73,
-      "maxOccupancyPct": 73,
-      "minOccupancyPct": 73,
-      "totalAvailable": 283,
-      "totalOccupied": 751,
+      "avgOccupancyPct": 72,
+      "maxOccupancyPct": 72,
+      "minOccupancyPct": 72,
+      "totalAvailable": 285,
+      "totalOccupied": 749,
       "performancesWithData": 1
     },
-    "popularityScore": 42,
+    "popularityScore": 41,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Henry Paker: Pencil Case at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Little Wander presents… Henry Paker: Pencil Case A new genre-defying show from Henry Paker, combining razor-sharp stand-up with live illustration. You’ve looked behind a Wizard’s Curtain. You’ve visited a sausage factory. Do you dare to gaze inside a cartoonist’s pencil case? Leave your preconceptions about comedy/illustration at the door and expect to find them in an absolute state on the way out. Henry Paker is an award-winning comedian, writer, podcaster, illustrator and cartoonist whose work spans television, radio, books and animation. As heard on Three Bean Salad podcast. As seen on The Last Leg and Russell Howard’s Good News. Writer for Would I Lie To You?, 8 Out Of 10 Cats, Mock The Week & many more! Cartoons as seen in Joe Wilkinson: My Autobiography, Kay’s Anatomy, The Times, The Observer, The Spectator and Prospect.",
@@ -9562,8 +9550,8 @@
       "avgOccupancyPct": 9,
       "maxOccupancyPct": 9,
       "minOccupancyPct": 9,
-      "totalAvailable": 946,
-      "totalOccupied": 88,
+      "totalAvailable": 944,
+      "totalOccupied": 90,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -9691,8 +9679,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 81,
-      "totalAvailable": 199,
-      "totalOccupied": 835,
+      "totalAvailable": 195,
+      "totalOccupied": 839,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -9812,13 +9800,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 75,
+    "availabilityEstimate": 76,
     "seatingAggregate": {
-      "avgOccupancyPct": 75,
+      "avgOccupancyPct": 76,
       "maxOccupancyPct": 81,
-      "minOccupancyPct": 72,
-      "totalAvailable": 758,
-      "totalOccupied": 2348,
+      "minOccupancyPct": 73,
+      "totalAvailable": 754,
+      "totalOccupied": 2352,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10249,7 +10237,7 @@
       "totalOccupied": 643,
       "performancesWithData": 1
     },
-    "popularityScore": 48,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to The Illegal Eagles - Their Greatest Hits Tour 2027  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The Illegal Eagles return in 2027 with their brand new ‘Their Greatest Hits’ Tour, celebrating the legendary Eagles album Their Greatest Hits (1971–1975) - the record that became the first album ever to achieve quadruple platinum status and remains one of the biggest-selling albums of all time. For this special tour, audiences will experience the iconic album performed in its entirety, bringing timeless songs such as Take It Easy, Lyin’ Eyes, One of These Nights, and Desperado to life on stage. Alongside the full album performance, the show features favourites from across the Eagles’ remarkable catalogue, including Hotel California, Life in the Fast Lane, and many more. With decades of experience, exceptional musicianship, and a deep love for this legendary music, The Illegal Eagles deliver a stunning live concert experience. It’s an unforgettable evening of nostalgia and pure musical magic that continues to captivate fans old and new.",
@@ -10796,8 +10784,8 @@
       "avgOccupancyPct": 38,
       "maxOccupancyPct": 38,
       "minOccupancyPct": 38,
-      "totalAvailable": 643,
-      "totalOccupied": 391,
+      "totalAvailable": 641,
+      "totalOccupied": 393,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -11257,8 +11245,8 @@
       "avgOccupancyPct": 40,
       "maxOccupancyPct": 40,
       "minOccupancyPct": 40,
-      "totalAvailable": 619,
-      "totalOccupied": 415,
+      "totalAvailable": 617,
+      "totalOccupied": 417,
       "performancesWithData": 1
     },
     "popularityScore": 26,
@@ -11427,8 +11415,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 323,
-      "totalOccupied": 711,
+      "totalAvailable": 319,
+      "totalOccupied": 715,
       "performancesWithData": 1
     },
     "popularityScore": 46,
@@ -11638,8 +11626,8 @@
       "avgOccupancyPct": 55,
       "maxOccupancyPct": 55,
       "minOccupancyPct": 55,
-      "totalAvailable": 467,
-      "totalOccupied": 567,
+      "totalAvailable": 468,
+      "totalOccupied": 566,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11719,9 +11707,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 73,
       "maxOccupancyPct": 84,
-      "minOccupancyPct": 57,
-      "totalAvailable": 1763,
-      "totalOccupied": 4729,
+      "minOccupancyPct": 58,
+      "totalAvailable": 1747,
+      "totalOccupied": 4745,
       "performancesWithData": 6
     },
     "popularityScore": 58,
@@ -17089,12 +17077,12 @@
     "scrapedAt": "2026-11-13T11:05:38.034Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
     "description": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciting talent in the underground scene. Once again we will be hosting 18 bands across 3 stages, both rooms in Clwb Ifor Bach alongside Fuel Rock Club. Taking place on Saturday, April 24th, 2027.\n\nWe are excited to announce our headliner for Noizzefest 2027, Lake Malice. The duo have been on an unstoppable rise since their formation in 2021, culminating in this year's debut full length record, ‘I Wanna Know If It's Real'. And now Noizze welcomes them to bring their contagious energy to Cardiff for one night in April.\n\nAlongside Lake Malice, we welcome the wall of noise in a duo that is Kulk, who released one of the underground's albums of the year. In addition, The Sound Of Modesty, Skin Failure, Phantom Lane & Break Fifty join the lineup alongside the previously announced bands: Ronker, Beyond Extinction, Dye, Breichiau Hir, AARONSON, Sans Froid & De Lour.\n\nThe final 5 bands will be announced in the New Year, as well as full stage splits & times.\n\nTickets are on sale now via DICE for £34 + booking fees.\n\nIf you have any accessibility questions, please email us at business@noizze.co.uk\n\nWe are proud to again be partnering with TJP Tours/TJP Merchandise.\n\nPoster Design by Laurence Crow.",
-    "shortDescription": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciti...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=1329%2C0%2C3248%2C5906",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C0%2C5906%2C5906",
-      "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://clwb.net/wp-content/uploads/2026/09/Noizzefest-website-320x160.jpg"
     ],
     "eventStartDate": "2027-04-24T13:00:00+01:00",
@@ -18448,7 +18436,7 @@
   {
     "title": "👑 Buff Bingo Bottomless Drag Brunch",
     "date": "Saturday, 30 January 2027",
-    "eventStartDate": "2027-01-30",
+    "eventStartDate": "2027-01-30T12:00:00+00:00",
     "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
     "venue": "Stage & Stem",
     "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
@@ -18458,6 +18446,14 @@
     "ticketPriceFrom": 15,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £15",
+    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
+    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+    "imageUrls": [
+      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
+      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
+    ],
+    "eventEndDate": "2027-01-30T16:00:00+00:00",
     "primaryCategory": "Other"
   },
   {
@@ -18561,7 +18557,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 5 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798482297216"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798571764246"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18577,7 +18573,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff and Laura Kendrick on Friday, January 8 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2035812167094338",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798482297217"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798571764247"
     ],
     "primaryCategory": "Musical Theatre"
   },
@@ -18593,7 +18589,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, January 9 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1798482297218"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1798571764249"
     ],
     "primaryCategory": "Other"
   },
@@ -18609,7 +18605,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 10 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798482297215"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798571764248"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18628,7 +18624,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 12 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798482297221"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798571764249"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18644,7 +18640,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 15 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4645519179037092",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798482297220"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798571764250"
     ],
     "primaryCategory": "Other"
   },
@@ -18660,7 +18656,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 17 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1798482297219"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1798571764252"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18679,7 +18675,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 19 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798482297219"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798571764251"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18695,7 +18691,7 @@
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 22 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798482297222"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798571764252"
     ],
     "primaryCategory": "Other"
   },
@@ -18711,7 +18707,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 24 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798482297223"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798571764255"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18730,7 +18726,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 26 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798482297225"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798571764254"
     ],
     "primaryCategory": "Comedy"
   },
@@ -18746,7 +18742,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 31 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798482297224"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798571764253"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",

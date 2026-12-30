@@ -279,22 +279,22 @@
     "scrapedAt": "2026-11-24T15:21:27.862Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
     "description": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their new album 'No Refunds'\n\nVenue age restriction: 14+ under 16s accompanied by adult 18+\n\nGeneral Admission tickets do NOT come with an album.\n\nPlease note this is an album release show so performances are usually around 45min.\n\nAll CD/LP purchases will be shipped at release from Jan 15th 2027 via Second Class Mail. Please note we can only ship to the UK so sales for this event are strictly restricted to this territory.\n\nTicket transfer will be off for this event to avoid any shipping issues. Please purchase separate tickets if you're not planning to attend together.\n\nMore product information can be found HERE >> https://www.roughtrade.com/product/lambrini-girls/no-refunds",
-    "shortDescription": "Rough Trade is very excited to present an outstore performance from Lambrini Girls at The Globe (Cardiff). This unique event celebrates the release of their ...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=132%2C0%2C1237%2C2249",
       "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C607%2C1500%2C1500",
-      "https://dice-media.imgix.net/attachments/2026-11-20/288c9259-e0ac-465d-9a16-468f3058db28.jpg?rect=0%2C675%2C1500%2C900&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://www.globecardiff.co.uk/wp-content/uploads/2026/11/288c9259-e0ac-465d-9a16-468f3058db28.avif"
     ],
     "eventStartDate": "2027-01-17T19:00:00+00:00",
     "eventEndDate": "2027-01-17T23:00:00+00:00",
     "ticketPriceFrom": 25.24,
-    "ticketPriceTo": 43.89,
+    "ticketPriceTo": 25.24,
     "ticketCurrency": "GBP",
     "primaryCategory": "Music",
     "date": "Sunday, 17 January 2027",
-    "ticketPriceLabel": "£25.24–£43.89"
+    "ticketPriceLabel": "£25.24"
   },
   {
     "title": "TYGERS OF PAN TANG",
@@ -1307,28 +1307,6 @@
     "date": "Thursday, 28 January 2027"
   },
   {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
-  },
-  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1342,23 +1320,17 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 37,
+      "avgOccupancyPct": 36,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 21,
+      "performancesWithData": 20,
       "tierCounts": {
-        "MODERATE AVAILABILITY": 5,
         "LIMITED AVAILABILITY": 5,
+        "MODERATE AVAILABILITY": 4,
         "GOOD AVAILABILITY": 11
       }
     },
     "performances": [
-      {
-        "date": "Wed 30 Dec 2026, 7:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
-      },
       {
         "date": "Thu 31 Dec 2026, 2:00pm",
         "availability": "LIMITED AVAILABILITY",
@@ -1510,18 +1482,12 @@
       "avgOccupancyPct": 100,
       "minOccupancyPct": 100,
       "maxOccupancyPct": 100,
-      "performancesWithData": 4,
+      "performancesWithData": 3,
       "tierCounts": {
-        "SOLD OUT": 4
+        "SOLD OUT": 3
       }
     },
     "performances": [
-      {
-        "date": "Wed 30 Dec 2026, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
       {
         "date": "Thu 31 Dec 2026, 3:30pm",
         "availability": "SOLD OUT",
@@ -1553,6 +1519,28 @@
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£3",
     "primaryCategory": "Comedy"
+  },
+  {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
   },
   {
     "title": "Tchaikovsky 5",
@@ -6504,19 +6492,19 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/1jTPVBizXbF66vdHZncBJC/597a9df52dac5e922c676545771bd766/1080x1080_Cardiff_B_TB_V2.jpg?w=2048&fm=webp&q=75"
     ],
-    "availability": "SOLD OUT - SELLING FAST",
+    "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 93,
+    "availabilityEstimate": 92,
     "seatingAggregate": {
-      "avgOccupancyPct": 93,
-      "maxOccupancyPct": 100,
-      "minOccupancyPct": 89,
-      "totalAvailable": 372,
-      "totalOccupied": 5038,
-      "performancesWithData": 5
+      "avgOccupancyPct": 92,
+      "maxOccupancyPct": 95,
+      "minOccupancyPct": 88,
+      "totalAvailable": 364,
+      "totalOccupied": 3964,
+      "performancesWithData": 4
     },
-    "popularityScore": 80,
-    "popularityLabel": "Very high demand",
+    "popularityScore": 63,
+    "popularityLabel": "High demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
     "ticketPriceTo": 34,
@@ -6627,13 +6615,13 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 82,
+    "availabilityEstimate": 83,
     "seatingAggregate": {
-      "avgOccupancyPct": 82,
-      "maxOccupancyPct": 82,
-      "minOccupancyPct": 82,
-      "totalAvailable": 182,
-      "totalOccupied": 854,
+      "avgOccupancyPct": 83,
+      "maxOccupancyPct": 83,
+      "minOccupancyPct": 83,
+      "totalAvailable": 178,
+      "totalOccupied": 858,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -6932,13 +6920,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 78,
+    "availabilityEstimate": 79,
     "seatingAggregate": {
-      "avgOccupancyPct": 78,
+      "avgOccupancyPct": 79,
       "maxOccupancyPct": 88,
-      "minOccupancyPct": 73,
-      "totalAvailable": 698,
-      "totalOccupied": 2548,
+      "minOccupancyPct": 74,
+      "totalAvailable": 690,
+      "totalOccupied": 2556,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -7014,8 +7002,8 @@
       "avgOccupancyPct": 94,
       "maxOccupancyPct": 94,
       "minOccupancyPct": 94,
-      "totalAvailable": 67,
-      "totalOccupied": 967,
+      "totalAvailable": 63,
+      "totalOccupied": 971,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -7135,8 +7123,8 @@
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 82,
-      "totalAvailable": 187,
-      "totalOccupied": 853,
+      "totalAvailable": 184,
+      "totalOccupied": 856,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -7255,16 +7243,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "40-50%",
-    "availabilityEstimate": 42,
+    "availabilityEstimate": 43,
     "seatingAggregate": {
-      "avgOccupancyPct": 42,
-      "maxOccupancyPct": 42,
-      "minOccupancyPct": 42,
-      "totalAvailable": 595,
-      "totalOccupied": 439,
+      "avgOccupancyPct": 43,
+      "maxOccupancyPct": 43,
+      "minOccupancyPct": 43,
+      "totalAvailable": 594,
+      "totalOccupied": 440,
       "performancesWithData": 1
     },
-    "popularityScore": 23,
+    "popularityScore": 24,
     "popularityLabel": "Low demand",
     "description": "Book your tickets to Ukrainian National Opera: Tosca at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Music by Giacomo Puccini Sung in Italian with English Surtitles Set against the magnificent backdrop of Rome, Puccini’s Tosca is one of the most thrilling and dramatic operas ever written. Combining romance, political intrigue and extraordinary music, it remains one of the most popular works in the operatic repertoire and one of the greatest nights out in live theatre. The opera follows the celebrated singer Floria Tosca and her lover, the artist Mario Cavaradossi, as they are drawn into a dangerous world of suspicion, corruption and control. When Cavaradossi becomes involved with an escaped political prisoner, both lovers fall into the hands of the ruthless Baron Scarpia, a man determined to possess Tosca and destroy anyone who stands in his way. As jealousy, passion and power collide, Tosca is forced to make an impossible choice between love and survival. The result is a gripping story of sacrifice, betrayal and destiny, building towards one of the most unforgettable finales in all opera. Puccini’s score is a masterpiece of theatrical intensity, filled with soaring melody, dramatic orchestral writing and moments of extraordinary emotional power. Featuring the immortal aria Vissi d’arte, Tosca offers some of the most passionate and memorable music ever composed. This spectacular production by the Dnipro Opera features lavish costumes, impressive sets, outstanding international soloists and the full richness of a live orchestra, bringing Puccini’s masterpiece vividly to life. A thrilling evening of romance, suspense and unforgettable music.",
@@ -7342,8 +7330,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 73,
-      "totalAvailable": 1062,
-      "totalOccupied": 3266,
+      "totalAvailable": 1057,
+      "totalOccupied": 3271,
       "performancesWithData": 4
     },
     "popularityScore": 59,
@@ -7383,8 +7371,8 @@
       "avgOccupancyPct": 93,
       "maxOccupancyPct": 93,
       "minOccupancyPct": 93,
-      "totalAvailable": 74,
-      "totalOccupied": 960,
+      "totalAvailable": 72,
+      "totalOccupied": 962,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -7758,8 +7746,8 @@
       "avgOccupancyPct": 86,
       "maxOccupancyPct": 87,
       "minOccupancyPct": 85,
-      "totalAvailable": 292,
-      "totalOccupied": 1776,
+      "totalAvailable": 287,
+      "totalOccupied": 1781,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -8035,8 +8023,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 75,
-      "totalAvailable": 258,
-      "totalOccupied": 776,
+      "totalAvailable": 254,
+      "totalOccupied": 780,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -8076,8 +8064,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 79,
       "minOccupancyPct": 69,
-      "totalAvailable": 1352,
-      "totalOccupied": 4058,
+      "totalAvailable": 1347,
+      "totalOccupied": 4063,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8117,8 +8105,8 @@
       "avgOccupancyPct": 33,
       "maxOccupancyPct": 33,
       "minOccupancyPct": 33,
-      "totalAvailable": 696,
-      "totalOccupied": 338,
+      "totalAvailable": 693,
+      "totalOccupied": 341,
       "performancesWithData": 1
     },
     "popularityScore": 18,
@@ -8276,8 +8264,8 @@
       "avgOccupancyPct": 48,
       "maxOccupancyPct": 48,
       "minOccupancyPct": 48,
-      "totalAvailable": 553,
-      "totalOccupied": 505,
+      "totalAvailable": 551,
+      "totalOccupied": 507,
       "performancesWithData": 1
     },
     "popularityScore": 28,
@@ -8813,8 +8801,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 59,
       "minOccupancyPct": 59,
-      "totalAvailable": 427,
-      "totalOccupied": 607,
+      "totalAvailable": 428,
+      "totalOccupied": 606,
       "performancesWithData": 1
     },
     "popularityScore": 35,
@@ -9062,8 +9050,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 320,
-      "totalOccupied": 714,
+      "totalAvailable": 319,
+      "totalOccupied": 715,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -9144,8 +9132,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 167,
-      "totalOccupied": 867,
+      "totalAvailable": 166,
+      "totalOccupied": 868,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -9270,8 +9258,8 @@
       "avgOccupancyPct": 96,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 96,
-      "totalAvailable": 43,
-      "totalOccupied": 991,
+      "totalAvailable": 41,
+      "totalOccupied": 993,
       "performancesWithData": 1
     },
     "popularityScore": 74,
@@ -9629,8 +9617,8 @@
       "avgOccupancyPct": 21,
       "maxOccupancyPct": 21,
       "minOccupancyPct": 21,
-      "totalAvailable": 820,
-      "totalOccupied": 214,
+      "totalAvailable": 818,
+      "totalOccupied": 216,
       "performancesWithData": 1
     },
     "popularityScore": 12,
@@ -9673,8 +9661,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 81,
-      "totalAvailable": 195,
-      "totalOccupied": 839,
+      "totalAvailable": 193,
+      "totalOccupied": 841,
       "performancesWithData": 1
     },
     "popularityScore": 67,
@@ -9714,8 +9702,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 74,
       "minOccupancyPct": 74,
-      "totalAvailable": 271,
-      "totalOccupied": 763,
+      "totalAvailable": 274,
+      "totalOccupied": 760,
       "performancesWithData": 1
     },
     "popularityScore": 62,
@@ -9797,10 +9785,10 @@
     "availabilityEstimate": 76,
     "seatingAggregate": {
       "avgOccupancyPct": 76,
-      "maxOccupancyPct": 81,
+      "maxOccupancyPct": 82,
       "minOccupancyPct": 73,
-      "totalAvailable": 752,
-      "totalOccupied": 2354,
+      "totalAvailable": 745,
+      "totalOccupied": 2361,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10392,8 +10380,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 78,
       "minOccupancyPct": 78,
-      "totalAvailable": 232,
-      "totalOccupied": 802,
+      "totalAvailable": 230,
+      "totalOccupied": 804,
       "performancesWithData": 1
     },
     "popularityScore": 64,
@@ -10480,8 +10468,8 @@
       "avgOccupancyPct": 67,
       "maxOccupancyPct": 67,
       "minOccupancyPct": 67,
-      "totalAvailable": 346,
-      "totalOccupied": 688,
+      "totalAvailable": 344,
+      "totalOccupied": 690,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -10691,8 +10679,8 @@
       "avgOccupancyPct": 11,
       "maxOccupancyPct": 11,
       "minOccupancyPct": 11,
-      "totalAvailable": 923,
-      "totalOccupied": 111,
+      "totalAvailable": 921,
+      "totalOccupied": 113,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -10902,8 +10890,8 @@
       "avgOccupancyPct": 81,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 81,
-      "totalAvailable": 201,
-      "totalOccupied": 833,
+      "totalAvailable": 199,
+      "totalOccupied": 835,
       "performancesWithData": 1
     },
     "popularityScore": 70,
@@ -10943,8 +10931,8 @@
       "avgOccupancyPct": 46,
       "maxOccupancyPct": 49,
       "minOccupancyPct": 41,
-      "totalAvailable": 2361,
-      "totalOccupied": 1967,
+      "totalAvailable": 2357,
+      "totalOccupied": 1971,
       "performancesWithData": 4
     },
     "popularityScore": 45,
@@ -11319,8 +11307,8 @@
       "avgOccupancyPct": 64,
       "maxOccupancyPct": 64,
       "minOccupancyPct": 64,
-      "totalAvailable": 375,
-      "totalOccupied": 659,
+      "totalAvailable": 373,
+      "totalOccupied": 661,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -11439,17 +11427,17 @@
       "https://images.ctfassets.net/le9bkneeoxws/4LS3N6N0rq2XxT2LVfCtlz/ea3607e12be60be21826afd54dd127d4/Wankernomics_square_600x600_L__2_.jpg?w=2048&fm=webp&q=70"
     ],
     "availability": "GOOD - SELLING FAST",
-    "availabilityRange": "60-70%",
-    "availabilityEstimate": 69,
+    "availabilityRange": "70-80%",
+    "availabilityEstimate": 70,
     "seatingAggregate": {
-      "avgOccupancyPct": 69,
-      "maxOccupancyPct": 69,
-      "minOccupancyPct": 69,
-      "totalAvailable": 317,
-      "totalOccupied": 717,
+      "avgOccupancyPct": 70,
+      "maxOccupancyPct": 70,
+      "minOccupancyPct": 70,
+      "totalAvailable": 315,
+      "totalOccupied": 719,
       "performancesWithData": 1
     },
-    "popularityScore": 46,
+    "popularityScore": 47,
     "popularityLabel": "Moderate demand",
     "description": "Two management consultants have 60 minutes to defuse a bomb using only their consulting skills.",
     "shortDescription": "Dubbed “the Workplace Comedy Phenomenon” by the Financial Times and “way too relatable” by audiences across the globe, Australia’s favourite workplace wankers are back with a brand new show: a razor-sharp satire about corporate bullshittery, workplace bureaucracy and actioning time-sensitive deliverables in a complex, fast-paced environment. Stuck in an important meeting, James and Charles discover a ticking time bomb that could endanger their lives, or worse, their bonuses. Armed with nothing but a strategic framework, a PowerPoint and a purpose statement, they must defuse it before time runs out. With over 100 million views online, a Sunday Times best-selling book and sell-out shows across Australia and the UK, Wankernomics has become the must-see act for anyone who has ever had a job. Warning: This show includes phrases such as “value-added outcomes” and “cross functional initiatives” which may be offensive to some audience members. About Wankernomics James Schloeffel and Charles Firth founded Wankernomics in 2023 as a way to help ordinary people navigate the modern workplace, and as a way for James to work through his unresolved issues after more than a decade working in the corporate world. Since then they’ve packed out venues across Australia and the UK, notched up over 100 million views online, written a Sunday Times bestselling book and launched a UK top-ten podcast. Some would say they’re smashing it right now. They’d say they’re delivering on key outcomes with impact across the comedy ecosystem.",
@@ -11570,9 +11558,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 65,
       "maxOccupancyPct": 67,
-      "minOccupancyPct": 62,
-      "totalAvailable": 1144,
-      "totalOccupied": 2102,
+      "minOccupancyPct": 63,
+      "totalAvailable": 1140,
+      "totalOccupied": 2106,
       "performancesWithData": 3
     },
     "popularityScore": 64,
@@ -11731,15 +11719,15 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/peter-pan-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/1uCN0GLizBoYfZHiFnN3h8/24de60c6f9fb59020dfa2076aeba677d/Peter_Pan_Cardiff_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "GOOD - SELLING FAST",
+    "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "70-80%",
     "availabilityEstimate": 74,
     "seatingAggregate": {
       "avgOccupancyPct": 74,
-      "maxOccupancyPct": 84,
+      "maxOccupancyPct": 85,
       "minOccupancyPct": 60,
-      "totalAvailable": 1730,
-      "totalOccupied": 4762,
+      "totalAvailable": 1708,
+      "totalOccupied": 4784,
       "performancesWithData": 6
     },
     "popularityScore": 58,
@@ -11905,8 +11893,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 90,
       "minOccupancyPct": 84,
-      "totalAvailable": 270,
-      "totalOccupied": 1798,
+      "totalAvailable": 268,
+      "totalOccupied": 1800,
       "performancesWithData": 2
     },
     "popularityScore": 86,
@@ -11941,16 +11929,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 80,
+    "availabilityEstimate": 81,
     "seatingAggregate": {
-      "avgOccupancyPct": 80,
-      "maxOccupancyPct": 80,
-      "minOccupancyPct": 80,
-      "totalAvailable": 204,
-      "totalOccupied": 830,
+      "avgOccupancyPct": 81,
+      "maxOccupancyPct": 81,
+      "minOccupancyPct": 81,
+      "totalAvailable": 200,
+      "totalOccupied": 834,
       "performancesWithData": 1
     },
-    "popularityScore": 56,
+    "popularityScore": 57,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Tom Allen: Totally at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Tom is totalling up what life is all about. He’s been told to live in the moment, but gets distracted by old women on the bus listening to music without earphones. Annoying influencers show him what his house is supposed to look like, but his kitchen has just flooded and the plumber wants to fit a ‘fanny trap’? He knows he should be enjoying things but he still feels like he doesn’t quite fit in, and that he may have been getting life, just ever so slightly... wrong? Co-host of ITV’s Cooking with the Stars and the Like Minded Friends podcast, and host of everyone’s favourite gardening visualised podcast, Pottering. You might have seen Tom on the likes of The Great British Bake Off: An Extra Slice, Last One Laughing: Halloween Special, Apprentice You’re Fired, Cats Does Countdown, Live at the Apollo, 8 Out of 10 Cats, Would I Lie To You? and QI. As well as starring in the hit musical Titanique, Tom is also a best-selling author with two memoirs, No Shame and Too Much and most recently his debut novel Common Decency. Tom’s returning to the stage and there’s a lot to catch up about. His last tour, Completely, was a runaway sell-out success, and this one is ’Totally’ tipped to follow.",
@@ -11987,8 +11975,8 @@
       "avgOccupancyPct": 43,
       "maxOccupancyPct": 43,
       "minOccupancyPct": 43,
-      "totalAvailable": 592,
-      "totalOccupied": 442,
+      "totalAvailable": 590,
+      "totalOccupied": 444,
       "performancesWithData": 1
     },
     "popularityScore": 30,
@@ -17107,12 +17095,12 @@
     "scrapedAt": "2026-11-13T11:05:38.034Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
     "description": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciting talent in the underground scene. Once again we will be hosting 18 bands across 3 stages, both rooms in Clwb Ifor Bach alongside Fuel Rock Club. Taking place on Saturday, April 24th, 2027.\n\nWe are excited to announce our headliner for Noizzefest 2027, Lake Malice. The duo have been on an unstoppable rise since their formation in 2021, culminating in this year's debut full length record, ‘I Wanna Know If It's Real'. And now Noizze welcomes them to bring their contagious energy to Cardiff for one night in April.\n\nAlongside Lake Malice, we welcome the wall of noise in a duo that is Kulk, who released one of the underground's albums of the year. In addition, The Sound Of Modesty, Skin Failure, Phantom Lane & Break Fifty join the lineup alongside the previously announced bands: Ronker, Beyond Extinction, Dye, Breichiau Hir, AARONSON, Sans Froid & De Lour.\n\nThe final 5 bands will be announced in the New Year, as well as full stage splits & times.\n\nTickets are on sale now via DICE for £34 + booking fees.\n\nIf you have any accessibility questions, please email us at business@noizze.co.uk\n\nWe are proud to again be partnering with TJP Tours/TJP Merchandise.\n\nPoster Design by Laurence Crow.",
-    "shortDescription": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciti...",
+    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=1329%2C0%2C3248%2C5906",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C0%2C5906%2C5906",
-      "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544&w=1300&h=630&auto=compress",
+      "https://dice.fm/static/images/dice-fan-social.png",
       "https://clwb.net/wp-content/uploads/2026/09/Noizzefest-website-320x160.jpg"
     ],
     "eventStartDate": "2027-04-24T13:00:00+01:00",
@@ -18449,7 +18437,7 @@
   {
     "title": "👑 Buff Bingo Bottomless Drag Brunch",
     "date": "Saturday, 30 January 2027",
-    "eventStartDate": "2027-01-30T12:00:00+00:00",
+    "eventStartDate": "2027-01-30",
     "description": "Boys, balls, bottomless booze & drag queens! Four full hours of party with a brunch dish of your choice, 90 minutes of bottomless drinks, drag queen hosts and performances, buff butler service, bingo and games with prizes worth up to £200, and a DJ with dancing after the show. 🎟️ Tickets: Early Bird Bottomless £42.95, Bottomless £49.95, Brunch Food Only £29.95, Day Party Only £15. ⏰ Arrival and bar open 12pm, show and games from 1pm, DJ and dancing 3–4pm. 🎉 Celebrating? Stage passes (£60) and shout-outs (£25) are available, and groups of 10 or more get 10 tickets for the price of 9.",
     "venue": "Stage & Stem",
     "url": "https://www.tickettailor.com/events/buffbingodragbrunch/2410763",
@@ -18459,14 +18447,6 @@
     "ticketPriceFrom": 15,
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "from £15",
-    "shortDescription": "BUFF BINGO BOTTOMLESS DRAG BRUNCH CARDIFF – Stage & Stem, Multiple dates and times - \n\nBUFF BINGO DRAG BRUNCH CARDIFF\nBOYS, BALLS, BOTTOMLESS BOOZE &amp; DRAG QUEENS!...",
-    "imageUrl": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
-    "imageUrls": [
-      "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY",
-      "https://uploads.tickettailorassets.com/c_scale,w_720/v1/production/userfiles/fhhtrohiyikgj3fb9k8t.jpg?_a=BAAAEvGY",
-      "https://uploads.tickettailorassets.com/c_scale,w_800/v1/production/userfiles/krx4j1fztha0apobd92d.jpg?_a=BAAAEvGY"
-    ],
-    "eventEndDate": "2027-01-30T16:00:00+00:00",
     "primaryCategory": "Other"
   },
   {

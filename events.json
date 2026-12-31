@@ -1306,6 +1306,84 @@
     "date": "Thursday, 28 January 2027"
   },
   {
+    "title": "BARRYLESQUE (OH! It's A Parody!)",
+    "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
+    "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
+    "eventStartDate": "2026-12-16T20:30:00.000Z",
+    "eventEndDate": "2027-01-02T20:30:00.000Z",
+    "subVenue": "Weston Studio",
+    "description": "Hold on to your paper hats and fizz... This Christmas, Wales Millennium Centre is bringing you the most glamorous, most outrageous and most unmissably Welsh night out of the festive season.\n\nBarrylesque is a drag cabaret spectacular that takes the beloved world of Gavin & Stacey and gives it the full Barry Island treatment. Featuring all your fave characters, reimagined as larger-than-life drag and burlesque performers for a night of live vocals, lip sync, comedy and chaos. Expect iconic catchphrases, outrageous characters, and a singalong finale that'll have the whole house on its feet. Tidy.\n\nAnd maybe, just maybe, we might finally work out what happened on that fishing trip.\n\nPart cabaret, part sitcom, entirely tongue-in-cheek, Barrylesque is the only Christmas gift worth giving this year.\n\nDon't miss it. It's well lush.",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "seatingAggregate": {
+      "avgOccupancyPct": 100,
+      "minOccupancyPct": 100,
+      "maxOccupancyPct": 100,
+      "performancesWithData": 3,
+      "tierCounts": {
+        "SOLD OUT": 3
+      }
+    },
+    "performances": [
+      {
+        "date": "Thu 31 Dec 2026, 3:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Fri 1 Jan 2027, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      },
+      {
+        "date": "Sat 2 Jan 2027, 8:30pm",
+        "availability": "SOLD OUT",
+        "availabilityRange": "100%",
+        "availabilityEstimate": 100
+      }
+    ],
+    "popularityScore": 80,
+    "popularityLabel": "Very high demand",
+    "shortDescription": "Experience the hilarious and captivating BARRYLESQUE (OH! It's A Parody!). Join us for a night of laughter and entertainment. Book now!",
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=600&h=400"
+    ],
+    "ticketPriceFrom": 3,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£3",
+    "primaryCategory": "Comedy"
+  },
+  {
+    "title": "FRAMERATE: Pulse of the Earth",
+    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
+    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+    "eventStartDate": "2026-10-27T18:00:00.000Z",
+    "eventEndDate": "2027-01-31T18:00:00.000Z",
+    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
+    "availability": "UNKNOWN",
+    "availabilityRange": null,
+    "availabilityEstimate": null,
+    "popularityScore": null,
+    "popularityLabel": null,
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
+    ],
+    "primaryCategory": "Theatre"
+  },
+  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1319,23 +1397,17 @@
     "availabilityRange": "61-90%",
     "availabilityEstimate": 61,
     "seatingAggregate": {
-      "avgOccupancyPct": 36,
+      "avgOccupancyPct": 34,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 76,
-      "performancesWithData": 20,
+      "performancesWithData": 19,
       "tierCounts": {
-        "LIMITED AVAILABILITY": 5,
+        "LIMITED AVAILABILITY": 4,
         "MODERATE AVAILABILITY": 4,
         "GOOD AVAILABILITY": 11
       }
     },
     "performances": [
-      {
-        "date": "Thu 31 Dec 2026, 2:00pm",
-        "availability": "LIMITED AVAILABILITY",
-        "availabilityRange": "61-90%",
-        "availabilityEstimate": 76
-      },
       {
         "date": "Sat 2 Jan 2027, 2:30pm",
         "availability": "LIMITED AVAILABILITY",
@@ -1462,84 +1534,6 @@
     "ticketCurrency": "GBP",
     "ticketPriceLabel": "£10",
     "primaryCategory": "Musical Theatre"
-  },
-  {
-    "title": "BARRYLESQUE (OH! It's A Parody!)",
-    "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
-    "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
-    "eventStartDate": "2026-12-16T20:30:00.000Z",
-    "eventEndDate": "2027-01-02T20:30:00.000Z",
-    "subVenue": "Weston Studio",
-    "description": "Hold on to your paper hats and fizz... This Christmas, Wales Millennium Centre is bringing you the most glamorous, most outrageous and most unmissably Welsh night out of the festive season.\n\nBarrylesque is a drag cabaret spectacular that takes the beloved world of Gavin & Stacey and gives it the full Barry Island treatment. Featuring all your fave characters, reimagined as larger-than-life drag and burlesque performers for a night of live vocals, lip sync, comedy and chaos. Expect iconic catchphrases, outrageous characters, and a singalong finale that'll have the whole house on its feet. Tidy.\n\nAnd maybe, just maybe, we might finally work out what happened on that fishing trip.\n\nPart cabaret, part sitcom, entirely tongue-in-cheek, Barrylesque is the only Christmas gift worth giving this year.\n\nDon't miss it. It's well lush.",
-    "availability": "SOLD OUT",
-    "availabilityRange": "100%",
-    "availabilityEstimate": 100,
-    "seatingAggregate": {
-      "avgOccupancyPct": 100,
-      "minOccupancyPct": 100,
-      "maxOccupancyPct": 100,
-      "performancesWithData": 3,
-      "tierCounts": {
-        "SOLD OUT": 3
-      }
-    },
-    "performances": [
-      {
-        "date": "Thu 31 Dec 2026, 3:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
-      {
-        "date": "Fri 1 Jan 2027, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
-      {
-        "date": "Sat 2 Jan 2027, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      }
-    ],
-    "popularityScore": 80,
-    "popularityLabel": "Very high demand",
-    "shortDescription": "Experience the hilarious and captivating BARRYLESQUE (OH! It's A Parody!). Join us for a night of laughter and entertainment. Book now!",
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=600&h=400"
-    ],
-    "ticketPriceFrom": 3,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£3",
-    "primaryCategory": "Comedy"
-  },
-  {
-    "title": "FRAMERATE: Pulse of the Earth",
-    "date": "Tuesday, 27 October 2026 – Sunday, 31 January 2027",
-    "url": "https://www.wmc.org.uk/events/framerate-pulse-of-the-earth",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-    "eventStartDate": "2026-10-27T18:00:00.000Z",
-    "eventEndDate": "2027-01-31T18:00:00.000Z",
-    "description": "FRAMERATE: Pulse of the Earth’s hypnotic imagery bears witness to landscapes in flux.\n\nThe impact of human behaviour and the immense force of nature unfolds around you across an array of screens. This is a space where your perspective may shift.\n\nFRAMERATE: Pulse of the Earth is the first in the FRAMERATE series. The work reveals alterations caused by human-centred industry and the rhythms of the natural world; destruction, extraction, habitation, construction, harvests, growth, and erosion. Three-dimensional stories unfold across this multichannel installation. Hypnotic imagery surrounds you. Audio shifts through the space. Spring breaks, summer sun shines through the leaves as they turn amber and fall a second later. In a quaint English garden a pumpkin grows. A thousand tonnes of steel are crushed. Sand ebbs and flows while a cliff retreats. 268 cows are milked. 519 pints are drunk.\n\nCreated from thousands of daily 3D time-lapse scans of British landscapes, the work observes change on a scale impossible to see with the lens of traditional cameras.\n\nThis is not just an artwork. The data collected and presented by FRAMERATE is ground-breaking scientific research, containing empirical, measurable facts published that have since been published in NATURE.",
-    "availability": "UNKNOWN",
-    "availabilityRange": null,
-    "availabilityEstimate": null,
-    "popularityScore": null,
-    "popularityLabel": null,
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
-    ],
-    "primaryCategory": "Theatre"
   },
   {
     "title": "Tchaikovsky 5",
@@ -3947,13 +3941,13 @@
     "availabilityRange": "31-60%",
     "availabilityEstimate": 31,
     "seatingAggregate": {
-      "avgOccupancyPct": 27,
+      "avgOccupancyPct": 23,
       "minOccupancyPct": 15,
       "maxOccupancyPct": 46,
       "performancesWithData": 8,
       "tierCounts": {
-        "MODERATE AVAILABILITY": 3,
-        "GOOD AVAILABILITY": 5
+        "MODERATE AVAILABILITY": 2,
+        "GOOD AVAILABILITY": 6
       }
     },
     "performances": [
@@ -3971,9 +3965,9 @@
       },
       {
         "date": "Wed 21 Apr 2027, 7:30pm",
-        "availability": "MODERATE AVAILABILITY",
-        "availabilityRange": "31-60%",
-        "availabilityEstimate": 46
+        "availability": "GOOD AVAILABILITY",
+        "availabilityRange": "0-30%",
+        "availabilityEstimate": 15
       },
       {
         "date": "Thu 22 Apr 2027, 2:30pm",
@@ -4006,7 +4000,7 @@
         "availabilityEstimate": 15
       }
     ],
-    "popularityScore": 25,
+    "popularityScore": 24,
     "popularityLabel": "Low demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1786541408976/Cardiff-1280x960.jpg",
@@ -6494,16 +6488,16 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "90-100%",
-    "availabilityEstimate": 92,
+    "availabilityEstimate": 90,
     "seatingAggregate": {
-      "avgOccupancyPct": 92,
-      "maxOccupancyPct": 95,
-      "minOccupancyPct": 89,
-      "totalAvailable": 348,
-      "totalOccupied": 3980,
+      "avgOccupancyPct": 90,
+      "maxOccupancyPct": 94,
+      "minOccupancyPct": 86,
+      "totalAvailable": 442,
+      "totalOccupied": 3886,
       "performancesWithData": 4
     },
-    "popularityScore": 60,
+    "popularityScore": 59,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Beauty And The Beast at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Get ready – a tale as old as time is coming to life! Step into the magic this Christmas as we present the enchanting family pantomime Beauty and the Beast. Starring Presenter Gethin Jones as Filipe De Boeuf, TV, Film and Stage actor Steve Speirs as Monsieur Marzipan, Cardiff’s favourite Dame Mike Doyle as Betty Bonbon (Alriiight!). The hilarious Jack Ryan as Betty’s son Almonde, Tik Tok sensation and Cardiff’s own Jo Osmond as Madame Spite. West End performer Jade Davies as Belle, South Wales’s Harri Lloyd-Morgan as The Beast. When a proud Prince is cursed to live as a fearsome Beast, only true love can break the spell before the last petal falls from a magical rose. But could Belle – a bright, book-loving village girl who dreams of adventure – be the heroine of his story? Packed with laugh-out-loud comedy, dazzling costumes, show-stopping songs, and jaw-dropping magic that will delight the entire family, Beauty and the Beast is the family friendly fairy-tale which has all the ingredients for a truly memorable pantomime. Expect side-splitting jokes, audience participation galore, and plenty of festive sparkle as this classic story is reimagined with that unmistakable panto twist. Special effects by Burnt Toast FX. Whether you’re a lifelong panto fan or experiencing the magic for the first time come and cheer on a hilarious cast of colourful characters as they discover that true beauty lies within! Relaxed Performance: Tue 15 Dec 2026 at 6.00pm. For full availability and assistance please call the box office on 0343 310 0041. A select number of tickets are available to book online. What is a relaxed performance? Stagecoach Performing Arts is proud to be the official production sponsor for this year’s pantomime. Dedicated to building Creative Courage For Life®, we have nurtured children and young people through singing, dancing, and acting for over 38 years. Find out more about us and your local Stagecoach school here. Pantomimes | Help Centre",
@@ -6837,8 +6831,8 @@
       "avgOccupancyPct": 75,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 75,
-      "totalAvailable": 259,
-      "totalOccupied": 778,
+      "totalAvailable": 258,
+      "totalOccupied": 779,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -6925,8 +6919,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 74,
-      "totalAvailable": 688,
-      "totalOccupied": 2558,
+      "totalAvailable": 677,
+      "totalOccupied": 2569,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -7123,8 +7117,8 @@
       "avgOccupancyPct": 83,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 83,
-      "totalAvailable": 182,
-      "totalOccupied": 858,
+      "totalAvailable": 177,
+      "totalOccupied": 863,
       "performancesWithData": 1
     },
     "popularityScore": 42,
@@ -7166,8 +7160,8 @@
       "avgOccupancyPct": 77,
       "maxOccupancyPct": 77,
       "minOccupancyPct": 77,
-      "totalAvailable": 241,
-      "totalOccupied": 793,
+      "totalAvailable": 239,
+      "totalOccupied": 795,
       "performancesWithData": 1
     },
     "popularityScore": 39,
@@ -7248,8 +7242,8 @@
       "avgOccupancyPct": 43,
       "maxOccupancyPct": 43,
       "minOccupancyPct": 43,
-      "totalAvailable": 588,
-      "totalOccupied": 446,
+      "totalAvailable": 586,
+      "totalOccupied": 448,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -7330,8 +7324,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 80,
       "minOccupancyPct": 73,
-      "totalAvailable": 1057,
-      "totalOccupied": 3271,
+      "totalAvailable": 1046,
+      "totalOccupied": 3282,
       "performancesWithData": 4
     },
     "popularityScore": 59,
@@ -7697,8 +7691,8 @@
       "avgOccupancyPct": 78,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 71,
-      "totalAvailable": 700,
-      "totalOccupied": 2546,
+      "totalAvailable": 698,
+      "totalOccupied": 2548,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7733,13 +7727,13 @@
     ],
     "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 86,
+    "availabilityEstimate": 87,
     "seatingAggregate": {
-      "avgOccupancyPct": 86,
-      "maxOccupancyPct": 87,
+      "avgOccupancyPct": 87,
+      "maxOccupancyPct": 88,
       "minOccupancyPct": 85,
-      "totalAvailable": 287,
-      "totalOccupied": 1781,
+      "totalAvailable": 280,
+      "totalOccupied": 1788,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7779,8 +7773,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 96,
       "minOccupancyPct": 87,
-      "totalAvailable": 570,
-      "totalOccupied": 6090,
+      "totalAvailable": 568,
+      "totalOccupied": 6092,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -7864,8 +7858,8 @@
       "avgOccupancyPct": 50,
       "maxOccupancyPct": 50,
       "minOccupancyPct": 50,
-      "totalAvailable": 514,
-      "totalOccupied": 520,
+      "totalAvailable": 512,
+      "totalOccupied": 522,
       "performancesWithData": 1
     },
     "popularityScore": 37,
@@ -8015,8 +8009,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 252,
-      "totalOccupied": 782,
+      "totalAvailable": 248,
+      "totalOccupied": 786,
       "performancesWithData": 1
     },
     "popularityScore": 41,
@@ -8054,10 +8048,10 @@
     "availabilityEstimate": 75,
     "seatingAggregate": {
       "avgOccupancyPct": 75,
-      "maxOccupancyPct": 79,
+      "maxOccupancyPct": 80,
       "minOccupancyPct": 69,
-      "totalAvailable": 1348,
-      "totalOccupied": 4062,
+      "totalAvailable": 1346,
+      "totalOccupied": 4064,
       "performancesWithData": 5
     },
     "popularityScore": 62,
@@ -8138,8 +8132,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 417,
-      "totalOccupied": 617,
+      "totalAvailable": 418,
+      "totalOccupied": 616,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -8497,8 +8491,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 415,
-      "totalOccupied": 619,
+      "totalAvailable": 413,
+      "totalOccupied": 621,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -8711,8 +8705,8 @@
       "avgOccupancyPct": 47,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 47,
-      "totalAvailable": 547,
-      "totalOccupied": 487,
+      "totalAvailable": 550,
+      "totalOccupied": 484,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -8756,7 +8750,7 @@
       "totalOccupied": 559,
       "performancesWithData": 1
     },
-    "popularityScore": 40,
+    "popularityScore": 39,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Giovanni - Unstoppable  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "He’s back… and more unstoppable than ever. Giovanni Pernice returns in 2027 with his brand new live tour – UNSTOPPABLE. The Strictly Come Dancing champion and BAFTA winner is ready to set the stage alight once again in a spectacular show packed with passion, precision and pure entertainment. Joined by a world-class cast of professional dancers and West End performers, Giovanni delivers a high-energy production like no other. A spectacular show of non-stop action-packed entertainment – this is Giovanni at his absolute best. Dancer. Performer. Showman. Giovanni is UNSTOPPABLE. VIP Meet & Greet ticket includes pre show M&G at 5.15pm, VIP lanyard, signed autograph and photo opportunities.",
@@ -8914,16 +8908,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "70-80%",
-    "availabilityEstimate": 75,
+    "availabilityEstimate": 76,
     "seatingAggregate": {
-      "avgOccupancyPct": 75,
-      "maxOccupancyPct": 75,
-      "minOccupancyPct": 75,
-      "totalAvailable": 254,
-      "totalOccupied": 780,
+      "avgOccupancyPct": 76,
+      "maxOccupancyPct": 76,
+      "minOccupancyPct": 76,
+      "totalAvailable": 251,
+      "totalOccupied": 783,
       "performancesWithData": 1
     },
-    "popularityScore": 57,
+    "popularityScore": 58,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Flo And Joan: With Feeling at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "The time has come for critically acclaimed musical comedy duo Flo & Joan to write another bio as they make their highly anticipated return to the stage with a brand-new show. “Gosh, they are almost like a real band” (Bruce Dessau, Beyond a Joke). The pair will try and take up as much of the stage and as little of your patience as possible as they use another \"real band’s\" setlist to write their own show - ruminating on themes such as ‘what is music?’, ‘how do you be a band?’, and ‘is comedy?’ in the sharp-tongued, deadpan way they have become accustomed to. As seen on Live at the Apollo, The Royal Variety Performance, Comic Relief’s Red Nose Day Live 2023 and their own comedy special ’Alive on Stage’ for Amazon Prime.",
@@ -9083,8 +9077,8 @@
       "avgOccupancyPct": 71,
       "maxOccupancyPct": 75,
       "minOccupancyPct": 64,
-      "totalAvailable": 1567,
-      "totalOccupied": 3843,
+      "totalAvailable": 1569,
+      "totalOccupied": 3841,
       "performancesWithData": 5
     },
     "popularityScore": 61,
@@ -9124,8 +9118,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 166,
-      "totalOccupied": 868,
+      "totalAvailable": 162,
+      "totalOccupied": 872,
       "performancesWithData": 1
     },
     "popularityScore": 48,
@@ -9480,8 +9474,8 @@
       "avgOccupancyPct": 37,
       "maxOccupancyPct": 37,
       "minOccupancyPct": 37,
-      "totalAvailable": 655,
-      "totalOccupied": 391,
+      "totalAvailable": 661,
+      "totalOccupied": 385,
       "performancesWithData": 1
     },
     "popularityScore": 21,
@@ -9779,8 +9773,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 73,
-      "totalAvailable": 747,
-      "totalOccupied": 2359,
+      "totalAvailable": 740,
+      "totalOccupied": 2366,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -9897,8 +9891,8 @@
       "avgOccupancyPct": 13,
       "maxOccupancyPct": 13,
       "minOccupancyPct": 13,
-      "totalAvailable": 900,
-      "totalOccupied": 134,
+      "totalAvailable": 898,
+      "totalOccupied": 136,
       "performancesWithData": 1
     },
     "popularityScore": 10,
@@ -10158,8 +10152,8 @@
       "avgOccupancyPct": 69,
       "maxOccupancyPct": 69,
       "minOccupancyPct": 69,
-      "totalAvailable": 322,
-      "totalOccupied": 712,
+      "totalAvailable": 316,
+      "totalOccupied": 718,
       "performancesWithData": 1
     },
     "popularityScore": 44,
@@ -10504,8 +10498,8 @@
       "avgOccupancyPct": 59,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 58,
-      "totalAvailable": 1326,
-      "totalOccupied": 1920,
+      "totalAvailable": 1324,
+      "totalOccupied": 1922,
       "performancesWithData": 3
     },
     "popularityScore": 53,
@@ -10589,8 +10583,8 @@
       "avgOccupancyPct": 9,
       "maxOccupancyPct": 11,
       "minOccupancyPct": 7,
-      "totalAvailable": 2834,
-      "totalOccupied": 268,
+      "totalAvailable": 2832,
+      "totalOccupied": 270,
       "performancesWithData": 3
     },
     "popularityScore": 10,
@@ -10753,8 +10747,8 @@
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 64,
-      "totalAvailable": 1721,
-      "totalOccupied": 4771,
+      "totalAvailable": 1719,
+      "totalOccupied": 4773,
       "performancesWithData": 6
     },
     "popularityScore": 74,
@@ -10923,8 +10917,8 @@
       "avgOccupancyPct": 46,
       "maxOccupancyPct": 49,
       "minOccupancyPct": 41,
-      "totalAvailable": 2355,
-      "totalOccupied": 1973,
+      "totalAvailable": 2349,
+      "totalOccupied": 1979,
       "performancesWithData": 4
     },
     "popularityScore": 45,
@@ -11052,8 +11046,8 @@
       "avgOccupancyPct": 21,
       "maxOccupancyPct": 21,
       "minOccupancyPct": 21,
-      "totalAvailable": 818,
-      "totalOccupied": 216,
+      "totalAvailable": 820,
+      "totalOccupied": 214,
       "performancesWithData": 1
     },
     "popularityScore": 19,
@@ -11466,8 +11460,8 @@
       "avgOccupancyPct": 56,
       "maxOccupancyPct": 56,
       "minOccupancyPct": 56,
-      "totalAvailable": 460,
-      "totalOccupied": 574,
+      "totalAvailable": 458,
+      "totalOccupied": 576,
       "performancesWithData": 1
     },
     "popularityScore": 53,
@@ -11716,13 +11710,13 @@
     "availabilityEstimate": 74,
     "seatingAggregate": {
       "avgOccupancyPct": 74,
-      "maxOccupancyPct": 85,
+      "maxOccupancyPct": 86,
       "minOccupancyPct": 60,
-      "totalAvailable": 1708,
-      "totalOccupied": 4784,
+      "totalAvailable": 1692,
+      "totalOccupied": 4800,
       "performancesWithData": 6
     },
-    "popularityScore": 58,
+    "popularityScore": 59,
     "popularityLabel": "High demand",
     "description": "Book your tickets to Peter Pan at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "For generations, pantomime has been at the heart of Christmas, and there’s no better place to celebrate that treasured tradition than at New Theatre Cardiff. Gather your family and friends and create magical memories together as Peter Pan flies into the city for a spectacular festive adventure filled with laughter, music, excitement and Christmas cheer. Produced once again by award-winning Imagine Theatre, Peter Pan has everything audiences have come to love about a traditional family pantomime. Packed with laugh-out-loud comedy, dazzling special effects, spectacular flying sequences, show-stopping songs and plenty of audience participation, this timeless tale promises festive fun for all ages. Whether you’re continuing a long-standing family tradition or introducing a new generation to the magic of pantomime for the very first time, Peter Pan is the perfect way to make memories together this Christmas. Join Peter and Wendy on their swashbuckling journey to Neverland, where adventure awaits around every corner and the villainous Captain Hook is never far behind. So gather your crew, believe in fairies, and let your imagination take flight. Book your tickets today and discover why a visit to the pantomime remains one of the most cherished family traditions of the festive season. Star casting to be announced.",
@@ -11885,8 +11879,8 @@
       "avgOccupancyPct": 88,
       "maxOccupancyPct": 90,
       "minOccupancyPct": 85,
-      "totalAvailable": 255,
-      "totalOccupied": 1813,
+      "totalAvailable": 253,
+      "totalOccupied": 1815,
       "performancesWithData": 2
     },
     "popularityScore": 86,
@@ -17087,12 +17081,12 @@
     "scrapedAt": "2026-11-13T11:05:38.034Z",
     "imageUrl": "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
     "description": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciting talent in the underground scene. Once again we will be hosting 18 bands across 3 stages, both rooms in Clwb Ifor Bach alongside Fuel Rock Club. Taking place on Saturday, April 24th, 2027.\n\nWe are excited to announce our headliner for Noizzefest 2027, Lake Malice. The duo have been on an unstoppable rise since their formation in 2021, culminating in this year's debut full length record, ‘I Wanna Know If It's Real'. And now Noizze welcomes them to bring their contagious energy to Cardiff for one night in April.\n\nAlongside Lake Malice, we welcome the wall of noise in a duo that is Kulk, who released one of the underground's albums of the year. In addition, The Sound Of Modesty, Skin Failure, Phantom Lane & Break Fifty join the lineup alongside the previously announced bands: Ronker, Beyond Extinction, Dye, Breichiau Hir, AARONSON, Sans Froid & De Lour.\n\nThe final 5 bands will be announced in the New Year, as well as full stage splits & times.\n\nTickets are on sale now via DICE for £34 + booking fees.\n\nIf you have any accessibility questions, please email us at business@noizze.co.uk\n\nWe are proud to again be partnering with TJP Tours/TJP Merchandise.\n\nPoster Design by Laurence Crow.",
-    "shortDescription": "We’ll get you out more. We bring the best live events to people around the world. See what concerts, tours, and festivals are happening in your area.",
+    "shortDescription": "Rising from the ashes, Noizzefest will return to Cardiff’s legendary Womanby Street for our fourth edition in 2027. Bringing together some of the most exciti...",
     "imageUrls": [
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=1329%2C0%2C3248%2C5906",
       "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C0%2C5906%2C5906",
-      "https://dice.fm/static/images/dice-fan-social.png",
+      "https://dice-media.imgix.net/attachments/2026-11-24/848a5a07-b06f-4675-bc6d-a72b84b24fe3.jpg?rect=0%2C1181%2C5906%2C3544&w=1300&h=630&auto=compress",
       "https://clwb.net/wp-content/uploads/2026/09/Noizzefest-website-320x160.jpg"
     ],
     "eventStartDate": "2027-04-24T13:00:00+01:00",

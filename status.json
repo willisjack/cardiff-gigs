@@ -1,28 +1,27 @@
 {
-  "generatedAt": "2026-12-31T21:27:10.191Z",
+  "generatedAt": "2027-01-01T00:38:48.573Z",
   "run": {
     "mode": "full",
-    "durationMs": 2415700,
+    "durationMs": 2292885,
     "scrapersAttempted": 19,
     "scrapersTotal": 19
   },
   "totals": {
     "previousEvents": 709,
-    "currentEvents": 709,
-    "change": 0,
+    "currentEvents": 707,
+    "change": -2,
     "newEvents": 0
   },
   "summary": {
-    "ok": 16,
+    "ok": 17,
     "degraded": 0,
-    "empty": 3,
+    "empty": 2,
     "unknown": 0,
     "failed": 0,
     "notRun": 0
   },
   "alerts": [
     "Canopi Cardiff (Canopi): empty; last succeeded 2026-12-31T01:01:47.686Z",
-    "CultVR (CultVR): empty; last succeeded 2026-12-31T18:23:44.029Z",
     "Paradise Garden (Paradise Garden): empty; last succeeded 2026-11-30T23:43:39.851Z"
   ],
   "venues": [
@@ -36,24 +35,9 @@
       "currentCount": 1,
       "change": 0,
       "lastSuccess": "2026-12-31T01:01:47.686Z",
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "attempts": 1,
-      "durationMs": 2825,
-      "error": null
-    },
-    {
-      "scraper": "CultVR",
-      "venue": "CultVR",
-      "status": "empty",
-      "dataFrom": "preserved-from-earlier-run",
-      "eventsReturned": 0,
-      "previousCount": 3,
-      "currentCount": 3,
-      "change": 0,
-      "lastSuccess": "2026-12-31T18:23:44.029Z",
-      "consecutiveFailures": 1,
-      "attempts": 1,
-      "durationMs": 45621,
+      "durationMs": 2722,
       "error": null
     },
     {
@@ -66,9 +50,9 @@
       "currentCount": 6,
       "change": 0,
       "lastSuccess": "2026-11-30T23:43:39.851Z",
-      "consecutiveFailures": 151,
+      "consecutiveFailures": 152,
       "attempts": 1,
-      "durationMs": 270,
+      "durationMs": 304,
       "error": null
     },
     {
@@ -80,10 +64,10 @@
       "previousCount": 15,
       "currentCount": 15,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2004,
+      "durationMs": 1707,
       "error": null
     },
     {
@@ -95,10 +79,25 @@
       "previousCount": 86,
       "currentCount": 86,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 979,
+      "durationMs": 1054,
+      "error": null
+    },
+    {
+      "scraper": "CultVR",
+      "venue": "CultVR",
+      "status": "ok",
+      "dataFrom": "this-run",
+      "eventsReturned": 3,
+      "previousCount": 3,
+      "currentCount": 3,
+      "change": 0,
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
+      "consecutiveFailures": 0,
+      "attempts": 1,
+      "durationMs": 7579,
       "error": null
     },
     {
@@ -110,10 +109,10 @@
       "previousCount": 75,
       "currentCount": 75,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 14536,
+      "durationMs": 14515,
       "error": null
     },
     {
@@ -121,14 +120,14 @@
       "venue": "Fuel Rock Club",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 12,
+      "eventsReturned": 11,
       "previousCount": 12,
-      "currentCount": 12,
-      "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "currentCount": 11,
+      "change": -1,
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 12996,
+      "durationMs": 5090,
       "error": null
     },
     {
@@ -140,10 +139,10 @@
       "previousCount": 2,
       "currentCount": 2,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2869,
+      "durationMs": 2625,
       "error": null
     },
     {
@@ -155,10 +154,10 @@
       "previousCount": 18,
       "currentCount": 18,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 36581,
+      "durationMs": 33162,
       "error": null
     },
     {
@@ -170,10 +169,10 @@
       "previousCount": 134,
       "currentCount": 134,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 836079,
+      "durationMs": 810157,
       "error": null
     },
     {
@@ -185,10 +184,10 @@
       "previousCount": 12,
       "currentCount": 12,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 1159,
+      "durationMs": 1966,
       "error": null
     },
     {
@@ -200,10 +199,10 @@
       "previousCount": 9,
       "currentCount": 9,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3979,
+      "durationMs": 3818,
       "error": null
     },
     {
@@ -215,10 +214,10 @@
       "previousCount": 9,
       "currentCount": 9,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 184779,
+      "durationMs": 183538,
       "error": null
     },
     {
@@ -226,14 +225,14 @@
       "venue": "Stage & Stem",
       "status": "ok",
       "dataFrom": "this-run",
-      "eventsReturned": 9,
+      "eventsReturned": 8,
       "previousCount": 9,
-      "currentCount": 9,
-      "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "currentCount": 8,
+      "change": -1,
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 3434,
+      "durationMs": 3212,
       "error": null
     },
     {
@@ -245,10 +244,10 @@
       "previousCount": 20,
       "currentCount": 20,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 628,
+      "durationMs": 1349,
       "error": null
     },
     {
@@ -260,10 +259,10 @@
       "previousCount": 78,
       "currentCount": 78,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 2456,
+      "durationMs": 7779,
       "error": null
     },
     {
@@ -275,10 +274,10 @@
       "previousCount": 50,
       "currentCount": 50,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 5369,
+      "durationMs": 4779,
       "error": null
     },
     {
@@ -290,10 +289,10 @@
       "previousCount": 65,
       "currentCount": 65,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 7204,
+      "durationMs": 4613,
       "error": null
     },
     {
@@ -305,10 +304,10 @@
       "previousCount": 105,
       "currentCount": 105,
       "change": 0,
-      "lastSuccess": "2026-12-31T21:27:10.191Z",
+      "lastSuccess": "2027-01-01T00:38:48.573Z",
       "consecutiveFailures": 0,
       "attempts": 1,
-      "durationMs": 11154,
+      "durationMs": 4736,
       "error": null
     }
   ]

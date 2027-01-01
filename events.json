@@ -1292,56 +1292,6 @@
     "date": "Thursday, 28 January 2027"
   },
   {
-    "title": "BARRYLESQUE (OH! It's A Parody!)",
-    "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
-    "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
-    "venue": "Wales Millennium Centre",
-    "scrapedAt": "2026-11-26T14:09:58.356Z",
-    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
-    "eventStartDate": "2026-12-16T20:30:00.000Z",
-    "eventEndDate": "2027-01-02T20:30:00.000Z",
-    "subVenue": "Weston Studio",
-    "description": "Hold on to your paper hats and fizz... This Christmas, Wales Millennium Centre is bringing you the most glamorous, most outrageous and most unmissably Welsh night out of the festive season.\n\nBarrylesque is a drag cabaret spectacular that takes the beloved world of Gavin & Stacey and gives it the full Barry Island treatment. Featuring all your fave characters, reimagined as larger-than-life drag and burlesque performers for a night of live vocals, lip sync, comedy and chaos. Expect iconic catchphrases, outrageous characters, and a singalong finale that'll have the whole house on its feet. Tidy.\n\nAnd maybe, just maybe, we might finally work out what happened on that fishing trip.\n\nPart cabaret, part sitcom, entirely tongue-in-cheek, Barrylesque is the only Christmas gift worth giving this year.\n\nDon't miss it. It's well lush.",
-    "availability": "SOLD OUT",
-    "availabilityRange": "100%",
-    "availabilityEstimate": 100,
-    "seatingAggregate": {
-      "avgOccupancyPct": 100,
-      "minOccupancyPct": 100,
-      "maxOccupancyPct": 100,
-      "performancesWithData": 2,
-      "tierCounts": {
-        "SOLD OUT": 2
-      }
-    },
-    "performances": [
-      {
-        "date": "Fri 1 Jan 2027, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      },
-      {
-        "date": "Sat 2 Jan 2027, 8:30pm",
-        "availability": "SOLD OUT",
-        "availabilityRange": "100%",
-        "availabilityEstimate": 100
-      }
-    ],
-    "popularityScore": 80,
-    "popularityLabel": "Very high demand",
-    "shortDescription": "Experience the hilarious and captivating BARRYLESQUE (OH! It's A Parody!). Join us for a night of laughter and entertainment. Book now!",
-    "imageUrls": [
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
-      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=600&h=400"
-    ],
-    "ticketPriceFrom": 3,
-    "ticketCurrency": "GBP",
-    "ticketPriceLabel": "£3",
-    "primaryCategory": "Comedy"
-  },
-  {
     "title": "Matilda the Musical",
     "date": "Wednesday, 9 December 2026 – Sunday, 17 January 2027",
     "url": "https://www.wmc.org.uk/events/matilda-the-musical",
@@ -1514,6 +1464,42 @@
       "https://images.baskercdn.com/wmc/media/v/1789039380441/Framerate_On-Sale-Assets_Thumbnail_ARTWORK_AG100626.jpg?w=600&h=400"
     ],
     "primaryCategory": "Theatre"
+  },
+  {
+    "title": "BARRYLESQUE (OH! It's A Parody!)",
+    "date": "Wednesday, 16 December 2026 – Saturday, 2 January 2027",
+    "url": "https://www.wmc.org.uk/events/barrylesque-oh-its-a-parody",
+    "venue": "Wales Millennium Centre",
+    "scrapedAt": "2026-11-26T14:09:58.356Z",
+    "imageUrl": "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
+    "eventStartDate": "2026-12-16T20:30:00.000Z",
+    "eventEndDate": "2027-01-02T20:30:00.000Z",
+    "subVenue": "Weston Studio",
+    "description": "Hold on to your paper hats and fizz... This Christmas, Wales Millennium Centre is bringing you the most glamorous, most outrageous and most unmissably Welsh night out of the festive season.\n\nBarrylesque is a drag cabaret spectacular that takes the beloved world of Gavin & Stacey and gives it the full Barry Island treatment. Featuring all your fave characters, reimagined as larger-than-life drag and burlesque performers for a night of live vocals, lip sync, comedy and chaos. Expect iconic catchphrases, outrageous characters, and a singalong finale that'll have the whole house on its feet. Tidy.\n\nAnd maybe, just maybe, we might finally work out what happened on that fishing trip.\n\nPart cabaret, part sitcom, entirely tongue-in-cheek, Barrylesque is the only Christmas gift worth giving this year.\n\nDon't miss it. It's well lush.",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
+    "availabilityEstimate": 100,
+    "seatingAggregate": {
+      "avgOccupancyPct": 100,
+      "minOccupancyPct": 100,
+      "maxOccupancyPct": 100,
+      "performancesWithData": 1,
+      "tierCounts": {
+        "SOLD OUT": 1
+      }
+    },
+    "popularityScore": 80,
+    "popularityLabel": "Very high demand",
+    "shortDescription": "Experience the hilarious and captivating BARRYLESQUE (OH! It's A Parody!). Join us for a night of laughter and entertainment. Book now!",
+    "imageUrls": [
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg",
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
+      "https://images.baskercdn.com/wmc/media/v/1797599652987/drilldown-19.jpg?w=600&h=400"
+    ],
+    "ticketPriceFrom": 3,
+    "ticketCurrency": "GBP",
+    "ticketPriceLabel": "£3",
+    "primaryCategory": "Comedy"
   },
   {
     "title": "Tchaikovsky 5",
@@ -2154,20 +2140,20 @@
     "eventStartDate": "2027-02-11T19:30:00.000Z",
     "eventEndDate": "2027-02-11T19:30:00.000Z",
     "description": "Endless Love The Show brings two legends together in one unmissable live celebration of Diana Ross and Lionel Richie.\n\nPacked with era-defining hits and feel-good anthems - from I’m Coming Out, Upside Down and You Can’t Hurry Love to All Night Long, Hello, Dancing on the Ceiling and the number one duet of all time, Endless Love - this is a night of wall-to-wall classics you already know by heart.\n\nWith authentic arrangements inspired by Diana’s and Lionel’s original live tours, Endless Love delivers big voices, slick musicianship and pure joy from the first note to the last. Expect Motown magic, 80s & 90s sing-alongs and dancefloor fillers that still sound as good today as they ever did.\n\nIt’s glamorous. It’s nostalgic. It’s impossible to sit still. Grab your friends, warm up those vocals and get ready to sing, dance and celebrate the soundtrack of a generation... All Night Long.",
-    "availability": "MODERATE AVAILABILITY",
-    "availabilityRange": "31-60%",
-    "availabilityEstimate": 46,
+    "availability": "LIMITED AVAILABILITY",
+    "availabilityRange": "61-90%",
+    "availabilityEstimate": 76,
     "seatingAggregate": {
-      "avgOccupancyPct": 46,
-      "minOccupancyPct": 46,
-      "maxOccupancyPct": 46,
+      "avgOccupancyPct": 76,
+      "minOccupancyPct": 76,
+      "maxOccupancyPct": 76,
       "performancesWithData": 1,
       "tierCounts": {
-        "MODERATE AVAILABILITY": 1
+        "LIMITED AVAILABILITY": 1
       }
     },
-    "popularityScore": 30,
-    "popularityLabel": "Moderate demand",
+    "popularityScore": 50,
+    "popularityLabel": "High demand",
     "imageUrls": [
       "https://images.baskercdn.com/wmc/media/v/1793876045520/Endless%20Love%20-%201280x960%20-%20What's%20On%20Thumbnail.jpg",
       "https://images.baskercdn.com/wmc/media/v/1793876045520/Endless%20Love%20-%201280x960%20-%20What's%20On%20Thumbnail.jpg?w=1200&h=630&fit=cover&fx=50&fy=50",
@@ -6472,9 +6458,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 90,
       "maxOccupancyPct": 91,
-      "minOccupancyPct": 88,
-      "totalAvailable": 331,
-      "totalOccupied": 2915,
+      "minOccupancyPct": 89,
+      "totalAvailable": 321,
+      "totalOccupied": 2925,
       "performancesWithData": 3
     },
     "popularityScore": 45,
@@ -6550,8 +6536,8 @@
       "avgOccupancyPct": 58,
       "maxOccupancyPct": 58,
       "minOccupancyPct": 58,
-      "totalAvailable": 433,
-      "totalOccupied": 601,
+      "totalAvailable": 432,
+      "totalOccupied": 602,
       "performancesWithData": 1
     },
     "popularityScore": 31,
@@ -6589,16 +6575,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 83,
+    "availabilityEstimate": 84,
     "seatingAggregate": {
-      "avgOccupancyPct": 83,
-      "maxOccupancyPct": 83,
-      "minOccupancyPct": 83,
-      "totalAvailable": 172,
-      "totalOccupied": 864,
+      "avgOccupancyPct": 84,
+      "maxOccupancyPct": 84,
+      "minOccupancyPct": 84,
+      "totalAvailable": 170,
+      "totalOccupied": 866,
       "performancesWithData": 1
     },
-    "popularityScore": 41,
+    "popularityScore": 42,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to UK Pink Floyd Experience at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "In 2027, the UK Pink Floyd Experience celebrates the 50th anniversary of Animals with a landmark tour honouring one of the band’s most powerful and enduring albums. Audiences will experience a complete live performance of Animals, delivered with the precision, atmosphere, and sonic detail that have made this production a favourite with fans across the UK. The show also journeys through Pink Floyd’s remarkable catalogue, bringing together iconic tracks from every era, along with a few carefully chosen surprises. Known for their meticulous approach, the musicians recreate the sound and feel of the original recordings while adding the energy of a live performance. Accompanied by a striking, fully synchronised light and visual show, this is more than a concert - it is an immersive tribute. Expect over two hours of unforgettable music, including Money, Time, Another Brick in the Wall, and Comfortably Numb. A must-see event for devoted fans and newcomers alike.",
@@ -6811,8 +6797,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 76,
       "minOccupancyPct": 76,
-      "totalAvailable": 250,
-      "totalOccupied": 787,
+      "totalAvailable": 248,
+      "totalOccupied": 789,
       "performancesWithData": 1
     },
     "popularityScore": 38,
@@ -6899,8 +6885,8 @@
       "avgOccupancyPct": 80,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 75,
-      "totalAvailable": 658,
-      "totalOccupied": 2588,
+      "totalAvailable": 656,
+      "totalOccupied": 2590,
       "performancesWithData": 3
     },
     "popularityScore": 63,
@@ -7090,15 +7076,15 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/music/thank-you-for-the-music-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/5VzenCYhTmeyHjbEBJ3ENf/f61018436e1ea01be3086be8c43ec2dc/TYFTM_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "GOOD - SELLING FAST",
+    "availability": "LIMITED - SELLING FAST",
     "availabilityRange": "80-90%",
-    "availabilityEstimate": 84,
+    "availabilityEstimate": 85,
     "seatingAggregate": {
-      "avgOccupancyPct": 84,
-      "maxOccupancyPct": 84,
-      "minOccupancyPct": 84,
-      "totalAvailable": 167,
-      "totalOccupied": 873,
+      "avgOccupancyPct": 85,
+      "maxOccupancyPct": 85,
+      "minOccupancyPct": 85,
+      "totalAvailable": 158,
+      "totalOccupied": 882,
       "performancesWithData": 1
     },
     "popularityScore": 43,
@@ -7222,8 +7208,8 @@
       "avgOccupancyPct": 44,
       "maxOccupancyPct": 44,
       "minOccupancyPct": 44,
-      "totalAvailable": 579,
-      "totalOccupied": 455,
+      "totalAvailable": 577,
+      "totalOccupied": 457,
       "performancesWithData": 1
     },
     "popularityScore": 24,
@@ -7382,17 +7368,9 @@
       "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/dance/varna-international-ballet-swan-lake-tickets/opengraph-image?68104698bf9ae90f",
       "https://images.ctfassets.net/le9bkneeoxws/4LC8V68F4ZVmmysyr4Vn58/a4e0ace963ace4437665c78665b4f942/swan_lake_600x600.jpg?w=2048&fm=webp&q=70"
     ],
-    "availability": "SOLD OUT - SELLING FAST",
-    "availabilityRange": "100-100%",
+    "availability": "SOLD OUT",
+    "availabilityRange": "100%",
     "availabilityEstimate": 100,
-    "seatingAggregate": {
-      "avgOccupancyPct": 100,
-      "maxOccupancyPct": 100,
-      "minOccupancyPct": 100,
-      "totalAvailable": 1,
-      "totalOccupied": 967,
-      "performancesWithData": 1
-    },
     "popularityScore": 80,
     "popularityLabel": "Very high demand",
     "description": "Book your tickets to Varna International Ballet - Swan Lake  at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
@@ -7671,8 +7649,8 @@
       "avgOccupancyPct": 79,
       "maxOccupancyPct": 83,
       "minOccupancyPct": 72,
-      "totalAvailable": 691,
-      "totalOccupied": 2555,
+      "totalAvailable": 689,
+      "totalOccupied": 2557,
       "performancesWithData": 3
     },
     "popularityScore": 62,
@@ -7712,8 +7690,8 @@
       "avgOccupancyPct": 87,
       "maxOccupancyPct": 88,
       "minOccupancyPct": 86,
-      "totalAvailable": 269,
-      "totalOccupied": 1799,
+      "totalAvailable": 263,
+      "totalOccupied": 1805,
       "performancesWithData": 2
     },
     "popularityScore": 46,
@@ -7753,8 +7731,8 @@
       "avgOccupancyPct": 92,
       "maxOccupancyPct": 97,
       "minOccupancyPct": 87,
-      "totalAvailable": 550,
-      "totalOccupied": 6110,
+      "totalAvailable": 549,
+      "totalOccupied": 6111,
       "performancesWithData": 6
     },
     "popularityScore": 73,
@@ -8030,8 +8008,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 70,
-      "totalAvailable": 1322,
-      "totalOccupied": 4088,
+      "totalAvailable": 1321,
+      "totalOccupied": 4089,
       "performancesWithData": 5
     },
     "popularityScore": 63,
@@ -8112,8 +8090,8 @@
       "avgOccupancyPct": 60,
       "maxOccupancyPct": 60,
       "minOccupancyPct": 60,
-      "totalAvailable": 413,
-      "totalOccupied": 621,
+      "totalAvailable": 414,
+      "totalOccupied": 620,
       "performancesWithData": 1
     },
     "popularityScore": 47,
@@ -8274,8 +8252,8 @@
       "avgOccupancyPct": 19,
       "maxOccupancyPct": 22,
       "minOccupancyPct": 15,
-      "totalAvailable": 1682,
-      "totalOccupied": 386,
+      "totalAvailable": 1681,
+      "totalOccupied": 387,
       "performancesWithData": 2
     },
     "popularityScore": 12,
@@ -8315,8 +8293,8 @@
       "avgOccupancyPct": 99,
       "maxOccupancyPct": 99,
       "minOccupancyPct": 99,
-      "totalAvailable": 9,
-      "totalOccupied": 1025,
+      "totalAvailable": 8,
+      "totalOccupied": 1026,
       "performancesWithData": 1
     },
     "popularityScore": 55,
@@ -8356,8 +8334,8 @@
       "avgOccupancyPct": 36,
       "maxOccupancyPct": 36,
       "minOccupancyPct": 36,
-      "totalAvailable": 664,
-      "totalOccupied": 370,
+      "totalAvailable": 662,
+      "totalOccupied": 372,
       "performancesWithData": 1
     },
     "popularityScore": 28,
@@ -8685,8 +8663,8 @@
       "avgOccupancyPct": 47,
       "maxOccupancyPct": 47,
       "minOccupancyPct": 47,
-      "totalAvailable": 546,
-      "totalOccupied": 488,
+      "totalAvailable": 544,
+      "totalOccupied": 490,
       "performancesWithData": 1
     },
     "popularityScore": 36,
@@ -8975,8 +8953,8 @@
       "avgOccupancyPct": 84,
       "maxOccupancyPct": 84,
       "minOccupancyPct": 84,
-      "totalAvailable": 163,
-      "totalOccupied": 871,
+      "totalAvailable": 161,
+      "totalOccupied": 873,
       "performancesWithData": 1
     },
     "popularityScore": 51,
@@ -9298,8 +9276,8 @@
       "avgOccupancyPct": 32,
       "maxOccupancyPct": 32,
       "minOccupancyPct": 32,
-      "totalAvailable": 701,
-      "totalOccupied": 333,
+      "totalAvailable": 700,
+      "totalOccupied": 334,
       "performancesWithData": 1
     },
     "popularityScore": 20,
@@ -9627,8 +9605,8 @@
       "avgOccupancyPct": 82,
       "maxOccupancyPct": 82,
       "minOccupancyPct": 82,
-      "totalAvailable": 191,
-      "totalOccupied": 843,
+      "totalAvailable": 189,
+      "totalOccupied": 845,
       "performancesWithData": 1
     },
     "popularityScore": 68,
@@ -9753,8 +9731,8 @@
       "avgOccupancyPct": 76,
       "maxOccupancyPct": 81,
       "minOccupancyPct": 74,
-      "totalAvailable": 728,
-      "totalOccupied": 2378,
+      "totalAvailable": 732,
+      "totalOccupied": 2374,
       "performancesWithData": 3
     },
     "popularityScore": 51,
@@ -10429,16 +10407,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "60-70%",
-    "availabilityEstimate": 67,
+    "availabilityEstimate": 68,
     "seatingAggregate": {
-      "avgOccupancyPct": 67,
-      "maxOccupancyPct": 67,
-      "minOccupancyPct": 67,
-      "totalAvailable": 340,
-      "totalOccupied": 694,
+      "avgOccupancyPct": 68,
+      "maxOccupancyPct": 68,
+      "minOccupancyPct": 68,
+      "totalAvailable": 336,
+      "totalOccupied": 698,
       "performancesWithData": 1
     },
-    "popularityScore": 41,
+    "popularityScore": 42,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Man In The Mirror - A Tribute To Michael Jackson at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Man in the Mirror – A tribute to Michael Jackson Join us for a Thriller of an evening, as we celebrate the legendary music of the KING OF POP. This is the “Man in the Mirror” – The brand new must-see, electrifying tribute concert to Michael Jackson. Starring CJ, one of the world’s greatest Michael Jackson Tribute Artists and supported by a talented cast of performers and musicians who capture the essence of Michael Jackson’s unique style and charisma like no other, in this scintillating production that will keep you on the edge of your seats. Featuring all his greatest hits you know and love, including \"Thriller,\" \"Billie Jean,\" \"Beat It,\" \"Smooth Criminal,\" and of course, \"Man in the Mirror.\" Complete with dazzling choreography, stunning visual effects, light show and authentic costumes. This is the show that pays tribute to Jackson’s musical legacy. So, whether you’re a lifelong fan or experiencing the magic of Michael Jackson for the first time, get ready as we take you back in time, for a night like no other. Brand new from Entertainers.",
@@ -10645,8 +10623,8 @@
       "avgOccupancyPct": 11,
       "maxOccupancyPct": 11,
       "minOccupancyPct": 11,
-      "totalAvailable": 921,
-      "totalOccupied": 113,
+      "totalAvailable": 918,
+      "totalOccupied": 116,
       "performancesWithData": 1
     },
     "popularityScore": 7,
@@ -10896,9 +10874,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 46,
       "maxOccupancyPct": 50,
-      "minOccupancyPct": 41,
-      "totalAvailable": 2338,
-      "totalOccupied": 1990,
+      "minOccupancyPct": 42,
+      "totalAvailable": 2335,
+      "totalOccupied": 1993,
       "performancesWithData": 4
     },
     "popularityScore": 46,
@@ -11691,9 +11669,9 @@
     "seatingAggregate": {
       "avgOccupancyPct": 74,
       "maxOccupancyPct": 86,
-      "minOccupancyPct": 60,
-      "totalAvailable": 1683,
-      "totalOccupied": 4809,
+      "minOccupancyPct": 62,
+      "totalAvailable": 1666,
+      "totalOccupied": 4826,
       "performancesWithData": 6
     },
     "popularityScore": 59,
@@ -11772,16 +11750,16 @@
     ],
     "availability": "GOOD - SELLING FAST",
     "availabilityRange": "50-60%",
-    "availabilityEstimate": 50,
+    "availabilityEstimate": 51,
     "seatingAggregate": {
-      "avgOccupancyPct": 50,
-      "maxOccupancyPct": 50,
-      "minOccupancyPct": 50,
-      "totalAvailable": 513,
-      "totalOccupied": 521,
+      "avgOccupancyPct": 51,
+      "maxOccupancyPct": 51,
+      "minOccupancyPct": 51,
+      "totalAvailable": 511,
+      "totalOccupied": 523,
       "performancesWithData": 1
     },
-    "popularityScore": 35,
+    "popularityScore": 36,
     "popularityLabel": "Moderate demand",
     "description": "Book your tickets to Chris McCausland: Waffle at New Theatre Cardiff at the official Trafalgar Tickets, New Theatre Cardiff box office.",
     "shortDescription": "Chris McCausland, purveyor of the finest in comedy waffle, is heading back out on the road with a brand-new stand-up show. He’s got loads of funny stuff to talk about and he needs people to say it to. Chris loves being on tour. He’s especially looking forward to the hotel breakfasts, not being woken at 7am by his family every morning - Oh and to spending some quality time with you of course. He’s a panel show regular, a BAFTA winner, and the 2024 Strictly champion, just in case you forgot about that. Please don’t forget about that!! So get your tickets now for an incredible night of laughter with no serious bits. Warning: May contain waffle.",
@@ -18413,14 +18391,14 @@
     "url": "https://www.facebook.com/events/1901970621158037/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
     "venue": "Porters Cardiff",
-    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nTumingin pa",
     "scrapedAt": "2026-12-09T22:52:24.342Z",
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 5 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1901970621158037",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798790422931"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1901970621158037-ee628285.webp?v=1798830403912"
     ],
-    "primaryCategory": "Comedy"
+    "primaryCategory": "Other"
   },
   {
     "title": "Jane's Calamity: A Porter's Musical Sing-a-long",
@@ -18429,12 +18407,12 @@
     "url": "https://www.facebook.com/events/2035812167094338/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2035812167094338",
     "venue": "Porters Cardiff",
-    "description": "Join us, once more, for our monthly musical theatre sing-a-long with Jane’s Calamity.\n\nWe’ll have the usual songs, love and laughter, in a room where everyone is welcome.\n\nLet us know what you're looking forward to singing and remember to follow Jane’s Calamity on social media to send your requests leading up to and on the night.\n\nCheck here for more details!",
+    "description": "Join us, once more, for our monthly musical theatre sing-a-long with Jane’s Calamity.\n\nWe’ll have the usual songs, love and laughter, in a room where everyone is welcome.\n\nTumingin pa",
     "scrapedAt": "2026-12-08T20:04:34.299Z",
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff and Laura Kendrick on Friday, January 8 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2035812167094338",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798790422933"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2035812167094338-0781282b.webp?v=1798830403913"
     ],
     "primaryCategory": "Musical Theatre"
   },
@@ -18445,12 +18423,12 @@
     "url": "https://www.facebook.com/events/4547387248864469/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
     "venue": "Porters Cardiff",
-    "description": "Bayside Boogiemen are a kick-ass, fun time, 9 piece, 60's soul covers jam band outfit and the perfect party band to blow the roof off any venue (which shouldn't be hard for this one, as it's pretty much falling down).",
+    "description": "Tumingin pa",
     "scrapedAt": "2026-12-08T20:04:34.299Z",
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Saturday, January 9 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4547387248864469",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1798790422932"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4547387248864469-67868471.webp?v=1798830403914"
     ],
     "primaryCategory": "Other"
   },
@@ -18466,7 +18444,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 10 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2141932190021549",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798790422931"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2141932190021549-b2aa7ab5.webp?v=1798830403914"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18480,14 +18458,14 @@
     "url": "https://www.facebook.com/events/2235822237358753/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
     "venue": "Porters Cardiff",
-    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nTumingin pa",
     "scrapedAt": "2026-12-09T22:52:24.342Z",
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 12 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2235822237358753",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798790422933"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/2235822237358753-e423e804.webp?v=1798830403917"
     ],
-    "primaryCategory": "Comedy"
+    "primaryCategory": "Other"
   },
   {
     "title": "The Sun Kings @ Porter's",
@@ -18496,12 +18474,12 @@
     "url": "https://www.facebook.com/events/4645519179037092/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4645519179037092",
     "venue": "Porters Cardiff",
-    "description": "The Sunsational stars of Cardiff Cumbia The Sun Kings.",
+    "description": "The Sunsational stars of Cardiff Cumbia The Sun Kings.\n\nTumingin pa",
     "scrapedAt": "2026-12-08T20:04:34.299Z",
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 15 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4645519179037092",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798790422934"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4645519179037092-506d82ee.webp?v=1798830403915"
     ],
     "primaryCategory": "Other"
   },
@@ -18517,7 +18495,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 17 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=4935874096636117",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1798790422934"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/4935874096636117-564cc0de.webp?v=1798830403916"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18531,14 +18509,14 @@
     "url": "https://www.facebook.com/events/1650443740158284/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
     "venue": "Porters Cardiff",
-    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nTumingin pa",
     "scrapedAt": "2026-12-09T22:52:24.342Z",
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 19 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1650443740158284",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798703953524"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1650443740158284-43b112b2.webp?v=1798830403915"
     ],
-    "primaryCategory": "Comedy"
+    "primaryCategory": "Other"
   },
   {
     "title": "Bandaoke",
@@ -18547,12 +18525,12 @@
     "url": "https://www.facebook.com/events/1478339251120540/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
     "venue": "Porters Cardiff",
-    "description": "Do you have the urge to release your inner rockstar?... Bandaoke is hitting the stage, so warm up your vocal cords, pick your favourite song and get ready to shine under the spotlight!\n\nFor those who are new to Bandaoke, it's similar to karaoke, imagine belting out your favourite tunes with the exhilarating energy of a live band backing you up! Trust us, it's an experience you won't forget soon.\n\nDon't forget, Maddie likes to buy a cheeky bottle of wine for her fave performer of the night\n\nNot to be missed!\n\nFollow The Bandeoke Show latest updates and details https://www.facebook.com/thebandaokeshow",
+    "description": "Tumingin pa",
     "scrapedAt": "2026-12-09T22:52:24.342Z",
     "shortDescription": "Music event in Cardiff, United Kingdom by Porter's Cardiff on Friday, January 22 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1478339251120540",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798790422935"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1478339251120540-aceed7c4.webp?v=1798830403917"
     ],
     "primaryCategory": "Other"
   },
@@ -18568,7 +18546,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 24 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1897678781411467",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798790422936"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1897678781411467-3ad0c980.webp?v=1798830403918"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
@@ -18582,14 +18560,14 @@
     "url": "https://www.facebook.com/events/1181542917650437/",
     "imageUrl": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
     "venue": "Porters Cardiff",
-    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nJoin us every Tuesday as we hand over the stage to the fabulous Genevieve (one of the loveliest people you’ll ever meet), for a night filled with music, poetry, comedy and everything in between. Whether you're a seasoned performer or a first-time open mic enthusiast, this is your chance to shine!\n\nSign up at 7pm\nActs start from 8pm\n18+\n\nOpen to:\n- Singer/songwriters\n- Producers\n- Musicians\n- Poets\n- Comedians\n- Dancers\n- Whatever you want to do\n\nWhat to expect:\nFREE DRINK for all performers!\nAn amazing community cheering you on and hyping you up every step of the way!\nSo bring your friends, grab your instruments, and most importantly, bring your talent and show us what you’ve got!",
+    "description": "Calling all talents! It's time for Genevieve's Open Mic Night!\n\nTumingin pa",
     "scrapedAt": "2026-12-09T22:52:24.342Z",
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Tuesday, January 26 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1181542917650437",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798790422936"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/1181542917650437-31344350.webp?v=1798830403918"
     ],
-    "primaryCategory": "Comedy"
+    "primaryCategory": "Other"
   },
   {
     "title": "Sunday Quiz",
@@ -18603,7 +18581,7 @@
     "shortDescription": "Event in Cardiff, United Kingdom by Porter's Cardiff on Sunday, January 31 2027",
     "imageUrls": [
       "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=3338382909688701",
-      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798790422935"
+      "https://data-image.sociablekit.com/sources/facebook-page-events/480425801985642/3338382909688701-33a6b020.webp?v=1798830403916"
     ],
     "ticketPriceFrom": 1,
     "ticketCurrency": "GBP",
